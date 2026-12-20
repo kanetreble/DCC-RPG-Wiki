@@ -1,0 +1,40 @@
+---
+title: The Over City
+aliases: [Third Floor, Over City]
+type: entity
+created: 2026-12-20
+updated: 2026-12-20
+tags: [dcc-rpg, location, floor, third-floor]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+---
+
+# The Over City
+
+**The Third Floor** of the [[world-dungeon]] — "the greatest televised spectacle of the known galaxy." Time to Level Collapse: **8 days**.
+
+## Overview
+
+Crawlers who survive the Tutorial Floors emerge here into the **Entry Space**, where they choose their [[race-and-class]] (unless they pick a Race or Class with the Manager benefit, which lets them keep their Game Guide). The Over City is a traditional part of the games: hundreds of small settlements separated by the petrified ruins of the great civilization that came before. Unlike the Tutorial Floors, it has a day/night cycle — Mobs are far more dangerous at night.
+
+## Key Features
+
+- **Borant's patented NPCs** — real living beings with routinely altered memories, unaware of their artificial origins; their experience counter is set to zero "for their safety."
+- **Elites** — powerful one-of-a-kind NPCs (the non-Boss, non-divine hero type). They show as normal NPCs until met, then a black cross on the minimap. "Where there's one elite, there's usually more."
+- **Scolopendra's nine-tier attack** — a dormant volcano beneath the city houses the giant centipede Scolopendra, whose poison gas transformed the land. She sleeps on the Eighteenth Floor; the Scolopendra Lair Floors are the 3rd, 6th, 9th, 12th, 15th, and 18th.
+- **Guilds** — curated environments (Rogue, Trap, the Guild of Suffering…) for training, resources, and Skill acquisition.
+- **Villages** — settlements split into small/medium/large/extra-large. You can name a town by killing its mayor (guards included). The **Skyfowl Settlement** is the remnant of the pre-cataclysm Skyfowl bureaucracy. **City Elves** are a separate Race whose stupidity the High Elves consider a genetic defect; many join the **201st Security Group** militia-cult.
+- **Grimaldi's Traveling Circus** — City Boss **Grimaldi** (Level 85, a Pestiferous Vine reanimating his circus family) and Neighborhood Boss **Heather the Bear** (roller-skating nightmare hunter).
+- **Desperado Club** and **Club Vanquisher** — the neutral-zone vice club and the paladin/cleric country-club-temple counterpart.
+- **Quests** begin here: Vengeance of the Daughter (Signet the Half-Naiad), The Show Must Go On, The Sex Workers Who Fell from the Heavens, The Fools Who Broke the Glass.
+
+## Related
+
+- [[world-dungeon]] — the floor structure above and below
+- [[iron-tangle]] — the next floor down
+- [[race-and-class]] — chosen in the Entry Space
+- [[mobs-and-bosses]] — Elites, City Bosses, and mob stat blocks
+- [[notable-crawlers]] — crawlers active on this floor
+- [[carl]] — entered here with Donut
+- [[gods-and-worship]] — deities and devotion
+- [[carl-rpg-core-rulebook]] — source material
+
