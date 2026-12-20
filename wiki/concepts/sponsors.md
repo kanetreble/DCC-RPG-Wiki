@@ -1,0 +1,52 @@
+---
+title: Sponsors
+aliases: [Sponsorship, Patrons (corporate), Benefactor Boxes]
+type: concept
+created: 2026-12-21
+updated: 2026-12-21
+tags: [dcc-rpg, story-elements, sponsors]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+---
+
+# Sponsors
+
+"Admin Notice. Congratulations, Crawler. You have been sponsored!" Sponsors (colloquially **patrons**) are corporations — and occasionally mega-rich individuals — who sponsor crawlers for advertising, entertainment, and nefarious political or corporate maneuvering. Viewers watching your feed see advertisements produced by your Sponsor.
+
+## Rules
+
+- Crawlers are limited to **three Sponsors** each, gaining only **one per Floor** unless a Sponsor drops them.
+- **Bidding** for the most popular crawlers happens at the start of the **Fourth, Fifth, and Sixth Floors**. From the **Seventh Floor**, a Sponsor may sell or transfer their sponsorship.
+- The main function: purchasing **Benefactor loot boxes** in six tiers (Bronze, Silver, Gold, Platinum, Legendary, Celestial). The Sponsor chooses the item; rarity determines box quality. Contents are always useful, even if not obviously so. Send thank-you notes to keep the goodies flowing.
+- Uniqueness registers value: even a Bronze Benefactor Box beats a Gold Adventurer Box on a Determine Value Skill. Boxes are typically restricted to their intended crawler.
+- **Emergency Benefactor Boxes** can deus-ex-machina a sticky situation, but they're exorbitantly expensive — don't rely on them.
+- **Speculation**: broke Sponsors back cheap crawlers hoping they rise; the less they paid for the contract, the more the dungeon charges for Benefactor Boxes. Non-top-ten crawlers may get only Bronze Boxes or product samples.
+- **Dropped Sponsors** trigger an immediate bidding process; a replacement usually arrives in about two days (assuming anyone still wants you).
+
+## Sample Sponsors (Table 54)
+
+| Sponsor | Type | Expected reason |
+|---|---|---|
+| Pantheon Plex, Inc. | Religious Media | Crawler is devout or tells a good moral story |
+| SnackFrenzy Solutions | Snack Foods | Crawler eats interesting things or talks about food |
+| OmniGrin Entertainment | Comedy Media | Crawler is good at jokes or often the butt of them |
+| BioVantage Coagulate Labs | Pharma & Med Tech | Poison-type powers or a healer |
+| GigaGroom Robotics | Beauty Robotics | Crafts things or grooms self/others |
+| StellarSpine Logistics | Shipping & Logistics | Organized, gets things done |
+| Xylo P. Worthington, Esq. | Wealthy Socialite | A strange attraction or connection |
+| NectarJack Nutritional Rations | Healthy & Military Foods | Healthy lifestyle (or wishing one) |
+| The Crimson Temporary Assurance | Intelligence | Erudite, shrewd, creative plans |
+| HappyWar Arms & Leisure | Arms Manufacturing | Uses high-tech weapons |
+
+## Complications
+
+Sponsors are "mostly corporate dickheads that just want to exploit you": they make crawlers shill products, film infomercials, change appearance, pick a new Race or Class, adopt attitudes, undertake Quests coinciding with product launches, and stoke rivalries with rival-brand crawlers. Imagine how convoluted it gets with more than one Sponsor.
+
+## Related
+
+- [[popularity]] — Popularity drives who gets sponsored (bidding)
+- [[loot]] — Benefactor Boxes vs dungeon-generated loot
+- [[interview-shows]] — the other media economy
+- [[top-ten|The Top Ten]] — top-ten crawlers are the most sought-after (see [[popularity]])
+- [[desperado-club]] — Odette's husband's Crab Ranch sponsors via the Club
+- [[bard-patronage]] — the Bard version of patronage
+- [[carl-rpg-core-rulebook]] — source material

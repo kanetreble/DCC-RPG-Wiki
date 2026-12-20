@@ -1,0 +1,40 @@
+---
+title: Plot Artifacts
+aliases: [Plot Artifact, Story Artifacts]
+type: concept
+created: 2026-12-21
+updated: 2026-12-21
+tags: [dcc-rpg, story-elements, artifacts]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+---
+
+# Plot Artifacts
+
+Items carefully planted by successive seasons of showrunners and System AIs to draw promising crawlers into interesting conflicts — opening doors to relationships, trouble in the clubs, or later-Floor problems like Faction Wars (Ninth Floor) and the Celestial Ascendancy (Twelfth Floor).
+
+## Silver Earth Boxes
+
+All **Earth-based Classes** receive a Silver Earth Box: one or more **trinkets** (based on party size: parties of 2 get d2+1 each; 3–4 get d2 each; 4+ get 1 each) plus an **Earth Hobby Potion**. Trinkets range from tchotchkes that needle a crawler's Regrets, Loose Ends, or Past Traumas to items they'd genuinely have wanted on Earth — GMs should track them and find ways to make each useful once per Floor. The Earth Hobby Potion (required by Syndicate subsection 1256-C of the Indigenous Species Protection Act for domestic Classes; optional but non-transferable) grants a **Rank 3 Skill in an uncommon Earth hobby** — e.g. Carl's Cesta Punta, Donut's Scrippohily, Katia's Gear Head. The hobby table includes Camel Beauty Pageants®, Chronophilology®, Conchology®, Deltiology®, Lepidopterology®, Numismatics®, Oenology®, Pato®, Philately®, Philumeny®, Plangonology®, Pogonotrophy®, Pomology®, Scripophily®, Sepak Takraw®, Vexillology®, Voice Acting®, Wife Carrying®, Yelp Reviewing®, Zythology®.
+
+## The Dungeon Anarchist's Cookbook (and Similar Works)
+
+Carl's signature tome, revealing Crawl history and dungeon navigation. If Carl doesn't get it, the Cookbook may fall to another crawler. **Only one such book per campaign.** Each has a **Key Skill** — without ~5 Ranks (or a similar custom Skill) the book may be illegible.
+
+- **Cookbook** — the only crawler who obtains it can read it; the player asks the GM one specific question per consultation and receives an entry authored by a previous crawler (cryptic or straightforward, never resolving outright — a more powerful Look for Clues). New authors add entries as roleplaying flavor (AI Favor for creative entries). **Suspicion Bar**: consulting it risks suspicion — a Stealth-based Suspicion Check vs GM Difficulty (Disadvantage on subsequent daily consultations); a Fail fills the party's 5-slot Suspicion Bar by 1d2 (−1 per day unused). When it fills, someone important suspects: a cryptic Sponsor warning, a stealing rival, blackmail, or worst case a showrunner makes the book disappear and "accelerates" the crawler. Acquisition hooks: Achievement Footnote ("Mandatory summer reading"), Dying Crawler Handover ("Don't tell anyone what this is"), or Prize Box Glitch. **Past Authors / bluebooking**: GMs (or players) leave notes, recordings, or props for future crawlers between sessions.
+- **Bestiarium Labyrinthi** (Key Skill: Arcane or Lore) — catalog of Mobs, Bosses, ecosystems, archaeology; obsesses over Scolopendra and the dungeon's older wars. Provides Advantage on Look for Clues and Stat Block details; defeated Mob/Boss parts can be transferred into the book, making entries "living." Hooks: Attention to Detail, Discovery, Empathy (pacifying a beast instead of killing it).
+- **The Book of Abramelin the Dungeon Mystic** (Key Skill: Arcane or Religion) — Abramelin was a War Mage who achieved divinity through alchemy; the book holds crafting recipes (especially alchemical), church/shrine info, hidden areas, Sheol demon lore, and puzzles toward godhood/apotheosis. Hooks: Ambition, Divine Mission, Puzzling Discovery.
+
+## Artifacts of Divine Suffering
+
+Powerful permanent bonuses for **killing other crawlers**. First successful use earns the "You Crossed a Line You Didn't Even Know Was There" Achievement plus a Gold Junkie Box containing the **Night Wyrm's Nasty Little Web of Suffering** tattoo, granting access to the **Guild of Suffering** — a cult assigning assassination Quests (anyone can be a target), worshipping the dead demigod Night Wyrm. This season's entrance hides in the Penis Parade's top floor ([[desperado-club]]). Acquisition: loot from a powerful crawler-killer, Guild lease-to-buy via a dangerous assassination, or rare platinum+ boxes for crawler-killing achievements.
+
+**Marked for Death** — many of these artifacts grant this Skill (no Ranks): activating it lists crawlers within HUD map range; only 100%-health targets are eligible; normally one mark at a time, forming over 3 rounds (30 seconds) with a 5-hour cooldown (Ninth Floor: unlimited marks, faster formation).
+
+## Related
+
+- [[iron-tangle]] — the floor that is the Cookbook's setting
+- [[desperado-club]] — Guild of Suffering entrance; Orren's office
+- [[race-and-class]] — Earth-based Classes receive Silver Earth Boxes
+- [[achievements-loot-boxes]] — artifacts arrive via achievements and boxes
+- [[gods-and-worship]] — Abramelin's path to godhood
+- [[carl-rpg-core-rulebook]] — source material

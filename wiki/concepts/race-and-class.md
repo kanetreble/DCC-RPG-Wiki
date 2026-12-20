@@ -3,7 +3,7 @@ title: Race & Class Selection
 aliases: [Race selection, Class selection]
 type: concept
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 tags: [dcc-rpg, mechanics, character-creation]
 sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, crawlers_digital_low-res_watermarked.md]
 ---
@@ -34,6 +34,10 @@ Classes define combat style and Skills: Fighter, Monk, Rogue, Bard, Mage, Assass
 ## Advancement After Selection
 
 See [[grinding]] and Crawler Advancement: Stat Points come from leveling; Skills from use and grinding; Race/Class may grant starting Skills.
+
+## Tutorial-Floor First Steps
+
+Before the Third Floor's Entry Space, crawlers create their first characters on the **Tutorial Floors** (First and Second Floors): Crawler Number and Name, no Race or Class yet (you're human-ish or animal-ish), Stat Points distributed from your pre-death physical and mental abilities, and a Game Guide issued by the Tutorial Guild's greeters. The player-facing **Crawlers book** (Starter Set) covers these first steps — Tutorial Floor character creation, the First Floor's Hallways/Stairwells/Saferooms, and Second Floor interview shows — in depth; the Core Rulebook's Chapter 3 assumes Third Floor onward. See [[crawlers-customization]] for the source material.
 
 ## Related
 
