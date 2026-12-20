@@ -32,7 +32,6 @@ She lived most of her life as a show-quality Persian cat, winning multiple best-
 ## Related
 
 - [[carl]]
-- [[carl]] — her Royal Bodyguard
 - [[dungeon-crawler-carl]] — the franchise
 - [[notable-crawlers]] — other notable crawlers
 - [[crawler-interface]] — HUD and creature data (she appears as a Cat-race crawler)
@@ -40,3 +39,6 @@ She lived most of her life as a show-quality Persian cat, winning multiple best-
 - [[carl-rpg-core-rulebook]] — source material
 - [[crawlers-customization]] — source material
 
+- [[pets-mounts-minions]]
+- [[royal-court]]
+- [[tutorial-floors]]

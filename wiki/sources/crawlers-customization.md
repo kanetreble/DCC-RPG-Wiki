@@ -77,4 +77,4 @@ Skill Checks are Opposed or Unopposed: roll 1d20 + Skill Rank + Stat Mod vs GM-s
 - [[princess-donut]] — pregenerated character
 - [[race-and-class]] — Third Floor transformation
 - [[tutorial-floors]] — where these characters start
-
+- [[gamemasters-toolkit]]

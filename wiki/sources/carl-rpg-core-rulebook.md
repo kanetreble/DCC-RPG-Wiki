@@ -74,3 +74,15 @@ Appendices: iconic gear, the Royal Court of Princess Donut, achievements; index 
 - [[mobs-and-bosses]] — Chapter 5 mob/boss creation
 - [[crawler-advancement]] — levels and Stat Points
 
+- [[bard-patronage]]
+- [[crafting]]
+- [[dungeon-npcs]]
+- [[equipment]]
+- [[floor-neighborhoods-and-quests]]
+- [[loot]]
+- [[pets-mounts-minions]]
+- [[plot-artifacts]]
+- [[social-interaction]]
+- [[spells]]
+- [[sponsors]]
+- [[vehicles]]

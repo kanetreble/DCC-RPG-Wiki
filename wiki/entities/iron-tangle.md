@@ -41,3 +41,7 @@ Festering Ghouls (not undead — anti-undead attacks fail), Krakaren Crotch Dump
 - [[gods-and-worship]] — deities and devotion
 - [[carl-rpg-core-rulebook]] — source material
 
+- [[floor-neighborhoods-and-quests]]
+- [[plot-artifacts]]
+- [[royal-court]]
+- [[vehicles]]

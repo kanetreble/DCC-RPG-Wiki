@@ -25,6 +25,10 @@
 - [The Iron Tangle](entities/iron-tangle.md) — Fourth Floor: infinite train network, Named Trains, Station Mimics, the Krakaren Apothecary [1 source]
 - [The Bubbles](entities/the-bubbles.md) — Fifth Floor: 1,172 bubbles, the Akula, Lusca, the Gate of the Feral Gods, the Nothing [1 source]
 - [Notable Crawlers](entities/notable-crawlers.md) — Roster of recurring crawlers: Katia, Hekla, Lucia Mar, Prepotente, Florin & Ifechi, and more [2 sources]
+- [Tutorial Floors](entities/tutorial-floors.md) — First & Second Floors: the collapse, Game Guides & Tutorial Guilds, every neighborhood and quest on both floors [2 sources]
+- [Desperado Club](entities/desperado-club.md) — Neutral zone with the Silk, Gray and Midnight Markets, jobs board, and manager Orren
+- [Club Vanquisher](entities/club-vanquisher.md) — Elite crawlers' club: Quiet Valor Lounge, Order of the White Squares, Arena of Redemption
+- [Royal Court](entities/royal-court.md) — Princess Donut's court: Appendix 2 pregens (Carl, Donut, Mongo, Katia) and GMCs
 
 ## Concepts
 
@@ -43,6 +47,18 @@
 - [Interview Shows](concepts/interview-shows.md) — Outside-dungeon appearances, sample shows, Dungeon Crawler World: Earth and daily recaps
 - [Gamemastering](concepts/gamemastering.md) — Campaigns, session zero, pacing, backstory integration, first-time GM tips
 - [Mobs & Bosses](concepts/mobs-and-bosses.md) — Mob stat blocks, boss tiers and Level rewards, Elites, rival crawlers
+- [Spells](concepts/spells.md) — The spell system: Mana, Hotlist, favored Classes, plus all 54 spells with costs and effects
+- [Equipment](concepts/equipment.md) — Inventory, Hotlist, Gear Slots, wealth & Misc. Junk, potions/scrolls/spellbooks, iconic gear
+- [Loot](concepts/loot.md) — Mob/Boss loot, gold by floor, Neighborhood Map vs Borough Field Guide, box tiers
+- [Crafting](concepts/crafting.md) — Misc. Junk economy, size costs, Fabricate vs Engineering, Fourth Floor+ magic crafting
+- [Pets, Mounts & Minions](concepts/pets-mounts-minions.md) — One pet per crawler, Enhanced Pet Biscuits, Pet Reward Rooms, minion commands, Bereft Minions
+- [Social Interaction](concepts/social-interaction.md) — Active vs Narrative roleplaying, when to roll, Charisma-backed Utility Skills
+- [Vehicles](concepts/vehicles.md) — Chopper Pilot vs Driving, check results, ramming math, drive-by rules
+- [Sponsors](concepts/sponsors.md) — Three-Sponsor limit, Fourth Floor+ bidding, Benefactor Box tiers, sample sponsors
+- [Bard Patronage](concepts/bard-patronage.md) — Auditions, changing patrons, patron benefits, six sample patrons
+- [Plot Artifacts](concepts/plot-artifacts.md) — Silver Earth Boxes, the Anarchist's Cookbook, Artifacts of Divine Suffering, Marked for Death
+- [Dungeon NPCs](concepts/dungeon-npcs.md) — PR agents, lawyers, liaisons, managers, announcers, bopcas, GMC rivals, deities
+- [Floor Neighborhoods & Quests](concepts/floor-neighborhoods-and-quests.md) — One-line hooks for every Over City, Iron Tangle and Bubbles neighborhood and quest
 
 ## Analyses
 

@@ -48,7 +48,6 @@ The recurring crawlers of [[dungeon-crawler-carl]] beyond [[carl]] and [[princes
 ## Related
 
 - [[carl]]
-- [[carl]] — the central crawler
 - [[princess-donut]] — his Royal Bodyguard charge
 - [[dungeon-crawler-carl]] — the franchise
 - [[over-city]] — where most of them transform via Race & Class selection
@@ -57,3 +56,5 @@ The recurring crawlers of [[dungeon-crawler-carl]] beyond [[carl]] and [[princes
 - [[atlas-tutorial-floors]] — source material
 - [[carl-rpg-core-rulebook]] — source material
 
+- [[royal-court]]
+- [[tutorial-floors]]

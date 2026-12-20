@@ -60,3 +60,9 @@ Once per 2-hour session. Critical Fail while playing: "if the crawler truly suff
 - [[the-bubbles]] — Fifth Floor
 - [[gamemasters-toolkit]] — source material
 
+- [[bard-patronage]]
+- [[dungeon-npcs]]
+- [[loot]]
+- [[social-interaction]]
+- [[sponsors]]
+- [[tutorial-floors]]

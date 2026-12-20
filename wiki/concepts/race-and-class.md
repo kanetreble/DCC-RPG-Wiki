@@ -49,3 +49,5 @@ Before the Third Floor's Entry Space, crawlers create their first characters on 
 - [[carl-rpg-core-rulebook]] — source material
 - [[world-dungeon]] — the setting
 
+- [[plot-artifacts]]
+- [[tutorial-floors]]

@@ -52,3 +52,6 @@ An 18-floor labyrinth punched into Earth's crust by the **Borant Corporation** (
 - [[the-system-ai]] — in-universe GM voice
 - [[gamemasters-toolkit]] — source material
 
+- [[iron-tangle]]
+- [[the-bubbles]]
+- [[tutorial-floors]]

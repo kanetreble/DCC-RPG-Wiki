@@ -63,3 +63,5 @@ God interactions fall into three categories: **Boons** (rewards for fervent foll
 - [[gods-and-worship]] — Boons, Penitence, and Smites in detail
 - [[popularity]] — what PR agents track
 - [[carl-rpg-core-rulebook]] — source material
+- [[gamemastering]]
+- [[tutorial-floors]]

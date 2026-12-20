@@ -34,3 +34,4 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 - [[gods-and-worship]] — temples and deity communion happen here
 - [[bard-patronage]] — Await Revival, a Skyfowl Cleric of Club Vanquisher, is a sample Bard patron
 - [[pets-mounts-minions]] — pets are not allowed in the Club
+- [[dungeon-npcs]]

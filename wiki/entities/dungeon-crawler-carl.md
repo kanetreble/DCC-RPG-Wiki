@@ -37,7 +37,6 @@ Unashamedly hilarious, irreverent, and at times extreme: gross monsters, extreme
 ## Related
 
 - [[carl]]
-- [[carl]] — protagonist of the novels and RPG
 - [[princess-donut]] — deuteragonist; Royal Court
 - [[the-system-ai]] — the in-universe narrator/GM
 - [[world-dungeon]] — the setting

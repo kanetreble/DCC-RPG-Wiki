@@ -50,3 +50,5 @@ Convention: full name (Intelligence) = the score; abbreviation (INT) = the modif
 - [[crawler-advancement]] — levels and Stat Points
 - [[crawlers-customization]] — source material
 
+- [[social-interaction]]
+- [[spells]]

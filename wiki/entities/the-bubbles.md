@@ -31,3 +31,5 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 - [[carl]] — protagonist crawler
 - [[carl-rpg-core-rulebook]] — source material
 
+- [[floor-neighborhoods-and-quests]]
+- [[royal-court]]

@@ -52,3 +52,6 @@ Every crawler gets a **Crawler Number** (first-come, first-served — Carl: 4,12
 - [[crawlers-customization]] — source material
 - [[gamemasters-toolkit]] — source material
 
+- [[equipment]]
+- [[spells]]
+- [[tutorial-floors]]

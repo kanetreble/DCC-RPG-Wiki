@@ -36,3 +36,5 @@ The Syndicate neutral observer AI that supervises the World Dungeon, runs the Cr
 - [[atlas-tutorial-floors]] — source material
 - [[carl-rpg-core-rulebook]] — source material
 
+- [[dungeon-npcs]]
+- [[tutorial-floors]]

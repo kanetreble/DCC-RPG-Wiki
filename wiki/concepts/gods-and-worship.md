@@ -39,3 +39,6 @@ Gods appear on the HUD as spinning, pulsing stars.
 - [[race-and-class]] — Changbi Demons cannot worship
 - [[popularity]] — gods as viewer magnets
 - [[carl-rpg-core-rulebook]] — source material
+- [[club-vanquisher]]
+- [[dungeon-npcs]]
+- [[plot-artifacts]]

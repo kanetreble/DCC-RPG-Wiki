@@ -38,3 +38,10 @@ Recaps broadcast to all saferooms every 30 hours, teaching crawlers about incomi
 - [[notable-crawlers]] — Odette and the pundits
 - [[gamemasters-toolkit]] — source material
 - [[carl-rpg-core-rulebook]] — source material
+- [[atlas-tutorial-floors]]
+- [[bard-patronage]]
+- [[dungeon-npcs]]
+- [[gamemastering]]
+- [[social-interaction]]
+- [[sponsors]]
+- [[tutorial-floors]]

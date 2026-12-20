@@ -43,3 +43,6 @@ The Club's manager (moonlighting): a tall, slim, elegant humanoid whose hood obs
 - [[dungeon-npcs]] — Orren's office sits in the back of the Club
 - [[plot-artifacts]] — the Guild of Suffering entrance hides in the Penis Parade
 - [[bard-patronage]] — Astrid, a Desperado Club assistant manager, is a sample Bard patron
+- [[pets-mounts-minions]]
+- [[social-interaction]]
+- [[sponsors]]

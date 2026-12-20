@@ -65,3 +65,5 @@ Necromantic Spells, magic items, and Quests may grant minions: subservient creat
 - [[desperado-club]] — no pets allowed
 - [[club-vanquisher]] — no pets allowed
 - [[carl-rpg-core-rulebook]] — source material
+- [[crafting]]
+- [[loot]]

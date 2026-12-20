@@ -40,3 +40,5 @@ Core Rulebook **Appendix 2** — stat blocks for the series' established crawler
 - [[over-city]] — Third Floor stat blocks
 - [[iron-tangle]] — Fourth Floor stat blocks
 - [[the-bubbles]] — Fifth Floor stat blocks
+- [[equipment]]
+- [[pets-mounts-minions]]

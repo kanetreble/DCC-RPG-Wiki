@@ -97,3 +97,6 @@ Full stat blocks for monsters *outside* Neighborhoods (like Janitor Mobs) and fo
 - [[carl-rpg-core-rulebook]] — source material
 - [[world-dungeon]] — the setting
 
+- [[floor-neighborhoods-and-quests]]
+- [[iron-tangle]]
+- [[the-bubbles]]

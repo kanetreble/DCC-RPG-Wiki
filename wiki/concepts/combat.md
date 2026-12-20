@@ -65,3 +65,6 @@ The **Health Menu** (accessible whenever the HUD is) is an extensive pie chart s
 - [[grinding]] — hour-based advancement
 - [[crawlers-customization]] — source material
 
+- [[equipment]]
+- [[spells]]
+- [[vehicles]]

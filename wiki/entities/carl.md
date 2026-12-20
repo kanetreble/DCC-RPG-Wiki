@@ -41,3 +41,5 @@ Carl entered the World Dungeon by pure chance: his ex-girlfriend cheated on him,
 - [[carl-rpg-core-rulebook]] — source material
 - [[crawlers-customization]] — source material
 
+- [[royal-court]]
+- [[tutorial-floors]]

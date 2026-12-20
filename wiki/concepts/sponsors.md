@@ -43,10 +43,10 @@ Sponsors are "mostly corporate dickheads that just want to exploit you": they ma
 
 ## Related
 
-- [[popularity]] — Popularity drives who gets sponsored (bidding)
+- [[popularity]] — the viewership economy: drives who gets sponsored (bidding) and the Top Ten leaderboard
 - [[loot]] — Benefactor Boxes vs dungeon-generated loot
 - [[interview-shows]] — the other media economy
-- [[top-ten|The Top Ten]] — top-ten crawlers are the most sought-after (see [[popularity]])
 - [[desperado-club]] — Odette's husband's Crab Ranch sponsors via the Club
 - [[bard-patronage]] — the Bard version of patronage
 - [[carl-rpg-core-rulebook]] — source material
+- [[social-interaction]]

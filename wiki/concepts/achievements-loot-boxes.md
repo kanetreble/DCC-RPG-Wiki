@@ -55,3 +55,6 @@ Digital rewards (like DLC) delivered straight to the Inventory — never found l
 - [[grinding]] — the other progression channel
 - [[carl-rpg-core-rulebook]] — source material
 - [[atlas-tutorial-floors]] — source material
+- [[loot]]
+- [[plot-artifacts]]
+- [[tutorial-floors]]

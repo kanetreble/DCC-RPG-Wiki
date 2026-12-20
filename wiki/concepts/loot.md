@@ -55,3 +55,4 @@ Magical items have crazy names that tell you little: "THE TYPE OF THING OF THE A
 - [[popularity]] — Fan Boxes and the reward economy
 - [[pets-mounts-minions]] — Pet Boxes and pet gear
 - [[carl-rpg-core-rulebook]] — source material
+- [[floor-neighborhoods-and-quests]]

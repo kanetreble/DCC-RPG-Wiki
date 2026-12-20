@@ -77,3 +77,6 @@ Sample Game Guides: **Mordecai** (former crawler, exit deal on the Eleventh Floo
 - [[carl]], [[princess-donut]] — crawlers who passed through these floors
 - [[notable-crawlers]] — the Atlas roster (Katia, Bautista, and others)
 - [[atlas-tutorial-floors]], [[gamemasters-toolkit]] — source material
+- [[princess-donut]]
+- [[crawlers-customization]]
+- [[gamemasters-toolkit]]

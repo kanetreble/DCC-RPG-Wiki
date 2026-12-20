@@ -64,3 +64,8 @@ Attack damage = base weapon damage + rank bonus die (Table 37): Ranks 1 → +1; 
 - [[crawler-advancement]] — levels and Stat Points
 - [[race-and-class]] — Third Floor transformation
 
+- [[bard-patronage]]
+- [[crafting]]
+- [[social-interaction]]
+- [[spells]]
+- [[vehicles]]

@@ -80,3 +80,4 @@ Series gear usable as-is or modified:
 - [[royal-court]] — the Court's key items
 - [[pets-mounts-minions]] — pet gear and carriers
 - [[carl-rpg-core-rulebook]] — source material
+- [[spells]]
