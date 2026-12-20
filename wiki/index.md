@@ -37,6 +37,7 @@
 - [Achievements & Loot Boxes](concepts/achievements-loot-boxes.md) — Achievement types, box tiers and varieties, looting mobs and bosses, gold
 - [The World Dungeon](concepts/world-dungeon.md) — The 18-floor labyrinth: floors, collapse timers, stairwells, saferooms, factions
 - [Grinding](concepts/grinding.md) — Hour-based Skill advancement, Skill Advancement Checks, leveling via grinding and other sources
+- [Crawler Advancement](concepts/crawler-advancement.md) — Levels, Stat Points, and the four level sources (quests, crawler kills, bosses, grinding)
 - [Race & Class Selection](concepts/race-and-class.md) — Third Floor transformation: sample Races with bonuses, Classes, the Manager benefit
 - [Gods & Worship](concepts/gods-and-worship.md) — Deities, Acolyte/Devotee/Zealot tiers, tithes, boons, sample gods
 - [Interview Shows](concepts/interview-shows.md) — Outside-dungeon appearances, sample shows, Dungeon Crawler World: Earth and daily recaps

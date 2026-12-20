@@ -9,6 +9,7 @@ Second Brain 确定性健康检查脚本。
 """
 
 import argparse
+import os
 import re
 import sys
 import json
@@ -157,7 +158,7 @@ def check_index_consistency(pages: list[Path]) -> list[dict]:
 
     content_pages = set()
     for page in pages:
-        rel = str(page.relative_to(WIKI_DIR))
+        rel = str(page.relative_to(WIKI_DIR)).replace(os.sep, "/")
         if rel in ("overview.md",):
             continue
         if any(rel.startswith(d) for d in ("sources/", "entities/", "concepts/", "analyses/")):
