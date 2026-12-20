@@ -1,0 +1,11 @@
+{
+  "default": "dcc-rpg-wiki",
+  "registries": {
+    "dcc-rpg-wiki": {
+      "name": "DCC RPG Wiki",
+      "path": "C:/Applications/GitHub/DCC-RPG-Wiki",
+      "language": "en",
+      "created": "2026-12-20"
+    }
+  }
+}

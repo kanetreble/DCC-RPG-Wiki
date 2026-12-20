@@ -1,245 +1,330 @@
-<div align="center">
+# Second Brain Skill
 
-<h1>🧠 Second Brain Skill</h1>
+[中文](README.md) | **English**
 
-<p><strong>Build Your Own AI-Powered Second Brain</strong></p>
+An LLM-built and maintained personal knowledge base. The LLM handles all the heavy lifting — summarization, cross-referencing, archiving, consistency maintenance — while you curate materials, ask good questions, and think about what it all means.
 
-<p>
-  Inspired by <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">Karpathy's LLM Wiki</a>.<br>
-  A lightweight, extensible foundation for building a continuously evolving knowledge base.
-</p>
-
-<p>
-  <a href="https://github.com/ChavesLiu/second-brain-skill/stargazers"><img src="https://img.shields.io/github/stars/ChavesLiu/second-brain-skill?style=flat-square" alt="GitHub Stars"></a>
-  <a href="https://github.com/ChavesLiu/second-brain-skill/network/members"><img src="https://img.shields.io/github/forks/ChavesLiu/second-brain-skill?style=flat-square" alt="GitHub Forks"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License"></a>
-  <img src="https://img.shields.io/badge/Claude_Code-Skill-blueviolet?style=flat-square" alt="Claude Code Skill">
-</p>
-
-<p>
-  <a href="README.md">中文</a> |
-  <strong>English</strong> |
-  <a href="docs/i18n/README.ja.md">日本語</a> |
-  <a href="docs/i18n/README.es.md">Español</a> |
-  <a href="docs/i18n/README.fr.md">Français</a> |
-  <a href="docs/i18n/README.ko.md">한국어</a> |
-  <a href="docs/user-guide.en.md">Documentation</a> |
-  <a href="#quick-start">Quick Start</a>
-</p>
-
-</div>
+> See [IDEA.md](IDEA.md) for the original design philosophy.
 
 ---
 
-## Overview
-
-**Second Brain Skill** is an open-source implementation inspired by Andrej Karpathy's [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) concept.
-
-It transforms scattered personal knowledge into a structured, interconnected, and continuously evolving wiki — enabling AI assistants to better understand and work with your accumulated context.
-
-The project provides a **minimal, functional, and extensible foundation** that developers can easily fork, customize, and build upon to create their own second brain.
-
-### From Retrieval to Knowledge Accumulation
-
-**Traditional RAG behaves like an interpreter; Second Brain Skill takes a compiler-inspired approach.**
-
-While traditional RAG primarily retrieves relevant information at query time, Second Brain Skill uses LLMs to progressively transform raw materials into a structured wiki, maintaining relationships between sources, entities, and concepts.
-
-Instead of repeatedly interpreting isolated documents, knowledge is organized, connected, and refined over time.
-
-**RAG retrieves knowledge. LLM Wiki builds knowledge.**
-
-You curate materials and ask good questions. The LLM handles the heavy lifting — summarization, cross-referencing, archiving, and consistency maintenance.
-
-## Demo
-
-See how raw materials become a structured, interconnected knowledge base.
-
-![Demo: help → init → ingest → query full workflow](https://raw.githubusercontent.com/ChavesLiu/second-brain-skill/refs/heads/main/docs/images/guide.gif)
-
-## Three-Layer Architecture
-
-Second Brain Skill separates raw materials, structured knowledge, and operating conventions into three layers.
-
-| Layer | Location | Writer | Reader | Contents |
-|:-----:|----------|:------:|:------:|----------|
-| **Raw Materials** | `raw/` | You | LLM | Papers, articles, notes, PDFs, images |
-| **Knowledge Base** | `wiki/` | LLM | You | Summaries, entities, concepts, analyses, cross-references |
-| **Spec** | `Skill` | Co-evolve | LLM | SCHEMA, workflows, scripts |
-
-This separation keeps original materials intact while allowing the knowledge base and its operating conventions to evolve independently.
-
 ## Quick Start
 
-### 1. Install
+### 1. Prerequisites
 
-```bash
-# Clone the repository
-git clone https://github.com/ChavesLiu/second-brain-skill.git
-
-# Copy the Skill to Claude Code's global directory
-cp -r second-brain-skill/skills/wiki ~/.claude/skills/wiki
-
-# Install dependencies
-pip install -r ~/.claude/skills/wiki/scripts/requirements.txt
-```
+- Install [Claude Code](https://claude.ai/code) (CLI tool)
+- Install [Obsidian](https://obsidian.md/) (optional, for browsing the wiki)
 
 ### 2. Initialize a Knowledge Base
 
-```text
+```
 /wiki init
 ```
 
-Follow the prompts to choose a path, name, and content language for your knowledge base. The initialization workflow currently defines `zh` (Chinese) and `en` (English) for generated wiki content; translated READMEs do not add support for other content languages.
+Follow the prompts to enter a path, name, and language. Multiple knowledge bases are supported — when multiple exist, the system will ask which one to use.
 
-### 3. Ingest Your First Material
-
-```bash
-# Place materials in the raw/ directory
-cp my-article.md ~/my-kb/raw/
-```
-
-Then run:
-
-```text
-/wiki ingest
-```
-
-The LLM automatically reads the material, generates summary pages, extracts entities and concepts, and maintains cross-references.
-
-A single ingestion may create or update 10–15 interconnected wiki pages, depending on the material.
-
-### 4. Query Your Knowledge
-
-```text
-/wiki query What is Memex?
-```
-
-Or simply ask in natural language:
-
-```text
-Compare the pros and cons of RAG vs Wiki approaches
-```
-
-The LLM uses your accumulated knowledge base to answer questions and connect relevant information.
-
-## Core Commands
+### 3. Available Commands
 
 | Command | Function |
 |---------|----------|
-| `/wiki help` | Show available commands and usage instructions |
 | `/wiki init` | Create and register a new knowledge base |
-| `/wiki ingest` | Ingest new materials (Markdown, PDF, images) |
+| `/wiki ingest` | Ingest new materials into the knowledge base |
 | `/wiki query <question>` | Answer questions based on the knowledge base |
-| `/wiki lint` | Check knowledge base health and consistency |
-| `/wiki wipe` | Delete or reset wiki content pages (moved to `wiki/.trash/`; `raw/` is unchanged) |
+| `/wiki lint` | Run a health check on the knowledge base |
+| `/wiki wipe` | Reset/delete knowledge base content |
 | `/wiki test` | Run automated tests |
 
-Use `/wiki wipe restore` to recover deleted or reset content pages. `/wiki wipe empty-trash` permanently empties the recycle bin; afterward, only content already saved in Git history can be recovered through Git.
+### 4. Ingest Your First Material
 
-All commands also support **natural language triggers**.
-
-For example, you can say "ingest this article", "check the knowledge base", or "summarize information about XX" without remembering specific commands.
-
-## Natural Language Mode
-
-You don't need to memorize commands. The Skill automatically recognizes your intent and executes the corresponding workflow.
-
-| What you say | Action taken |
-|-------------|--------------|
-| "Ingest this article" | Ingest the material |
-| "What is Memex?" | Query the knowledge base |
-| "Compare RAG and Wiki approaches" | Retrieve and synthesize relevant knowledge |
-| "Always cite sources in answers" | Record the preference in `conventions.md` |
-| "Check the knowledge base" | Run a knowledge base health check |
-
-This approach also works well with conversational interfaces such as OpenClaw, allowing you to interact with your knowledge base naturally.
-
-## Obsidian Integration
-
-Second Brain Skill generates a Markdown-based knowledge base that can be opened directly in [Obsidian](https://obsidian.md/).
-
-You can explore:
-
-- **Knowledge graphs** — Visualize relationships between entities and concepts.
-- **Backlinks** — Navigate interconnected knowledge pages.
-- **Structured notes** — Browse summaries, analyses, and source references.
-
-![Obsidian knowledge graph view](https://raw.githubusercontent.com/ChavesLiu/second-brain-skill/refs/heads/main/docs/images/obsidian.png)
-
-Recommended plugins:
-
-- **Front Matter Title** — Display Chinese titles on graph nodes (pre-configured).
-- **Dataview** — Query metadata using frontmatter.
-- **Web Clipper** — Clip web articles directly into `raw/`.
-
-## OpenClaw (Web)
-
-Second Brain Skill can also be integrated with OpenClaw for conversational knowledge management.
-
-Give OpenClaw access to the Skill and knowledge base, then configure the knowledge base path and auto-ingest rules in its Memory to ingest materials conversationally without typing a command each time.
-
-For example, when you send a WeChat article link, the LLM can attempt to download it, save it to `raw/`, and ingest it if the OpenClaw environment provides the required browser or download tools (such as Playwright). This requires additional setup; configuring the knowledge base path alone is not sufficient.
-
-![OpenClaw auto-ingest demo](https://raw.githubusercontent.com/ChavesLiu/second-brain-skill/refs/heads/main/docs/images/openclaw-wiki.gif)
-
-See [User Guide — OpenClaw Integration](docs/user-guide.en.md#openclaw-integration) for details.
-
-## Knowledge Base Directory Structure
-
-```text
-~/my-kb/                        # Knowledge base instance
-├── raw/                        # Raw materials (you write, LLM reads only)
-│   ├── assets/                 # Images and attachments
-│   └── *.md / *.pdf            # Material files
-└── wiki/                       # LLM-generated and maintained knowledge base
-    ├── index.md                # Content index
-    ├── log.md                  # Operation log
-    ├── overview.md             # Overview page
-    ├── conventions.md          # Usage conventions and preferences
-    ├── sources/                # Material summary pages
-    ├── entities/               # Entity pages (people, organizations, tools)
-    ├── concepts/               # Concept pages (theories, methods, patterns)
-    └── analyses/               # Analysis pages (comparisons, syntheses)
 ```
+1. Place material files (Markdown, PDF, etc.) in the knowledge base's raw/ directory
+2. Run /wiki ingest in Claude Code
+3. The LLM automatically reads materials, creates summary pages, splits out entity
+   and concept pages, and maintains cross-references
+   (only asks you when encountering conflicts or ambiguities)
+```
+
+### 5. Browse with Obsidian
+
+Open the knowledge base directory with Obsidian to browse the wiki's graph view, backlinks, and page content in real time.
+
+---
+
+## Directory Structure
+
+The Skill is installed globally; knowledge base directories are created by the user via `/wiki init` and can be multiple.
+
+```
+~/.claude/skills/wiki/        # Skill (global installation)
+├── SKILL.md                  #   Main entry point, routes sub-commands
+├── SCHEMA.md                 #   Schema (LLM page specification)
+├── README.md                 #   This file
+├── IDEA.md                   #   Original design philosophy
+├── registries.json           #   Knowledge base registry
+├── workflows/                #   Detailed workflows for each sub-command
+└── scripts/                  #   Helper scripts (lint.py, etc.)
+
+~/my-kb/                      # Knowledge base instance (user-specified path)
+├── raw/                      #   Raw materials (read-only)
+│   ├── assets/               #   Images and attachments
+│   └── *.md / *.pdf          #   Material files
+└── wiki/                     #   LLM-generated and maintained knowledge base
+    ├── index.md              #   Content index
+    ├── log.md                #   Operation log
+    ├── overview.md           #   Overview page
+    ├── sources/              #   Material summary pages
+    ├── entities/             #   Entity pages
+    ├── concepts/             #   Concept pages
+    └── analyses/             #   Analysis pages
+```
+
+### Three-Layer Architecture
+
+| Layer | Location | Who writes | Who reads | Description |
+|-------|----------|-----------|-----------|-------------|
+| Raw materials | `<kb>/raw/` | You | LLM | Immutable source of truth; LLM reads only |
+| Knowledge base | `<kb>/wiki/` | LLM | You | Fully owned by LLM; you browse via Obsidian |
+| Spec | `~/.claude/skills/wiki/` | You + LLM | LLM | Skill code, Schema, registry |
+
+---
+
+## Core Operations
+
+### `/wiki ingest` — Ingest Materials
+
+Integrates new materials into the knowledge base. **Runs fully automatically by default**, only asking when human judgment is needed. A single ingest may trigger the creation or update of 10–15 pages.
+
+**Workflow:**
+
+1. **Discover new materials** — Scan `raw/` for un-ingested files
+2. **Read materials** — Supports Markdown, PDF, images
+3. **Analyze & decide** — Automatically analyzes key points, identifies entities and concepts, checks for conflicts. Proceeds directly in normal cases; only asks in these situations:
+   - New material **contradicts** existing content → ask how to handle
+   - New concept **may duplicate** an existing page → ask whether to merge
+   - Planning to create **>5 new pages** → ask about ingestion scope
+4. **Create source summary page** — Generate structured summary under `wiki/sources/`
+5. **Create/update entity and concept pages** — Entities (people, orgs, tools) → `wiki/entities/`, Concepts (theories, methods, patterns) → `wiki/concepts/`
+6. **Maintain graph integrity** — Ensure bidirectional links are complete; update index.md, overview.md, log.md
+7. **Deterministic check** — Auto-run lint.py script; fix P0 issues immediately
+
+**Examples:**
+```
+> /wiki ingest                        # Auto-ingest all new materials
+> /wiki ingest paper-attention.pdf    # Ingest a specific file
+```
+
+### `/wiki query` — Query the Knowledge Base
+
+Answers questions based on accumulated knowledge in the wiki, rather than reasoning from scratch each time.
+
+**Workflow:**
+
+1. **Index lookup** — Read index.md to locate relevant pages
+2. **Deep reading** — Read relevant wiki pages and raw materials
+3. **Synthesize answer** — Structured answer with citations
+4. **Knowledge compounding** — Valuable answers can be saved as new pages under `wiki/analyses/`
+
+**Supported response formats:**
+
+| Question type | Output format |
+|--------------|---------------|
+| Fact lookup | Short answer + citations |
+| Comparison | Markdown table |
+| Synthesis | Structured long-form |
+| Timeline | Chronological list |
+| Overview | Hierarchical list |
+| Presentation | Marp slides |
+| Data analysis | matplotlib charts |
+| Relationship mapping | Obsidian Canvas |
+
+**Examples:**
+```
+> /wiki query What is the relationship between Memex and modern knowledge management?
+> /wiki query Compare the pros and cons of RAG vs Wiki approaches
+> Summarize everything in the knowledge base about XX
+```
+
+### `/wiki lint` — Health Check
+
+Periodically checks the wiki's health to find and fix issues. Recommended after every 5–10 material ingests.
+
+**Two-layer check mechanism:**
+
+1. **Deterministic script** (`python ~/.claude/skills/wiki/scripts/lint.py --wiki-dir <kb>/wiki --raw-dir <kb>/raw`) — Detects structural issues with code; results are 100% reproducible
+2. **LLM semantic supplement** — Checks content quality issues that scripts cannot judge
+
+**Check items (by priority):**
+
+| Level | Script checks (deterministic) | LLM supplement (semantic) |
+|-------|------------------------------|--------------------------|
+| P0 | Broken links, raw wikilink misuse, frontmatter completeness, index consistency | — |
+| P1 | Missing bidirectional links, orphan pages, missing sources field | Language consistency, contradiction detection, missing pages, stale info |
+| P2 | — | Missing cross-references, tag inconsistency, mergeable pages, knowledge gaps |
+
+**Output**: Structured report — P0 items should be fixed immediately, P1 reviewed individually, P2 are suggestions only.
+
+You can also run the script standalone for a quick check:
+```bash
+python ~/.claude/skills/wiki/scripts/lint.py --wiki-dir <kb>/wiki --raw-dir <kb>/raw          # Human-readable output
+python ~/.claude/skills/wiki/scripts/lint.py --wiki-dir <kb>/wiki --raw-dir <kb>/raw --json   # JSON format (for programmatic use)
+```
+
+**Examples:**
+```
+> /wiki lint
+> Check if there are any issues with the wiki
+```
+
+### `/wiki test` — Automated Testing
+
+Verifies the integrity of the entire system: directory structure, ingest workflow, cross-references, lint logic.
+
+```
+> /wiki test
+```
+
+---
+
+## Page Specification
+
+### Frontmatter
+
+Every wiki page has a YAML metadata header, compatible with Obsidian's Dataview plugin:
+
+```yaml
+---
+title: Page Title
+aliases: [Alternative names]              # Used by Front Matter Title plugin
+type: source | entity | concept | analysis
+created: 2026-04-13
+updated: 2026-04-13
+tags: [tag1, tag2]
+sources: [referenced raw material filenames]
+---
+```
+
+### Cross-References
+
+Uses Obsidian's wikilink syntax to ensure the graph view works correctly:
+
+```markdown
+[[page-name]]              # Basic link
+[[page-name|Display Text]] # Alias link
+```
+
+Every page has a `## Related` section at the bottom listing all related links. The LLM maintains bidirectional reference integrity.
+
+### Naming Convention
+
+- Filenames: lowercase English + hyphens, e.g. `reinforcement-learning.md`
+- Source summary pages share the same name as the raw file: `raw/paper-x.pdf` → `wiki/sources/paper-x.md`
+
+---
+
+## Index & Log
+
+### index.md — Content Index
+
+The wiki's table of contents, organizing all pages by category. The LLM reads this file first when answering queries to locate relevant pages.
+
+```markdown
+## Sources
+- [Material Title](sources/filename.md) — One-line summary (date)
+
+## Entities
+- [Entity Name](entities/filename.md) — One-line description [N source references]
+```
+
+### log.md — Operation Log
+
+Records all operations in reverse chronological order, with a consistent parseable format:
+
+```markdown
+## [2026-04-13] ingest | Article Title
+- Pages created: ...
+- Pages updated: ...
+```
+
+Quick view of recent operations with grep:
+```bash
+grep "^## \[" wiki/log.md | head -5
+```
+
+---
+
+## Obsidian Configuration
+
+After opening the knowledge base directory with Obsidian, the following settings are recommended:
+
+| Setting | Configuration |
+|---------|--------------|
+| Attachment path | Settings → Files and links → Attachment folder → `raw/assets/` |
+| Download attachments hotkey | Settings → Hotkeys → "Download attachments" → `Ctrl+Shift+D` |
+| Recommended plugins | Dataview (metadata queries), Marp Slides (presentations), Web Clipper (web clipping), **Front Matter Title** (display localized titles in graph/file list) |
+
+**Web Clipper** is great for quickly ingesting web articles: one click in the browser converts an article to Markdown, saves to `raw/`, then `/wiki ingest` does the rest.
+
+### Front Matter Title Plugin Configuration
+
+The knowledge base directory can include pre-configured Front Matter Title plugin settings (`.obsidian/plugins/obsidian-front-matter-title-plugin/data.json`), which take effect after installation.
+
+**Purpose**: By default, Obsidian displays English filenames as node and file list labels. This plugin reads the `title` field from each page's frontmatter and displays the localized title instead.
+
+**Install**: Settings → Community plugins → Browse → Search "Front Matter Title" → Install → Enable
+
+**Enabled replacement areas:**
+
+| Area | Effect |
+|------|--------|
+| Graph | Graph nodes display localized titles |
+| Explorer | Left sidebar file list displays localized titles |
+| Tab | Tab titles display localized names |
+| Search | Search results display localized titles |
+| Suggest | `[[` link suggestion popup displays localized titles |
+
+**How it works**: The plugin's global template `common.main` is set to `"title"`, reading the frontmatter `title` field. Since every wiki page includes `title` in its frontmatter, all pages display localized titles. To customize a specific feature's template, set a separate `templates.main` in the plugin settings for that feature (leave empty to use the global template).
+
+### Graph View Configuration
+
+After opening the graph view, set a filter in the top-left search bar to hide non-knowledge pages:
+
+```
+-file:index -file:log -file:overview
+```
+
+Other recommended settings (click the gear icon in the top-left of the graph):
+- **Show tags**: On — display tag nodes in the graph
+- **Show attachments**: Off
+- **Show orphans**: On — helps discover orphan pages
+
+---
+
+## Git Version Control
+
+The knowledge base can be a git repository — version history is a natural record of knowledge evolution.
+
+- The LLM does not auto-commit; you decide when to save versions
+- Recommended commit timing: after each ingest, after lint fixes
+- Commit message format: `ingest: ingested XXX`, `lint: fixed N issues`
+
+---
+
+## Extension: Search Tools
+
+At the current stage (< 100 pages), index.md + Grep is efficient enough. As the wiki grows, you can integrate search engines:
+
+- [qmd](https://github.com/tobi/qmd) — Local Markdown search engine with BM25/vector hybrid search and LLM re-ranking, provides CLI and MCP server
+- Or write custom search scripts under `.claude/skills/wiki/scripts/`
+
+---
 
 ## Use Cases
 
-- **Research** — Continuously ingest papers and progressively build an interconnected domain knowledge base.
-- **Reading** — Process books chapter by chapter, automatically connecting characters, themes, and concepts.
-- **Personal Growth** — Organize journals, articles, and podcast notes into a structured landscape of personal knowledge.
-- **Competitive Analysis** — Track competitors and maintain evolving comparisons and analyses.
-- **Team Knowledge Base** — Ingest meeting notes and project documents while allowing the LLM to maintain structured knowledge.
-
-## Fork & Build Your Own
-
-Second Brain Skill is designed as a **starting point, not a finished product**.
-
-The goal is to make Karpathy's LLM Wiki concept easier to explore, experiment with, and extend.
-
-You can fork this repository and adapt its knowledge structure, workflows, and conventions to your own needs.
-
-Whether you're building a personal research assistant, a domain-specific knowledge base, or a team knowledge system, this project provides a practical foundation to get started.
-
-**Fork it. Customize it. Build your own second brain.**
-
-Contributions, feedback, and new ideas are welcome!
-
-## Documentation
-
-- **[User Guide](docs/user-guide.en.md)** — Installation, features, Obsidian integration, and OpenClaw setup.
-- **[Design Philosophy](skills/wiki/IDEA.md)** — Background and design principles inspired by Karpathy's LLM Wiki (in Chinese).
-- **[Skill Technical Docs](skills/wiki/README.en.md)** — Page specifications, workflows, and directory structure.
-
-## Acknowledgments
-
-- [Andrej Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) — For introducing the LLM Wiki concept that inspired this project.
-- [Vannevar Bush](https://en.wikipedia.org/wiki/Vannevar_Bush) — For proposing the Memex concept in 1945, an early vision of associative personal knowledge management.
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/chart?repos=chavesliu/second-brain-skill&type=date&legend=top-left)](https://www.star-history.com/?repos=chavesliu%2Fsecond-brain-skill&type=date&legend=top-left)
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+| Scenario | Description |
+|----------|-------------|
+| Research | Continuously read papers/articles; progressively build a complete domain knowledge graph |
+| Reading | Ingest chapter by chapter; auto-build character, theme, and plot association networks |
+| Personal growth | Journals, articles, podcast notes; build a structured landscape of self-knowledge |
+| Competitive analysis | Continuously track competitors; auto-maintain comparison analyses |
+| Course notes | Ingest lecture by lecture; auto-organize knowledge systems and concept relationships |
+| Team knowledge base | Ingest meeting notes, Slack discussions, project docs; LLM auto-maintains |
