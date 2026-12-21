@@ -172,3 +172,6 @@ sources:
 - [[tizquick]]
 - [[yolanda]]
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-winding-box]]
+- [[the-feral-gods]]
+- [[the-cookbook]]

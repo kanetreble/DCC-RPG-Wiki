@@ -110,3 +110,5 @@ The novels add artifact-adjacent plot items the rulebook doesn't cover:
 - [[overview]]
 - [[the-dungeon-anarchists-cookbook]]
 - [[royal-court]]
+- [[the-winding-box]]
+- [[the-cookbook]]

@@ -21,3 +21,4 @@ sources: [This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub]
 - [[justice-light]]
 - [[notable-crawlers]]
 - [[novel-7-this-inevitable-ruin]] — source page
+- [[the-cookbook]]

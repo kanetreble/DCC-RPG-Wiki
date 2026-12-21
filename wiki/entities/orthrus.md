@@ -22,3 +22,4 @@ sources: ["The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of t
 - [[emberus]] · [[the-bubbles]] · [[gods-and-worship]] · [[mobs-and-bosses]]
 - [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-feral-gods]]

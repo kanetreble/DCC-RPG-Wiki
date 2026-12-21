@@ -257,3 +257,5 @@ Publication order and story order are the same for Books 1–8 (see §5). The ta
 - [[sydnee-iglacía]] · [[ripper-wonton]] — the crawl historians outside the Crawl
 - [[dungeon-crawler-carl]] — the franchise
 - [[overview]]
+- [[the-winding-box]]
+- [[the-mudskippers]]

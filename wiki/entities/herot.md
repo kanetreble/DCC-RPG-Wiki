@@ -26,3 +26,4 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 - [[menerva]], [[porthus]], [[tipid]]
 - [[plot-artifacts]] — the Dungeon Anarchist's Cookbook editions
 - [[novel-8-a-parade-of-horribles]] — source page
+- [[the-cookbook]]

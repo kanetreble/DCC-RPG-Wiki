@@ -25,3 +25,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[yarilo]]
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-feral-gods]]

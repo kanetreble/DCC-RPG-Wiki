@@ -23,3 +23,4 @@ sources: [This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub, A Parade of Horr
 - [[notable-crawlers]]
 - [[herot]], [[menerva]]
 - [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — source pages
+- [[the-feral-gods]]

@@ -152,3 +152,6 @@ raw_file: "raw/This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub"
 - [[novel-6-the-eye-of-the-bedlam-bride]] — previous book
 - [[novel-8-a-parade-of-horribles]] — next book
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-winding-box]]
+- [[the-feral-gods]]
+- [[the-mudskippers]]

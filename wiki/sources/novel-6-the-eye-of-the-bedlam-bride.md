@@ -145,3 +145,4 @@ raw_file: "raw/The Eye of the Bedlam Bride - Matt Dinniman.epub"
 - [[the-hunting-grounds]] — sixth-floor recap (front matter)
 - [[novel-5-the-butchers-masquerade]] — previous book
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-mudskippers]]

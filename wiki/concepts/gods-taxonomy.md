@@ -114,3 +114,5 @@ See [[gods-and-worship]] for the full mechanics: **Acolyte → Devotee → Zealo
 - [[carl-rpg-core-rulebook]] — source material (sample deities, summoning rules)
 - [[novel-4-the-gate-of-the-feral-gods]] · [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — novel source pages
 - [[overview]]
+- [[the-winding-box]]
+- [[the-feral-gods]]

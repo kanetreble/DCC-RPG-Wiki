@@ -85,3 +85,4 @@ Festering Ghouls (not undead — anti-undead attacks fail), Krakaren Crotch Dump
 - [[silfa]]
 - [[tizquick]]
 - [[bard-patronage]]
+- [[the-cookbook]]

@@ -250,6 +250,10 @@
 - [Utility Skills](concepts/utility-skills.md) — The 81 Utility Skills that help crawlers survive, adapt, and solve problems that can't be fixed by hitting them until they stop moving. Checks labeled Unopposed can, at… [1 source]
 - [Vehicles](concepts/vehicles.md) — "Sometimes you feel the need... the need for speed. That's when you want a vehicle." Vehicles are non-autonomous locomotion: no Actions of their own, moving per the… [3 sources]
 - [The World Dungeon](concepts/world-dungeon.md) — An 18-floor labyrinth punched into Earth's crust by the Borant Corporation (regent of the solar system) after the Collapse. Every Earth building with a roof was… [7 sources]
+- [The Cookbook & Crawler Coolie](concepts/the-cookbook.md) — The generational artifact: a System-generated cookbook passed crawler-to-crawler through 25+ annotated editions (Porthus, Justice Light, Batbilge, Allister, Priestly, Herot, Azin, Coolie, Forkith, Carl). Theories on who "Anonymous" is and why Coolie's 19th edition is the one everyone answers. [5 sources]
+- [The Feral Gods](concepts/the-feral-gods.md) — The gods of the Fifth Floor (the exploded god, the Level 150 turkey god, the city-sized insect swarm) plus the banished/mad gods of the Nothing (Yarilo, Psamathe, Meatus, Harpocrates). What makes a god "feral"? Theories on the term's two in-text senses. [8 sources]
+- [The Mudskippers & kua-tin](concepts/the-mudskippers.md) — The alien rulers who took Earth: the kua-tin (Zev's species) and the "mudskipper" slur they tried to ban and later reclaimed. Why the planet is the Grand Prize; the Crawl as buy-back contract / repossession theatre. [9 sources]
+- [The Winding Box](concepts/the-winding-box.md) — Book 4's MacGuffin: the third piece of the Gate of the Feral Gods, held by the Mad Dune Mage Ghazi, with no stated origin. What is it? Who made it? What does it wind? Theories on the box, the watches, and the arming mechanic. [3 sources]
 
 ## Analyses
 

@@ -48,3 +48,4 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsd
 - [[larracos]] · [[gumgum]] · [[hump-town]] · [[notable-crawlers]]
 - [[novel-1-dungeon-crawler-carl]] · [[novel-2-carls-doomsday-scenario]] · [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
 - [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] — source pages
+- [[the-feral-gods]]
