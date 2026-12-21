@@ -66,6 +66,7 @@ Carl entered the World Dungeon by pure chance: his ex-girlfriend cheated on him,
 
 ## Related
 
+- [[crawl-chronology]]
 - [[the-popov-brothers]]
 - [[signet]]
 - [[samantha]]

@@ -193,6 +193,7 @@ sources: ["The Dungeon Anarchist's Cookboo - Matt Dinniman.epub"]
 
 ## Related
 
+- [[crawl-chronology]]
 - [[dungeon-crawler-carl]] — the franchise
 - [[novel-1-dungeon-crawler-carl]] — predecessor · [[novel-2-carls-doomsday-scenario]] — predecessor · [[novel-4-the-gate-of-the-feral-gods]] — sequel
 - [[carl]], [[princess-donut]], [[mongo]], [[mordecai]], [[katia-grim]], [[hekla]], [[the-system-ai]]

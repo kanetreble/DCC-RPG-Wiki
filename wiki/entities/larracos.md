@@ -34,6 +34,7 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub", The Eye of the Bedl
 
 ## Related
 
+- [[crawl-chronology]]
 - [[mordecai]]
 - [[world-dungeon]]
 - [[semuru-dwarves]] · [[downward-spiral]]

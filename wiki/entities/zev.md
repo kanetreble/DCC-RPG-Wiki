@@ -36,6 +36,7 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of t
 
 ## Related
 
+- [[crawl-chronology]]
 - [[odette]] · [[carl]] · [[princess-donut]] · [[the-system-ai]] · [[interview-shows]]
 - [[dungeon-npcs]] · [[sponsors]]
 - [[chris-andrews]] · [[lexis]] · [[loita]] · [[maestro]] · [[mordecai]] · [[mukta]] · [[notable-crawlers]]

@@ -58,6 +58,7 @@ Festering Ghouls (not undead — anti-undead attacks fail), Krakaren Crotch Dump
 
 ## Related
 
+- [[crawl-chronology]]
 - [[over-city]] — the floor above
 - [[the-bubbles]] — the floor below
 - [[katia-grim]] · [[carl]] · [[princess-donut]] · [[hekla]] · [[eva-sigrid]] · [[prepotente]] — novel characters active on this floor

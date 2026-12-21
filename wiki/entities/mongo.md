@@ -33,6 +33,7 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of t
 
 ## Related
 
+- [[crawl-chronology]]
 - [[princess-donut]] — his rider
 - [[carl]] · [[mordecai]] · [[notable-crawlers]]
 - [[rend]] · [[lucia-mar]] · [[kiwi]]
