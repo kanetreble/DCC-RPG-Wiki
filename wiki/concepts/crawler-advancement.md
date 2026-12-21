@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-20
 updated: 2026-12-21
 tags: [dcc-rpg, mechanics, advancement]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, crawlers_digital_low-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, crawlers_digital_low-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Crawler Advancement
@@ -63,6 +63,15 @@ Most Skills improve through use. Each Skill on your character sheet has a box in
 
 Grinding hours convert directly into Skill Ranks (hours equal to current Rank → immediate Skill Advancement Check; see [[grinding]]). Rank upgrades land at **5/10/15** (see [[skills]]). On the Tutorial Floors only the Rank 5 upgrade is accessible; Rank 10+ benefits wait for the Third Floor.
 
+## In the Novels (Books 5-8)
+
+- **Carl's level progression**: level 55-56 (Book 5, Vengeance of the Daughter) → 63 (end of Book 5) → 68 (Book 6, Eighth Floor) → **84** (Book 8, after doing 95% of the damage to Prison Pocket — three level-ups, Platinum Boss Boxes, a half dozen achievements). → [[carl]]
+- **Level timer suspended** on the tenth floor (Book 8): "Please wait for the announcement from that inebriated fish." Level timers cease entirely once the Ascendency battles kick off.
+- **Donut's levels**: 55 (Book 5) → back to #1 on the leaderboard by Book 8. → [[princess-donut]]
+- **Boss Levels as advancement targets** (Books 5-8): Queen Imogen Level 145 (Country Boss), the Bedlam Bride Level 140 (City Boss demi-god), Prison Pocket Level 170 (Province Boss), Grimaldi Level 85 (City Boss, Over City), Lusca Level 82 (City Boss, Bubbles).
+- **Katia earns her second golden player-killer skull** (Book 5). → [[katia-grimm]]
+- **Mordecai's crossbow bolt** (Book 7) — his mother's ashes built into the tip (a funeral rite: a weapon from the ashes of those you lost); his brother died because of Carl, Odette and Chaco. → [[mordecai]]
+
 ## Related
 
 - [[grinding]] — hour-based Skill and Level advancement
@@ -76,3 +85,5 @@ Grinding hours convert directly into Skill Ranks (hours equal to current Rank �
 - [[carl-rpg-core-rulebook]] — source material
 - [[crawlers-customization]] — source material
 - [[traps]]
+
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages

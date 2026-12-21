@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-21
 updated: 2026-12-21
 tags: [dcc-rpg, story-elements, artifacts]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Plot Artifacts
@@ -66,11 +66,32 @@ Powerful permanent bonuses for **killing other crawlers**. First successful use 
 
 **Marked for Death** — many of these artifacts grant this Skill (no Ranks): activating it lists crawlers within HUD map range; only 100%-health targets are eligible; normally one mark at a time, forming over 3 rounds (30 seconds) with a 5-hour cooldown (Ninth Floor: unlimited marks, faster formation).
 
+## Novel Artifacts (Books 5-8)
+
+The novels add artifact-adjacent plot items the rulebook doesn't cover:
+
+- **The Fuse / the Controller** (Book 7) — a physical trigger Carl is given (or pops): "The AI wants you to trip it. It is in pain." The AI's pain made tangible; see [[paulie]] and [[the-system-ai]].
+- **Celestial prize boxes** (Book 6) — earned for floor-spanning feats (Donut's for opening the Gate of the Feral Gods and flooding Larracos): dark wood, spiderweb carvings, three purple jewels — one glowing, two cracked.
+- **The Gate of the Feral Gods** (Books 5-8) — the one-way portal on the Fifth Floor ([[the-bubbles]]); in Book 8 it is stolen from Elle McGibbons by Akuma, then returned via the eleventh-floor parade.
+- **Cards and totems** (Book 6) — the Eighth Floor's collectible power system; totems grant temporary combined forms with a timeout (Carl's with Donut: 180 seconds).
+- **The Scavenger's Daughter** (Books 7-8) — a relic "too distant to activate" by the feral gods; it closes her eyes and weeps, then fills with power. → [[scavengers-daughter]]
+- **The dungeon exploit** (Book 8) — found by Herot and Menerva; the reason the eleventh floor behaves the way it does. → [[herot]], [[menerva]]
+- **The Li Na chain** (Book 8) — Li Na's chain smooshes villains into Rosetta's teeth. → [[li-na]]
+- **The War Crime spell** (Book 7) — Donut's spell; yields celestial slap-chop and godslayer boxes. → [[princess-donut]]
+
 ## Related
 
+- [[paulie]]
+- [[justice-light]]
+- [[elie-mcgibbons]]
+- [[britney]]
+- [[akuma]]
 - [[iron-tangle]] — the floor that is the Cookbook's setting
 - [[desperado-club]] — Guild of Suffering entrance; Orren's office
 - [[race-and-class]] — Earth-based Classes receive Silver Earth Boxes
 - [[achievements-loot-boxes]] — artifacts arrive via achievements and boxes
 - [[gods-and-worship]] — Abramelin's path to godhood
 - [[carl-rpg-core-rulebook]] — source material
+- [[the-system-ai]] — the Fuse/Controller
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages
+- [[scavengers-daughter]], [[herot]], [[menerva]], [[li-na]] — novel artifact pages

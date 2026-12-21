@@ -5,7 +5,7 @@ type: entity
 created: 2026-12-20
 updated: 2026-12-21
 tags: [dcc-rpg, location, floor, fourth-floor]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # The Iron Tangle
@@ -38,6 +38,11 @@ Festering Ghouls (not undead — anti-undead attacks fail), Krakaren Crotch Dump
 - **The Insidious Apothecary** — the Krakaren hive mind itself: birthing disease-laden minions, selling harmful products, and proselytizing.
 - **Chaco** — host of the Prize Carousel and former Song Bard; can be found as a Bard patron (see [[bard-patronage]]).
 
+## In the Novels (Books 5-8)
+
+- **Book 5** reveals the Fourth Floor's darkest secret: **Lucia Mar killed Ifechi** (Florin's physicker) at the end of the Fourth Floor. Florin sobs over Lucia at the Butcher's Masquerade cage fight ("We need to keep her safe at all costs"). → [[lucia-mar]], [[ifechi]], [[florin-dupont]]
+- **Book 8**: the dungeon's **modular structure** — framework/shell, stored mobs, reusable locations — is the exploit Herot and Menerva found; awakened NPCs are "like a disease to the integrity of the crawl." → [[herot]], [[menerva]]
+
 ## Related
 
 - [[over-city]] — the floor above
@@ -48,6 +53,8 @@ Festering Ghouls (not undead — anti-undead attacks fail), Krakaren Crotch Dump
 - [[core-mechanic]] — floor number scales every Difficulty
 - [[gods-and-worship]] — deities and devotion
 - [[carl-rpg-core-rulebook]] — source material
+- [[lucia-mar]], [[ifechi]], [[florin-dupont]], [[herot]], [[menerva]] — novel-era characters
+- [[novel-5-the-butchers-masquerade]], [[novel-8-a-parade-of-horribles]] — novel source pages
 
 - [[floor-neighborhoods-and-quests]]
 - [[plot-artifacts]]

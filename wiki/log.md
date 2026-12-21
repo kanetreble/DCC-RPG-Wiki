@@ -2,6 +2,14 @@
 
 > Operation log, newest first.
 
+## [2026-12-21] ingest | Novels 5-8 (subagent sa-1)
+
+- Ingested 4 novel EPUBs: The Butcher's Masquerade (Book 5), The Eye of the Bedlam Bride (Book 6), This Inevitable Ruin (Book 7), A Parade of Horribles (Book 8 — THE PATREON UNEDITED VERSION)
+- Created 4 source pages: sources/novel-5-the-butchers-masquerade, novel-6-the-eye-of-the-bedlam-bride, novel-7-this-inevitable-ruin, novel-8-a-parade-of-horribles
+- Created ~70 entity pages: major characters (quasar, odette, zev, samantha, signet, vrah, queen-imogen, diwata, ferdinand, juice-box, the-popov-brothers, bomo, mongo, kiwi, tina, miriam-dom, justice-light, porthus, york, akuma, grigori-the-placid, dong-quixote, corcunda, stalwart, baroness-victory, tipid, minus, linus, kapitan-fresh, kiki, chandra, sydnee-iglacía, ripper-wonton, hedy, jamal, pontiff, nester, dwight, dr-metcalf, herot, menerva, prison-pocket, party-foul, krakaren-prime, bedlam-bride, theia, yarilo, li-jun, opiee, epitome-tagg, sneaky-tyler-c, sick-ass-worgo, stockade, architect-houston, nurse-yugoslav, rend, britney, katia-grimm, elie-mcgibbons, lucia-mar, florin-dupont, ifechi, li-na, paulie, vinata, sister-ines, miss-beatrice, mordecai, scolopendra…) plus gods (eileithyia, yemaya, ysalte, downward-spiral, emberus, meatus, harpocrates, gula) and locations/factions/objects (larracos, semeru-dwarves, the-hunting-grounds, the-pineapple-cabaret, prime-minister-glory, scavengers-daughter)
+- Updated existing pages with novel material: carl, princess-donut, the-system-ai, notable-crawlers, tutorial-floors, over-city, iron-tangle, the-bubbles; concepts: gods-and-worship, mobs-and-bosses, world-dungeon, popularity, achievements-loot-boxes, interview-shows, dungeon-npcs, crawler-advancement, sponsors, plot-artifacts
+- Backlink symmetry pass (scripts/fix-backlinks.py: 252 reverse links added across 52 pages); index.md refreshed (all 144 pages listed); lint clean (0 P0 / 0 P1 / 0 P2)
+
 ## [2026-12-21] ingest | Granularity pass — quick-reference completeness (subagent fan-out)
 
 - New catalogue pages: concepts/races (all 30 Races with Size/Stat/Skill bonuses), concepts/classes (10 families + Boring Ol' variants + 42 specializations), concepts/spell-list-attack, concepts/spell-list-heal, concepts/spell-list-passive (full 54-spell split with Rank upgrades), concepts/attack-skills, concepts/utility-skills

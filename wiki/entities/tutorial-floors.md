@@ -5,7 +5,7 @@ type: entity
 created: 2026-12-21
 updated: 2026-12-21
 tags: [dcc-rpg, setting, tutorial-floors, starter-set]
-sources: [atlas-tutorial_floors_digital_hi-res_watermarked.md, gamemasters_toolkit_digital_hi-res_watermarked.md]
+sources: [atlas-tutorial_floors_digital_hi-res_watermarked.md, gamemasters_toolkit_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Tutorial Floors
@@ -68,8 +68,16 @@ Sample Game Guides: **Mordecai** (former crawler, exit deal on the Eleventh Floo
 - **Rules vs flavour**: Stat points from leveling are **locked until the Third Floor** — on the Tutorial Floors, loot-box gear is the only way to improve Stats. Tutorial Achievements are deliberately generous, flooding crawlers with starter gear.
 - Every major NPC relationship (Game Guides, PR agents, rival crawlers), every tutorial mechanic (popularity, interview shows, saferoom strikes, janitor mobs), and the Third Floor's Race-and-Class selection hang off these two floors.
 
+## In the Novels (Books 5-8)
+
+- **Mordecai** appears as Donut's companion/mentor (Book 5) — the Game Guide concept made real; his form changes every floor (Pocket Kuma → Hills Cyclops, Level 50, in Book 6). → [[mordecai]]
+- **Odette** — the after-hours show host enters the dungeon herself (Book 6, attempting Celestial Ascendency) to compete with rich CEO Huanxin on equal footing. → [[odette]]
+- **The deals** (Book 8): reaching the eleventh floor offers 203 crawlers a deal — one season indenture as a **Game Guide**, full medical, life stipend, gag order. 172 of 203 take it. The Game Guide role the Tutorial Floors introduce becomes an endgame career.
+- **The 18th-floor door** opens at the end of Book 8: "You are now free to exit the dungeon."
+
 ## Related
 
+- [[mordecai]]
 - [[world-dungeon]] — the 18-floor labyrinth these two floors open
 - [[the-system-ai]] — author of the announcement and janitor-mob spawner
 - [[dungeon-npcs]] — Game Guides, guildmasters, PR agents, Bopcas

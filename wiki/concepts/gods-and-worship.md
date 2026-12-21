@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-20
 updated: 2026-12-21
 tags: [dcc-rpg, setting, religion]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Gods & Worship
@@ -150,8 +150,37 @@ The giant centipede whose nine-tier attack transformed the Over City into a Cher
 
 Gods appear on the HUD as spinning, pulsing stars.
 
+## In the Novels (Books 5-8)
+
+New deities and worship developments:
+
+- **Diwata / Circe Took** (Book 5) — Level 250 Immortal; Vrah's mother (Empress D'Nadia's daughter Xindy was killed by Carl); her true identity is **Circe Took**, the mantis hive queen/businesswoman/amusement-park owner, cooked alive by her own flaming genitals while giving birth. She enters the cage fight as Diwata. Her death triples Sydnee Iglacia's rent (Book 8 — the Skull Empire gobbles the Prism's real estate). → [[diwata]]
+- **Eileithyia** (Book 6) — sponsored goddess whose real name is **Huanxin Jinx**: "All female members of your party strike with a melee power of 500%. Girl power, bitches!" Plus a quest for Carl that pays off in Book 7 (Donut's pregnancy). → [[eileithyia]]
+- **Yemaya** (Book 6) — goddess from the fountain; free, no-cooldown healing spells; teleports Bomo to Larracos. → [[yemaya]]
+- **Ysalte** (Book 6) — Goddess of Hopelessness and Insanity, Level 250; "the Vinegar Bitch"; rises from Sister Ines's corpse. → [[ysalte]]
+- **The Downward Spiral** (Books 6-7) — the single goddess of the Semeru Dwarves; "The Inevitable"; foreshadows Book 7's title. → [[downward-spiral]]
+- **Emberus** (Book 7) — the volcano god; destroys the ninth floor ("Warning: Emberus will destroy the 9th floor in three minutes"); father of Orthrus; the Pauper's ring of the Steadfast Emberus. → [[emberus]]
+- **Feral gods from the Nothing** (Books 7-8) — **Meatus** ("a giant penis"), **Harpocrates** (summoned a deity), **Yarilo** (chased Samantha; killed by the boring god guy). → [[meatus]], [[harpocrates]], [[yarilo]]
+- **Gula** (Book 8) — a new god, worshipped by Grigori the Placid. → [[gula]]
+- **Eris** (Book 8) — goddess of chaos; random effects (e.g. inventory swap); "Eris knows everything. She doesn't count."
+- **Taranis & Apito, the Blessed Oak Mother** (Book 5) — the first Butcher's Masquerade was held in the Halls of Ascendency by them for all their children; "Apito has turned her back. The Butcher's Masquerade has failed to cast." Apito is also the 201st Security Group's demented object of worship (Over City).
+- **Khepri** (Book 8) — 90 seconds invulnerability in the Scolopendra battle.
+- **Dodola & Adad** (Book 6) — storm gods; Dodola is sponsored (the grixist sponsor drives her; the name Huanxin blazes green over her), Adad is AI-controlled.
+- **The All Tree** (Book 5) — Signet's lore: a massive tree growing through all worlds at once; Grimaldi is connected to it.
+
 ## Related
 
+- [[ysalte]]
+- [[yemaya]]
+- [[vinata]]
+- [[scavengers-daughter]]
+- [[queen-imogen]]
+- [[meatus]]
+- [[gula]]
+- [[emberus]]
+- [[eileithyia]]
+- [[downward-spiral]]
+- [[diwata]]
 - [[over-city]] — Apito and the 201st
 - [[iron-tangle]] — Grull's Mantaurs
 - [[the-bubbles]] — Emberus and Orthrus
@@ -164,3 +193,5 @@ Gods appear on the HUD as spinning, pulsing stars.
 - [[plot-artifacts]]
 - [[crawler-advancement]]
 - [[races]]
+
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages

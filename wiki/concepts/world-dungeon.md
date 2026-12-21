@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-20
 updated: 2026-12-21
 tags: [dcc-rpg, setting, world]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md, gamemasters_toolkit_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md, gamemasters_toolkit_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # The World Dungeon
@@ -55,8 +55,23 @@ An 18-floor labyrinth punched into Earth's crust by the **Borant Corporation** (
 - **Faction Wars** (Ninth Floor) and the **Celestial Ascendancy** (Twelfth Floor) — the long-term story destinations for gods, outworlder patrons, and ambitious crawlers.
 - **Mudskippers** — the alien audience/ruling class who reclaimed Earth; the grand prize for completing the Crawl.
 
+## In the Novels (Books 5-8)
+
+What the novels reveal about the dungeon's structure and the floors beyond the rulebook's three:
+
+- **Floors 6-11 in the novels**: Sixth Floor "The Hunting Grounds" (Book 5 — hunters, Zockau, the high elf city); Eighth Floor "Ghosts of Earth" (Book 6 — Havana, Earth's memories); Ninth Floor "Faction Wars"/Larracos (Book 7 — the Semeru Dwarves, Emberus destroys it); Tenth Floor "Don't come in last" (Book 8 — seven heats of racing); Eleventh Floor "A Parade of Horribles" (Book 8 — the parade + Scolopendra).
+- **The dungeon is modular** (Book 8): framework/shell, stored mobs, reusable locations — the exploit Herot and Menerva found; awakened NPCs are "like a disease to the integrity of the crawl."
+- **Floor hazards** (Book 8): the 13th and 17th floors are problems; the 15th floor is Sheol ("they segregated themselves out"); tourists on the 18th floor can move to the 16th but must pass through the 17th (minced, then revived on the 18th). Floor 16 is "Agony of Mirrors" — a giant empty room with a single mirror from a Motel 6 in Boise, Idaho. Floor 17 is "The Backstage Death Maze."
+- **The 18th-floor door** opens at the end of Book 8: "You are now free to exit the dungeon. The door on the 18th floor is now open. Good luck getting there." "Every exit is an entrance."
+- **Ascendency battles** (Books 7-8): kick off immediately if Scolopendra is defeated; level timers cease; floors stop collapsing; no more deals after the 12th-floor deal; the dungeon collapses 12 hours after a winner is crowned. The Twelfth Floor is the Ascendency floor — where the transferred NPCs (Holger, Edgar, Big Tina, Kiwi/Mongo's babies) go.
+- **The Nothing breaks** (Book 7): drains into The Halls of the Ascendency, Sheol, and Scolopendra's Lair; "Scolopendra stirs." The feral gods escape.
+- **Level timer suspended** on the tenth floor: "Please wait for the announcement from that inebriated fish."
+
 ## Related
 
+- [[the-hunting-grounds]]
+- [[scolopendra]]
+- [[larracos]]
 - [[crawler-interface]] — living inside the dungeon
 - [[over-city]], [[iron-tangle]], [[the-bubbles]] — the playable floors
 - [[mobs-and-bosses]] — what lives here
@@ -71,3 +86,5 @@ An 18-floor labyrinth punched into Earth's crust by the **Borant Corporation** (
 - [[iron-tangle]]
 - [[the-bubbles]]
 - [[tutorial-floors]]
+
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages

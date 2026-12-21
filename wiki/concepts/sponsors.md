@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-21
 updated: 2026-12-21
 tags: [dcc-rpg, story-elements, sponsors]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Eye of the Bedlam Bride - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Sponsors
@@ -43,6 +43,13 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 
 Sponsors are "mostly corporate dickheads that just want to exploit you": they make crawlers shill products, film infomercials, change appearance, pick a new Race or Class, adopt attitudes, undertake Quests coinciding with product launches, and stoke rivalries with rival-brand crawlers. Imagine how convoluted it gets with more than one Sponsor.
 
+## In the Novels (Books 5-8)
+
+- **Sponsored goddesses** (Book 6) — Eileithyia's real name is **Huanxin Jinx**; the grixist sponsor drives her ("All female members of your party strike with a melee power of 500%. Girl power, bitches!"). Odette's sponsor situation: Armita demands a bigger cut (33% vs 10%). → [[eileithyia]], [[odette]]
+- **Dodola** (Book 6) — storm goddess, sponsored; the name Huanxin blazes green over her; Adad is AI-controlled.
+- **Three-Sponsor limit** in practice: crawlers juggle sponsors across floors; from the Seventh Floor a Sponsor may sell or transfer sponsorship.
+- **Harry Tisch** (Book 8) — tax-fraud fugitive, safe harbor, 33% to the orcs, buying orc stock (post-D'Nadia, Skull Empire real estate).
+
 ## Related
 
 - [[popularity]] — the viewership economy: drives who gets sponsored (bidding) and the Top Ten leaderboard
@@ -52,3 +59,5 @@ Sponsors are "mostly corporate dickheads that just want to exploit you": they ma
 - [[bard-patronage]] — the Bard version of patronage
 - [[carl-rpg-core-rulebook]] — source material
 - [[social-interaction]]
+
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages

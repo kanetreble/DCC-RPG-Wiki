@@ -39,6 +39,7 @@ The Club's manager (moonlighting): a tall, slim, elegant humanoid whose hood obs
 
 ## Related
 
+- [[the-hunting-grounds]]
 - [[club-vanquisher]] — the rival "puritan" club across the portal network
 - [[dungeon-npcs]] — Orren's office sits in the back of the Club
 - [[plot-artifacts]] — the Guild of Suffering entrance hides in the Penis Parade

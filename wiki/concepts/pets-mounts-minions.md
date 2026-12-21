@@ -57,6 +57,7 @@ Necromantic Spells, magic items, and Quests may grant minions: subservient creat
 
 ## Related
 
+- [[mongo]]
 - [[spells]] — Clockwork Triplicate, Heal Critter, Twinkle Toes, Minion Army, Second Chance
 - [[princess-donut]] — famous pet-crawler (Enhanced Pet Biscuit at INT 2+)
 - [[royal-court]] — Mongo's stat blocks
