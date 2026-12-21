@@ -52,7 +52,28 @@ Game Master Crawlers are rivals/allies more than adversaries — "centered on ro
 
 ## Deities
 
-God interactions fall into three categories: **Boons** (rewards for fervent followers: signature Skill rank-up, Stat Advantage, signature Buff/Debuff, weapon bonuses, Evade Advantage, Forgiven), **Penitence & Shunning** (first offense doubles the tithe + Shunned; second quadruples it + a second Shunned effect; third generally results in a Smite), and **Smites** (death sentence for NPCs; PCs may survive via preparation, quick thinking, or a Memory Stone). Signature smites are god-specific (Apito's Nearly Obliterated, Emberus's fire stripping, Eris's five-sided coin, Grull's axe, Taranis's lightning bolt DEX 31 check, and more).
+"Have the players stopped reading? Great. Now we can talk about the bad stuff. Gods aren't really gods. And they can do bad stuff to crawlers." Most god-level interactions fall into three categories: **Boons**, **Penitence and Shunning**, and **Smites**.
+
+**Boons** — gods reward especially fervent followers (GM rolls or chooses; adjust duration until a Quest is completed):
+
+| Roll | Boon | Effect |
+|---|---|---|
+| 1 | Signature Skill | An immediate Rank-Up Check for a god's signature Skill (once per Skill per Floor). |
+| 2 | Stat Bonus | Advantage on all Stat or Skill Checks for one stat for 30 hours (GM chooses or rolls 1d8: 1—Strength, 2—Constitution, 3—Dexterity, 4—Intelligence, 5—Charisma, 6—8—Deity's Favored Stat randomly). |
+| 3 | Signature Buff or Debuff | Receive the deity's signature Buff for 30 hours, or all enemies encountered in the next 30 hours gain the deity's signature Debuff. |
+| 4 | Weapon Bonus | Gain Advantage for one Attack or Spell Skill for 30 hours. |
+| 5 | Weapon Damage | Double the Stat Mod applied on Attack or Spell Skill damage for 30 hours. |
+| 6 | Signature Skill | Gain access to one of the deity's signature Skills for 30 hours at Rank 5. |
+| 7 | Evade Bonus | Gain Advantage on Evade Checks for 30 hours. |
+| 8 | Forgiven | Return to the good graces of your god: no longer required to pay penance, nor Shunned or smote for past offenses. |
+
+**Penitence & Shunning** — first offense: the required tithe **doubles** as penance plus the Shunned effect; second: tithe **quadruples** plus a second Shunned effect; third: generally **Smote**. While Shunned the crawler loses all benefits of worshiping the god, plus one temporary effect:
+
+**Table 64: Divine Debuffs (Shunned effects)** — 1 Stat: the highest Stat is halved. 2 Skill: the highest-ranked Skill is halved. 3 Movement: Movement speed halved. 4 Actions: only 1 Action every other round. 5 Resistance: a single Immunity or Resistance is removed (GM's choice). 6 Cooldown: all cooldown time doubles. 7 Debuffs: the duration of all Debuffs doubles. 8 Muted: gain the muted Debuff.
+
+**Smites** — those who forsake their deity, desecrate a temple, or directly disobey commands are Smote. In the series, Smites are a death sentence: NPCs almost always die a terrible, gruesome death (Table 65: Signature Smite / Banished — teleported to a distant portion of the dungeon, never returns / Wiped — all cognitive functions removed / Stilled — all muscle control removed). PCs may survive via good preparation, quick thinking, or a Memory Stone (Table 66: Signature Smite / Servant — a powerful servant of the god, typically City Boss or stronger, appears and fights the offender to the death / Watched — the god glares, says "I'm watching you," and leaves; Omniscient Gaze Debuff until the end of the next Floor / Others — the deity kills, maims, or punishes the offender's allies and loved ones).
+
+**Table 67: Signature Smites** — **Apito**: banished to the Nothing (NPCs) or nearly so (PCs); PCs gain the Nearly Obliterated Debuff for the rest of the floor (one HB slot, no regeneration until next Floor). **Eileithyia**: NPC offenders are embraced and drift off to an endless sleep; PC offenders wake up but lose at least one day of time on the floor (two if more than 4 days remain). **Emberus**: all fire resistance/immunity removed; NPC offenders incinerated with Sheol fire; PC offenders survive d12+F damage for ten rounds instead. **Eris**: the offender is given a five-sided coin to flip, all outcomes deadly or nearly so. **Grull**: a mighty axe blow decapitating the offending NPC or removing a limb or two from a PC. **Hellik**: NPC offenders crumble to dirt that spouts a seedling; PC offenders sprout 1d2 seedlings per day for the remainder of the Floor, each filling one unhealable HB slot. **Nekhebit**: eyes pecked out then swarmed by vultures — fatal to NPCs; PCs left incurably Blinded until the Floor ends. **Ogun**: white-hot hand upon the NPC's head searing skin to bone; PCs pass a CON-check each round for 5 rounds (near miss 1 HB, miss 2, major fail 3, critical fail 4; unhealable while the hand touches). **Taranis**: struck by a lightning bolt from the heavens — kills an NPC; a PC must attempt a DEx-check vs Difficulty 31 to avoid taking d12s of damage equal to the current floor.
 
 ## Related
 
