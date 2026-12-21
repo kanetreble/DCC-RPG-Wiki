@@ -188,3 +188,6 @@ A four-armed Naga dancer with gold and black scales, almost as beloved as Manasa
 - [[club-vanquisher]] — Await Revival's venue
 - [[sponsors]] — the corporate equivalent
 - [[carl-rpg-core-rulebook]] — source material
+- [[iron-tangle]]
+- [[overview]]
+- [[the-bubbles]]

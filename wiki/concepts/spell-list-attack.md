@@ -280,3 +280,5 @@ Upgrades at **Rank 5 / 10 / 15**: the first line of each upgrade adds a damage d
 - [[combat]] — Spell Attack Checks, Evade, Area attacks (Blast/Burst/Cone/Line)
 - [[core-mechanic]] — the d20 check
 - [[spell-list-passive]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

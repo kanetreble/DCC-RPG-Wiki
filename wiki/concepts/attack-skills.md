@@ -209,3 +209,5 @@ Smoke is used for **concealment, distraction, and confusion**. Attacking into or
 - [[combat]] — Attack Actions, Evade, Damage Effects in play
 - [[core-mechanic]] — Attack Skill Checks vs Evade
 - [[race-and-class]] — starting weapon skills and background skills
+- [[overview]]
+- [[crafting]]

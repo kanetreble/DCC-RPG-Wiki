@@ -122,3 +122,9 @@ All Classes from Chapter 3: **10 Class families**, each with its generic "Boring
 - [[skills]] — Skill bonuses granted by Classes
 - [[gods-and-worship]] — Cleric/Paladin worship requirements
 - [[carl-rpg-core-rulebook]] — source material
+- [[bogdon-ro]]
+- [[katia-grim]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[overview]]
+- [[vadim-zbar]]

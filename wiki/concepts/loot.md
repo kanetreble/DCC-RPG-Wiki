@@ -87,3 +87,8 @@ Magical items have crazy names that tell you little: "THE TYPE OF THING OF THE A
 - [[pets-mounts-minions]] — Pet Boxes and pet gear
 - [[carl-rpg-core-rulebook]] — source material
 - [[floor-neighborhoods-and-quests]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[pawna]]
+- [[the-dungeon-anarchists-cookbook]]

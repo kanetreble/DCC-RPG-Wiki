@@ -4,8 +4,8 @@ aliases: [Crafting rules, Enchanting]
 type: concept
 created: 2026-12-21
 updated: 2026-12-21
-tags: [dcc-rpg, mechanics, crafting]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, mechanics, crafting]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # Crafting
@@ -80,6 +80,14 @@ Requires an appropriate **crafting table**, a personal space to hold it, raw mat
 - **Arcane** — imbue items with inherent Spells (Arcanist Table); one inherent Spell per item; default cooldown 2 hours per Spell Rank (±1 bonus level adjusts it ±).
 - **Tattoos** — permanent enchantments drawn on a person; same 2-Stat/2-Skill potion limits; one enchantment per tattoo, one magical tattoo per body part; ink can be transferred to another crawler by mixing it with blood.
 
+## In the novels
+
+- **Infusion** — Carl's Infusion skill rises to **Level 3** making the **Hobgoblin Disco Ball**: `Type: Magically-infused Deflagrating Tossable.` / `Effect: It's a real trip.` / `Status: 25. Unstable.` / `Molly not included.` Unlike a regular smoke curtain, **the caster is NOT immune**. Mordecai: "Just wait until you learn how to do this with vodka."
+- **Potion tables** — the **Fragmenting Potion Ball** requires table **Level 3**; table **5** adds a second heating element; table **6** is a full autoclave (100 potions at a time).
+- **Upgrade patches** — "Upgrade Patch. Small." depicts Earth "currently under the regency of the **Borant System**"; +5% Strength; immunity from cloud-based attacks; "***Warning: Upgrade patches are fleeting items. You may remove them, but they will be destroyed in the process.***"
+- **Earth Hobby Potion** — Katia's Gear Head knowledge lets her build the dune buggy from engine parts (Book 4).
+- **Pawna's Tears** and **burn gel** appear as Book 4 healing/crafting items.
+
 ## Related
 
 - [[loot]] — rare materials and crafting tables come from loot boxes
@@ -89,3 +97,11 @@ Requires an appropriate **crafting table**, a personal space to hold it, raw mat
 - [[pets-mounts-minions]] — pet gear and magical saddles
 - [[carl-rpg-core-rulebook]] — source material
 - [[utility-skills]]
+- [[pawna]] — Pawna's Tears (Book 4 healing item)
+- [[attack-skills]]
+- [[mordecai]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[the-dungeon-anarchists-cookbook]]

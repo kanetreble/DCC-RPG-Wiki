@@ -4,8 +4,8 @@ aliases: [Third Floor, Over City]
 type: entity
 created: 2026-12-20
 updated: 2026-12-21
-tags: [dcc-rpg, location, floor, third-floor]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, location, floor, third-floor]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub"]
 ---
 
 # The Over City
@@ -36,10 +36,18 @@ Crawlers who survive the Tutorial Floors emerge here into the **Entry Space**, w
 - **Signet the Half-Naiad** — questgiver for *Vengeance of the Daughter*.
 - **The 201st Security Group** — City Elf militia-cult worshipping their own demented version of Apito the Oak Mother, believing the Skyfowl are angels to be protected from the "earthbound."
 
+## In the novels (Books 1–2)
+
+- **Race & class selection** happens in the Entry Space: Carl (398 race options) picks **Primal** when the AI recommends Hobgoblin/Human/Sasquatch — the first time it has ever recommended an existing race. Donut picks **Cat** / **Former Child Actor** and later specializes as **Artist Alley Mogul**.
+- **[[mordecai]]** (incubus, Level 50) becomes their **manager** via Donut's Manager Benefit; he only appears on urban levels and is "the Gigachad of the Over City."
+- Carl earns the **Goblin Pass** forearm tattoo and **Desperado Club** neck access.
+- **[[katia-grim]]** joins Brynhild's Daughters here.
+
 ## Related
 
 - [[world-dungeon]] — the floor structure above and below
 - [[iron-tangle]] — the next floor down
+- [[mordecai]] · [[katia-grim]] · [[carl]] · [[princess-donut]] — novel characters active on this floor
 - [[race-and-class]] — chosen in the Entry Space
 - [[mobs-and-bosses]] — Elites, City Bosses, and mob stat blocks
 - [[notable-crawlers]] — crawlers active on this floor
@@ -50,3 +58,13 @@ Crawlers who survive the Tutorial Floors emerge here into the **Entry Space**, w
 - [[floor-neighborhoods-and-quests]]
 - [[pets-mounts-minions]]
 - [[royal-court]]
+- [[daniel-bautista]]
+- [[gumgum]]
+- [[miss-quill]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[remex]]
+- [[tsarina-signet]]

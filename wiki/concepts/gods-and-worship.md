@@ -4,8 +4,8 @@ aliases: [Deities, worship tiers]
 type: concept
 created: 2026-12-20
 updated: 2026-12-21
-tags: [dcc-rpg, setting, religion]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, setting, religion]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # Gods & Worship
@@ -150,6 +150,13 @@ The giant centipede whose nine-tier attack transformed the Over City into a Cher
 
 Gods appear on the HUD as spinning, pulsing stars.
 
+## In the novels
+
+The novels populate the pantheon with named entity pages: **[[emberus]]** (God of Sun and Ash — Carl becomes an **Acolyte** in Book 4: blood offering, 5% of gold, no Hellik-blessed gear, free Club Vanquisher access, boons every five days), **[[orthrus]]** (two-headed dog god met in the land quadrant of the Soulless Prophet), **[[grull]]** (war god — 1.5% chance per gauntlet punch to summon; Mantaurs of the Iron Tangle), **[[taranis]]** and **[[hellik]]** (the twin suns of the air quadrant), **[[algos]]** (god of pain — the sponsor-given choice for Maggie My: "Algos is the god of pain. He would kill everyone in town in seconds."), **[[psamathe]]**/Samantha (banished goddess), **[[slit]]** (Feral Minor Demon, Level 200, ripped in two by Psamathe's mother), **[[pawna]]** (Pawna's Tears), plus the **Celestial Ascendency** (Twelfth Floor) and the **[[the-skull-empire]]** pantheon (Prince Maestro, Crown Prince Stalwart — "presumably walking around in the skin of the war god Grull" — Princess Formidable, King Rust).
+
+- **God-war**: gods can kill each other on screen — the "Woody Harrelson" god kills the monkey god, then throws the gorilla at a bubble (Book 4).
+- **Feral gods** of the Gate of the Feral Gods (Book 4) are the dungeon's own deities, distinct from the gods crawlers worship.
+
 ## Related
 
 - [[over-city]] — Apito and the 201st
@@ -164,3 +171,10 @@ Gods appear on the HUD as spinning, pulsing stars.
 - [[plot-artifacts]]
 - [[crawler-advancement]]
 - [[races]]
+- [[emberus]] · [[orthrus]] · [[grull]] · [[algos]] · [[psamathe]] · [[slit]] · [[taranis]] · [[hellik]] · [[pawna]] — novel deity entity pages
+- [[fire-brandy]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[yarilo]]
+- [[the-skull-empire]]

@@ -182,3 +182,8 @@ Negotiate with your GM what makes sense given your other choices. Write held ite
 - [[carl]] · [[princess-donut]] — pregenerated characters
 - [[tutorial-floors]] — where these characters start
 - [[gamemasters-toolkit]] — the GM book that runs these crawlers' campaigns
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[overview]]
+- [[popularity]]
+- [[spells]]

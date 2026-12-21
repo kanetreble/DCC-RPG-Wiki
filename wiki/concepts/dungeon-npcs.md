@@ -86,3 +86,8 @@ Game Master Crawlers are rivals/allies more than adversaries — "centered on ro
 - [[carl-rpg-core-rulebook]] — source material
 - [[gamemastering]]
 - [[tutorial-floors]]
+- [[mordecai]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

@@ -166,3 +166,5 @@ Cooperative social experience with no single win condition. Groups find their rh
 - [[carl-rpg-core-rulebook]] — source material
 - [[gamemasters-toolkit]] — source material
 - [[traps]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[overview]]

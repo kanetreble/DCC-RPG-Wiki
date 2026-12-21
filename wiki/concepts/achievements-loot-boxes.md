@@ -4,8 +4,8 @@ aliases: [Achievements, Loot Boxes, Appendix 3]
 type: concept
 created: 2026-12-20
 updated: 2026-12-21
-tags: [dcc-rpg, mechanics, loot, achievements]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, mechanics, loot, achievements]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # Achievements & Loot Boxes
@@ -207,6 +207,11 @@ Digital rewards (like DLC) delivered straight to the Inventory — never found l
 - **Gold** — the dungeon currency, tracked in the Inventory; all merchants take it.
 - Boxes also contain mundane items (crawler biscuits, torches), gear, consumables (potions, scrolls, explosives), rare crafting materials, and coupons/furniture for personal space (accessed from saferooms).
 
+## In the novels
+
+- **Novel achievements**: **The Quarry Sees Another Spring** ("You managed to enter a stairwell while listed in the current top 10.") → Gold Venison Box + all future bounties get a **(×2) modifier**. **Three Cheers for Slaughter!** → Platinum Big Daddy Box. **You Crossed a Line You Didn't Even Know Was There** → Gold Junkie Box (Night Wyrm's Nasty Little Web of Suffering tattoo). **Cut!** + 1 trillion views → the Former Child Actor class (Donut). **The Dumber of the Flunkies!** (Book 4 quest) → Platinum Quest Box.
+- **Novel loot boxes**: **Platinum Adventurer Box** (PVP coupon, max 3 redeems), **Gold Weapons Box**, **Gold Apparel Box**, **Savage box** (PVP coupons, one per party member), **Legendary Pet Box (10/10)** (Enhanced Pet Biscuit + `Pet Biscuit X 500`), **Platinum Pacifist's Box** (Meadow Lark residents, for taking no violent action on the Tutorial Floors), **Summary Judgement boxes** (1 gold + a Stock Certificate + a photograph), **Gold Venison Box**, **Platinum Big Daddy Box**, three **neighborhood boss boxes** (Carl's engine car), and Bronze **"I'm Wet"** boxes (junk, healing potions, mana restorations, one invisibility potion, Hobgoblin dynamite, Good Healing Potions).
+
 ## Related
 
 - [[crawler-interface]] — Inventory delivery
@@ -218,3 +223,14 @@ Digital rewards (like DLC) delivered straight to the Inventory — never found l
 - [[loot]]
 - [[plot-artifacts]]
 - [[tutorial-floors]]
+- [[princess-donut]] — the "Cut!" achievement + 1 trillion views unlocks Former Child Actor
+- [[carl]] — Three Cheers for Slaughter! and the PVP coupon slips
+- [[hekla]]
+- [[hellik]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[quan-ch]]
+- [[rockard]]

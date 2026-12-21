@@ -4,8 +4,8 @@ aliases: [Vehicle rules, Driving]
 type: concept
 created: 2026-12-21
 updated: 2026-12-21
-tags: [dcc-rpg, mechanics, vehicles]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, mechanics, vehicles]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # Vehicles
@@ -65,6 +65,14 @@ Some accessories require [[crafting]] (Armor → Smithing; Mounted Weapons → E
 - **Racing** — series of **legs** (usually 3). Each racer adds **Move ÷ 10 (rounded down)** as a modifier to racing Skill Checks. NPCs/Mobs get a fixed result: 10 + Stat Mod + Floor + Move Mod. Compare per leg for placements; lowest total placement wins (ties: higher base Move, then final-leg placement, then shared).
 - **Chasing** — the finish line moves. Each leg: Opposed Skill Check + Move Mod. Amazing Success+: gain 2 Ground; Standard: +1; Near Miss: 0; Standard Fail: −1; Major Fail: −2; Critical Fail: out. Running total ≥ +4 catches the quarry early; ≤ −4 gives up. Highest positive total at the end catches first (Move breaks ties).
 
+## In the novels
+
+- **The *Vahana* — Gnomish Legate Balloon** (Book 4): "of all the vehicles left aboard the dreadnaught *Wasteland*, the *Vahana* is perhaps the oldest." Gnome crew labels: **Level 25 Aerostat Pilot**, **Level 44 Negotiator**, **Level 52 Sniper Captain**; a Divine Intervention buff appears in the same block.
+- **Nightmare II** and the trains (Book 3): the **Steam Engineer's Key** grants "access to Iron Tangle employee-only areas and actions on **all 400 steam-type trains** of the Tangle."
+- **The Chariot** tows a back cart carrying Firas and Henrik; Louis drives (Book 4).
+- **Dune buggy** — built by Katia from engine parts she kept in inventory; her **Earth Hobby potion** (Gear Head) gives her "an enormous wealth of knowledge regarding engines"; an unattached missile battery and two four-packs sit in inventory.
+- **Airships** escalate from 8 to 13 during the Hump Town raid; the **ATV** carries the dirigible gnome [[wynne]] (duct-taped in). The water quadrant has a **submarine** — Carl's plan is to reach it and turn off the pump "in an hour, tops."
+
 ## Related
 
 - [[skills]] — Driving, Chopper Pilot, and racing Skills
@@ -74,3 +82,8 @@ Some accessories require [[crafting]] (Armor → Smithing; Mounted Weapons → E
 - [[iron-tangle]] — the Fourth Floor is a train network
 - [[carl-rpg-core-rulebook]] — source material
 - [[utility-skills]]
+- [[wynne]] · [[katia-grim]] — novel vehicle crews and builders
+- [[louis-santiago]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

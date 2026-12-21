@@ -4,8 +4,8 @@ aliases: [Club Vanquisher]
 type: entity
 created: 2026-12-21
 updated: 2026-12-21
-tags: [dcc-rpg, location, club, social]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, location, club, social]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # Club Vanquisher
@@ -28,10 +28,21 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 - **The Arena of Redemption** — combat arena where oath-breaking crawlers "earn redemption" by surviving trials; marketed as merciful, absolutely a fancy pit-fighting ring.
 - **The Hospitallers of Apito** — technically free clinic, triage center, and charity hospital with service tiers: free healing (humiliatingly long waits), paid basic service, premium (scar removal and heroic lighting), and sponsored healing for life-threatening injuries (you might wake up with a Syndicate brand logo somewhere spiritually uncomfortable).
 
+## In the novels
+
+- **Gore-Gore** (Book 3) — the four-armed Grull warrior who slices off Katia's arm — walks into Club Vanquisher for mead after the engine-car carnage.
+- **Emberus's Acolytes** (Book 4): Carl's acolyte perks include free Club Vanquisher access.
+- **Pandinus** (Book 4 epilogue): the town has no Desperado Club, only a Club Vanquisher, and **[[gwen]]** is the only member who could get in. When Miriam Dom's membership is revoked after she turns into a vampire, Prepotente unleashes his hellspawn familiar goat into the main lounge — it devours a bunch of clerics; a "**Holy Crusade Bounty**" is posted on the trio and the club closes to be cleansed.
+
 ## Related
 
 - [[desperado-club]] — the rival vice club it contrasts with
 - [[gods-and-worship]] — temples and deity communion happen here
 - [[bard-patronage]] — Await Revival, a Skyfowl Cleric of Club Vanquisher, is a sample Bard patron
 - [[pets-mounts-minions]] — pets are not allowed in the Club
+- [[gwen]] · [[prepotente]] · [[emberus]] — novel characters connected to the Club
 - [[dungeon-npcs]]
+- [[miriam-dom]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

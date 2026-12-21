@@ -4,8 +4,8 @@ aliases: [Plot Artifact, Story Artifacts]
 type: concept
 created: 2026-12-21
 updated: 2026-12-21
-tags: [dcc-rpg, story-elements, artifacts]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, story-elements, artifacts]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # Plot Artifacts
@@ -66,6 +66,13 @@ Powerful permanent bonuses for **killing other crawlers**. First successful use 
 
 **Marked for Death** — many of these artifacts grant this Skill (no Ranks): activating it lists crawlers within HUD map range; only 100%-health targets are eligible; normally one mark at a time, forming over 3 rounds (30 seconds) with a 5-hour cooldown (Ninth Floor: unlimited marks, faster formation).
 
+## In the novels
+
+- **The Dungeon Anarchist's Cookbook** is a literal plot artifact: Carl obtains it in Book 3, and each chapter of Book 4 opens with a note in a different crawler's hand — **Crawler Coolie (19th Edition)**, **Crawler Justice Light (8th Edition)**, **Crawler Priestly (14th Edition)**, **Crawler Porthus (2nd Edition)**, **Crawler Batbilge (12th Edition)**, **Crawler Allister (13th Edition)** — the book accumulates annotations across generations of crawlers.
+- **Carl's Doomsday Scenario** (Book 3): the soul crystal Miss Quill used became overwhelmed and turned itself into a massive bomb; it stays in Carl's inventory, never taken to his sapper's table.
+- **The winding box** (Book 4): [[ghazi]] carries it ("It's here. I knew the council wouldn't abandon me."); Maggie's faction tries to steal it; Chris finally throws it open and **the two watches go flying in different directions** (the Gate of the Feral Gods).
+- **Divine Suffering**: Bubbles-Carl already carries the **Enchanted Night Wyrm's Ring of Divine Suffering** (see [[royal-court]]).
+
 ## Related
 
 - [[iron-tangle]] — the floor that is the Cookbook's setting
@@ -73,4 +80,12 @@ Powerful permanent bonuses for **killing other crawlers**. First successful use 
 - [[race-and-class]] — Earth-based Classes receive Silver Earth Boxes
 - [[achievements-loot-boxes]] — artifacts arrive via achievements and boxes
 - [[gods-and-worship]] — Abramelin's path to godhood
+- [[carl]] — obtains the Cookbook in Book 3
+- [[ghazi]] · [[maggie-my]] · [[chris-andrews]] — the winding box storyline
+- [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]] — the books these artifacts appear in
 - [[carl-rpg-core-rulebook]] — source material
+- [[crawler-coolie]]
+- [[frank-q]]
+- [[overview]]
+- [[the-dungeon-anarchists-cookbook]]
+- [[royal-court]]

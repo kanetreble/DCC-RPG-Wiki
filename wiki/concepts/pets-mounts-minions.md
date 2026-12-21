@@ -4,8 +4,8 @@ aliases: [Pets, Mounts, Minions]
 type: concept
 created: 2026-12-21
 updated: 2026-12-21
-tags: [dcc-rpg, mechanics, pets, companions]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, mechanics, pets, companions]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # Pets, Mounts & Minions
@@ -55,6 +55,13 @@ For point-A-to-point-B transport and jousting. Mounts are expensive, **don't lev
 
 Necromantic Spells, magic items, and Quests may grant minions: subservient creatures, animated corpses, objects, or weirder things. Commands usually cost Actions (sometimes one command spurrs them all). Minions follow commands until new orders, scene end, or effect end; released minions fade away rather than attack. If their controller dies, duration-less minions become **Bereft Minions** — they keep completing their last command, wandering the dungeon. Spells/effects that work on pets typically work on minions too.
 
+## In the novels
+
+- **[[mongo]]** — Mongoliensis, Donut's pet (Book 1 onward): grows into an apex predator and Royal Steed. Bubbles-Mongo is Level 26 with the **Earthquake** benefit; gear includes Enchanted Fang Caps of the Expectorating and the **Tizheruk Enchanted Mongoliensis Saddle** (the magical saddle that lets Donut ride him). At the end of Book 4 he "gleefully crunch[es] down on the form of the Scree worm… ripping the tiny crawler into mulch and thus ending the saga of Frank Q and Maggie My."
+- **Pet Biscuits** — regular biscuits "feed pet-based classes for a full day." The **Enhanced Pet Biscuit** (from the **Legendary Pet Box (10/10)**, alongside `Pet Biscuit X 500`): "So, it looks like a regular pet biscuit. It's not. **Feed to your pet at your own risk. What's the worst that can happen?**" Miriam Dom fed three goats: **Prepotente** → Caprid, **Bianca** → Hellspawn Familiar, **Angelo** → the transformation didn't go well (several goats died). Donut eats one and transforms into a monster; the frozen crawlers get **Naughty** blazing overhead.
+- **Cici and Gustavo** — Lucia Mar's rottweilers, in a chainmail sweater (Book 1).
+- **Hellspawn Familiar** — Prepotente's goat-devouring familiar; at the Club Vanquisher in Pandinus it "devoured a bunch of clerics" (Book 4 epilogue).
+
 ## Related
 
 - [[spells]] — Clockwork Triplicate, Heal Critter, Twinkle Toes, Minion Army, Second Chance
@@ -68,3 +75,10 @@ Necromantic Spells, magic items, and Quests may grant minions: subservient creat
 - [[crafting]]
 - [[loot]]
 - [[spell-list-passive]]
+- [[mongo]] · [[prepotente]] · [[lucia-mar]] — novel pets and pet-feeders
+- [[miriam-dom]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

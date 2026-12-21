@@ -4,8 +4,8 @@ aliases: [Fifth Floor, bubbles]
 type: entity
 created: 2026-12-20
 updated: 2026-12-21
-tags: [dcc-rpg, location, floor, fifth-floor]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, location, floor, fifth-floor]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # The Bubbles
@@ -30,10 +30,21 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 - **Jaakob** (Priest) and **King LaClaw** — Lutin Plunder's village leaders who believe the crawlers can't be the Chosen One and keep them from the temple; both believe there's no evil in the temple anymore.
 - **Whisper** — rainbow-obsessed Bune in a cloud castle (Toxic Positivity Protocol); the **Ursine of The Bleak** want to be left alone in the dark.
 
+## In the novels (Book 4)
+
+- Opens with **"Phase One of Four. The Gnomes."** and the HUD block: `Time to Level Collapse: 15 Days.` / `Views: 1.43 Quintillion` / `Followers: 7 Quadrillion` / `Leaderboard rank: 3` / `Bounty: 800,000 gold` / `Remaining Crawlers: 178,887` / `Entering Bubble #543 out of 1172. Air Quadrant.` Achievement **The Quarry Sees Another Spring** ("You managed to enter a stairwell while listed in the current top 10.") → Gold Venison Box + **all future bounties get a (×2) modifier**.
+- **[[hump-town]]** (air quadrant): dromedarians on stilts, twin suns (Taranis/Hellik), a day cycle of storm/twilight/night. NPCs [[juice-box]], Skarn, Bonnie, Henrik; the dirigible gnome **[[wynne]]** duct-taped into the ATV. The **frog con** (a changeling's alibi) and the ***Vahana*** Gnomish Legate Balloon from the dreadnaught ***Wasteland***.
+- **Bubble rescue phases**: the party pops bubbles to rescue occupants (Gideon's team popped early; the Woody-Harrelson god killed the monkey god and threw the gorilla at a bubble).
+- **[[emberus]]** (God of Sun and Ash) — Carl becomes an **Acolyte** (blood offering, 5% of gold, no Hellik-blessed gear, free Club Vanquisher access, boons every five days).
+- **[[psamathe]]/Samantha** (banished goddess), **[[slit]]** (Feral Minor Demon, Level 200, ripped in two by Psamathe's mother), and **[[maggie-my]]**/"the vile killer" — the Scree worm parasite inside [[chris-andrews]]'s head, ended when Mongo eats it.
+- The **winding box** and the two watches (the Gate of the Feral Gods); **[[larracos]]** flooded from the water quadrant.
+- **Final top-10 board:** Carl #1 (Primal, Compensated Anarchist, Level 47), Lucia Mar #2, Prepotente #3 (Level 55), Donut #4 (Level 39) — see [[notable-crawlers]].
+
 ## Related
 
 - [[iron-tangle]] — the floor above
 - [[world-dungeon]] — the dungeon structure
+- [[emberus]] · [[orthrus]] · [[psamathe]] · [[slit]] · [[maggie-my]] · [[juice-box]] · [[wynne]] · [[hump-town]] · [[larracos]] · [[gideon]] — novel characters and places on this floor
 - [[gods-and-worship]] — Emberus and the gods' politics
 - [[mobs-and-bosses]] — Chaindrive, Lusca, and other bosses
 - [[popularity]] — World Quests broadcast to every crawler
@@ -42,3 +53,15 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 
 - [[floor-neighborhoods-and-quests]]
 - [[royal-court]]
+- [[britney-proskurina]]
+- [[katia-grim]]
+- [[langley]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[taranis]]
+- [[tran]]
+- [[vadim-zbar]]
+- [[bard-patronage]]
+- [[chris-andrews]]
+- [[notable-crawlers]]

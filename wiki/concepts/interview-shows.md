@@ -4,8 +4,8 @@ aliases: [Shows, Dungeon Crawler World programming]
 type: concept
 created: 2026-12-20
 updated: 2026-12-21
-tags: [dcc-rpg, story-elements, media]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, gamemasters_toolkit_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, story-elements, media]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, gamemasters_toolkit_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # Interview Shows
@@ -220,6 +220,14 @@ The official crawl program: curated recaps hosted by **Kevin**, with pundits and
 
 Recaps broadcast to all saferooms every 30 hours, teaching crawlers about incoming Mobs, Neighborhood challenges, and rival personalities.
 
+## In the novels
+
+- **Odette** ([[odette]]) hosts the in-world show; Donut's tiara and chat dynamics play out on camera.
+- **Recap episodes** end with the Top-Ten board reveal (see [[popularity]]).
+- **Loita** (show producer): "Audiences like drama, but not melodrama. **Stop concerning yourself so much with NPCs.**" The Veriluxx crew pays for a rental trailer.
+- **Zev** ([[zev]], Borant Corp PR) — cameras turn off whenever the kua-tin is around; she and Donut bond over *Gossip Girl* and *Riverdale* ("Tell me you've watched *Riverdale*.").
+- **The Walk-On List** books background crawlers into shows.
+
 ## Related
 
 - [[popularity]] — the economy these shows feed
@@ -235,3 +243,11 @@ Recaps broadcast to all saferooms every 30 hours, teaching crawlers about incomi
 - [[social-interaction]]
 - [[sponsors]]
 - [[tutorial-floors]]
+- [[odette]] · [[zev]] — novel show-side entities
+- [[lexis]]
+- [[loita]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

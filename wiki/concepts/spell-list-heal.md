@@ -77,3 +77,4 @@ The 6 Heal Spells. All Heal Spells are **Interrupts** (castable outside your tur
 - [[spell-list-attack]] · [[spell-list-passive]] — other spell catalogues
 - [[combat]] — Health Bar slots, Dying Debuff, rest tiers
 - [[five-core-stats]] — CON and Health Bars; CHA on Intimate Touches
+- [[overview]]
