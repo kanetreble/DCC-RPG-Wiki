@@ -31,3 +31,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub", This Inevitable Rui
 - [[dr-p-hu]] · [[odette]] · [[the-dungeon-anarchists-cookbook]]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[novel-7-this-inevitable-ruin]] — source page
+- [[the-cookbook]]

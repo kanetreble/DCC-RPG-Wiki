@@ -111,3 +111,4 @@ Sample Game Guides: **Mordecai** (former crawler, exit deal on the Eleventh Floo
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[overview]]
 - [[yolanda]]
+- [[the-mudskippers]]

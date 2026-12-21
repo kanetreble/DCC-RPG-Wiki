@@ -26,3 +26,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 - [[yarilo]]
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
 - [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
+- [[the-feral-gods]]

@@ -92,3 +92,4 @@ Magical items have crazy names that tell you little: "THE TYPE OF THING OF THE A
 - [[overview]]
 - [[pawna]]
 - [[the-dungeon-anarchists-cookbook]]
+- [[the-cookbook]]

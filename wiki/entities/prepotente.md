@@ -32,3 +32,4 @@ sources: ["The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of t
 - [[royal-court]]
 - [[maggie-my]]
 - [[princess-donut]]
+- [[the-feral-gods]]

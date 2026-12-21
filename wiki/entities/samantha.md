@@ -25,3 +25,4 @@ sources: [The Butcher's Masquerade_ Dunge - Matt Dinniman.epub, The Eye of the B
 - [[carl]], [[princess-donut]]
 - [[theia]], [[juice-box]]
 - [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-8-a-parade-of-horribles]] — source pages
+- [[the-feral-gods]]

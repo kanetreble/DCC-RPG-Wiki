@@ -105,3 +105,4 @@ Requires an appropriate **crafting table**, a personal space to hold it, raw mat
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[overview]]
 - [[the-dungeon-anarchists-cookbook]]
+- [[the-cookbook]]

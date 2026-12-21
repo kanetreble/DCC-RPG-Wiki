@@ -33,3 +33,4 @@ The edition numbers imply the Cookbook has been reprinted and annotated across g
 - [[novel-1-dungeon-crawler-carl]] · [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
 - [[crawler-coolie]]
 - [[ghazi]]
+- [[the-cookbook]]

@@ -244,3 +244,5 @@ sources: ["The Dungeon Anarchist's Cookboo - Matt Dinniman.epub"]
 - [[world-dungeon]]
 - [[zev]]
 - [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
+- [[the-feral-gods]]
+- [[the-cookbook]]

@@ -23,3 +23,4 @@ sources: ["The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of t
 - [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
 - [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
+- [[the-feral-gods]]

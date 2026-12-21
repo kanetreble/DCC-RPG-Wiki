@@ -26,3 +26,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 - [[plot-artifacts]] — the Cookbook as plot artifact
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[novel-4-the-gate-of-the-feral-gods]]
+- [[the-cookbook]]

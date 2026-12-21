@@ -43,3 +43,4 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of t
 - [[novel-1-dungeon-crawler-carl]] · [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
 - [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-8-a-parade-of-horribles]] — source pages
 - [[the-fuse]] — the System AI's pain, as a named and clickable failsafe
+- [[the-mudskippers]]

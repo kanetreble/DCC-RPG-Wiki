@@ -23,3 +23,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 - [[psamathe]] · [[the-bubbles]] · [[gods-and-worship]]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
+- [[the-feral-gods]]

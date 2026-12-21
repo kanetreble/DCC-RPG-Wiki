@@ -30,3 +30,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub", A Parade of Horribl
 - [[novel-8-a-parade-of-horribles]] — source page
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
 - [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
+- [[the-feral-gods]]

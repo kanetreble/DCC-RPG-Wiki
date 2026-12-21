@@ -216,3 +216,4 @@ Achievements come in types — **Entry Achievements** reward unusual arrival cir
 - [[interview-shows]] — production trailer shows
 - [[core-mechanic]] — referenced rules
 - [[gamemasters-toolkit]] — companion GM book
+- [[the-mudskippers]]

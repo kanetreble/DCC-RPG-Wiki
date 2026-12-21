@@ -24,3 +24,4 @@ sources: [The Eye of the Bedlam Bride - Matt Dinniman.epub, This Inevitable Ruin
 - [[plot-artifacts]] — the Fuse, the Controller
 - [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]] — source pages
 - [[the-fuse]] — the System AI's pain, as a named and clickable failsafe
+- [[the-mudskippers]]

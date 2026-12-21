@@ -13,30 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "log.md",
+                "file": "index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "log"
-            }
-          },
-          {
-            "id": "fb241776b1ecc55a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Applications/GitHub/cohere-transcribe-2/261221-CH.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "261221-CH"
+              "title": "index"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -203,9 +188,23 @@
       "bases:Create new base": false
     }
   },
-  "active": "fb241776b1ecc55a",
+  "active": "139dc1935d54445f",
   "lastOpenFiles": [
-    "overview.md",
-    "index.md"
+    "concepts/the-winding-box.md",
+    "concepts/the-mudskippers.md",
+    "concepts/the-feral-gods.md",
+    "concepts/the-cookbook.md",
+    "concepts/the-river.md",
+    "concepts/the-nothing.md",
+    "concepts/the-fuse.md",
+    "concepts/ascendency.md",
+    "concepts/crawl-chronology.md",
+    "index.md",
+    "entities/porthus.md",
+    "sources/novel-7-this-inevitable-ruin.md",
+    "entities/opiee.md",
+    "log.md",
+    "file:C:/Applications/GitHub/cohere-transcribe-2/261221-CH.md",
+    "overview.md"
   ]
 }

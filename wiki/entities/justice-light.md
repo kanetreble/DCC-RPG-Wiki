@@ -29,3 +29,4 @@ sources: [This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub, A Parade of Horr
 - [[york]], [[porthus]]
 - [[plot-artifacts]] — the Bijou trap, the Demon Trap
 - [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — source pages
+- [[the-cookbook]]
