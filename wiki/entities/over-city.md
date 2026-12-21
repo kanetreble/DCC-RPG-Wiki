@@ -3,7 +3,7 @@ title: The Over City
 aliases: [Third Floor, Over City]
 type: entity
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 tags: [dcc-rpg, location, floor, third-floor]
 sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 ---
@@ -26,6 +26,15 @@ Crawlers who survive the Tutorial Floors emerge here into the **Entry Space**, w
 - **Grimaldi's Traveling Circus** — City Boss **Grimaldi** (Level 85, a Pestiferous Vine reanimating his circus family) and Neighborhood Boss **Heather the Bear** (roller-skating nightmare hunter).
 - **Desperado Club** and **Club Vanquisher** — the neutral-zone vice club and the paladin/cleric country-club-temple counterpart.
 - **Quests** begin here: Vengeance of the Daughter (Signet the Half-Naiad), The Show Must Go On, The Sex Workers Who Fell from the Heavens, The Fools Who Broke the Glass.
+
+## Key NPCs
+
+- **Magistrate Featherfall** (Skyfowl Settlement) — the pre-cataclysm magistrate; no one has seen him in a while, because his receptionist **Miss Quill** is "currently a one-woman Iron Curtain between the settlement and his office."
+- **Grimaldi** — City Boss Elite, Level 85. To Redstone Grimaldi, nothing was more important than his family; when the poison cloud swept over the circus he was center stage, and he remains there to this day. Transformed from a Dwarf ringleader into a towering Pestiferous Vine, he uses fungal spores and plant-parasitic worms to reanimate his family into monstrosities. "Likely the first—and only—City Boss you will ever encounter. Because he'll kill you stone dead."
+- **Heather the Bear** — Neighborhood Boss; once an attraction at Grimaldi's Traveling Circus, transformed into a skull-faced, worm-fingered, roller-skating nightmare hunter by Scolopendra's curse (kept "alive" by Grimaldi's Pestiferous Vine powers). Uses overwhelming speed and strength to incapacitate prey, dragging it back to the circus so the clowns may feed.
+- **Madame Kiki and her amazing lions**, and **Tsarina Signet** — beloved attractions of Grimaldi's Traveling Circus before the nine-tier attack; the mutated revenants stalk the ruins seeking new audiences "to dazzle and entertain... fill them full of parasites."
+- **Signet the Half-Naiad** — questgiver for *Vengeance of the Daughter*.
+- **The 201st Security Group** — City Elf militia-cult worshipping their own demented version of Apito the Oak Mother, believing the Skyfowl are angels to be protected from the "earthbound."
 
 ## Related
 

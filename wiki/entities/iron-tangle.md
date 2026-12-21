@@ -3,7 +3,7 @@ title: The Iron Tangle
 aliases: [Fourth Floor, the Tangle]
 type: entity
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 tags: [dcc-rpg, location, floor, fourth-floor]
 sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 ---
@@ -29,6 +29,14 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 ## Mobs
 
 Festering Ghouls (not undead — anti-undead attacks fail), Krakaren Crotch Dumplings, Mantaurs (Level 40 Berserker engineers, worshippers of Grull), Kravyads (six-armed hypnotic Nagas), Station Mimics, War Mages, Fleshers.
+
+## Key NPCs
+
+- **Doris** — HR Associate managing the Insidious Apothecary's cloned Krakarens.
+- **Growler Gary** — the last surviving Gnoll of the Vermillion Line (Interdiction Team 75 railyard; Downward Dog tavern).
+- **Kraven** — Kravyad six-armed hypnotic Naga (see Chapter 8 mob entries).
+- **The Insidious Apothecary** — the Krakaren hive mind itself: birthing disease-laden minions, selling harmful products, and proselytizing.
+- **Chaco** — host of the Prize Carousel and former Song Bard; can be found as a Bard patron (see [[bard-patronage]]).
 
 ## Related
 

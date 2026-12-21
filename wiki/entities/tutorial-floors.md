@@ -57,6 +57,12 @@ Sample Game Guides: **Mordecai** (former crawler, exit deal on the Eleventh Floo
 - **Quest: Passive (Aggressive) Perception** (Second Floor) — a showrunner's voyeurism plot: **Stiggy**, an unseen figure, rallies loyal **Bugaboos** to harvest Goblin eyes into Screye Cameras and Screye Drones, creating a surveillance state. Rescue the Goblins Spit and Spat; reward is a **Silver Quest Box**. Mobs: Bugaboo Goblin-Nappers (Level 6), Socket-Pickers (Level 5), Screye Drones (Level 7, alarm chimes), Blind Goblin Survivors (Level 4, allies).
 - Second Floor Quests (Atlas): Defying Grabity, Trick a Mob, Solo-Leveling (kill ten Mobs unaided).
 
+## The System AI's Voice
+
+"The old saying goes, 'You can run, but you can't hide.' (And to be honest, running isn't a long-term solution anyway. **Stand your ground and fight, pussies!**)". The System AI runs the game, creates new Mobs and Bosses, and executes the showrunners' plans "with a hefty dose of 'artistic license' and 'creative leeway.'" It is present everywhere: "Wherever you go, I'll be there." Its announcement voice is the crawlers' only consistent companion through the first two floors.
+
+**Entry Achievements** — crawlers entering under special or unique circumstances receive achievements and rewards that can prove "instrumental, even altering the trajectory of their time in the dungeon" ("Legendary right when he walks in." —Mordecai). Other achievement categories the atlas defines include Assassin's Boxes (smooth, finesse murders), Asshole Boxes (asshole-ish deeds), Boss Boxes (Neighborhood→Bronze, Borough→Silver, City→Gold, Province→Platinum, Country→Legendary, Floor Boss→Celestial), Goblin Boxes, Looter Boxes (inventory/looting actions), Lucky Bastard Boxes (seemingly impossible luck — gambling chips and scratch-off tickets), Lucky Bitch Boxes (rewarded for leaning on game mechanics/AI "while you're being actively punished"), Mechanic's Boxes, and Tutorial Achievements (deliberately plentiful on floors 1–2 — "crawlers get flooded with all sorts of gear and loot").
+
 ## Why It Matters
 
 - **Rules vs flavour**: Stat points from leveling are **locked until the Third Floor** — on the Tutorial Floors, loot-box gear is the only way to improve Stats. Tutorial Achievements are deliberately generous, flooding crawlers with starter gear.
