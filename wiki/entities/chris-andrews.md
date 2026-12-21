@@ -23,6 +23,7 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of t
 
 ## Related
 
+- [[zev]]
 - [[brandon-an]] · [[frank-q]] · [[maggie-my]] · [[carl]] · [[desperado-club]] · [[notable-crawlers]]
 - [[novel-1-dungeon-crawler-carl]] · [[novel-4-the-gate-of-the-feral-gods]]
 - [[imani]]

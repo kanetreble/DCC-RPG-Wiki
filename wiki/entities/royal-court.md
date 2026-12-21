@@ -274,7 +274,7 @@ Caprid. Forsaken Aerialist. "One minute you're a Boer goat being led into a dung
 Key Skills: Dirt Clod Spell 10, Drain Life Spell 5, Soul Collector Spell 3, Shield Spell 6
 Key Items: Enchanted Coat
 
-## In the novels
+## In the Novels (Books 1–4)
 
 These stat blocks are the novel crawlers themselves: **[[brandon-an]]** (Boring OI' Fighter, the Meadow Lark eldercare team), **[[chris-andrews]]** (Igneous Zulu Warrior — "Chris's head is solid rock" by Book 4), **[[imani]]** (Obsidian Butterfly), **Elle** (Frost Maiden), **[[hekla]]** (Amazonian Shield Maiden, Brynhild's Daughters), **[[miriam-dom]]** (Human Shepherd — a **Vampire** by the final top-10 board), **[[prepotente]]** (Caprid Forsaken Aerialist), **[[mongo]]** (Mongoliensis, Donut's pet), **[[katia-grim]]** (Doppelgänger Monster Truck Driver), plus Florin, Ifechi, and Bautista as Over City GMCs.
 

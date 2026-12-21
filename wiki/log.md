@@ -2,6 +2,14 @@
 
 > Operation log, newest first.
 
+## [2026-12-21] ingest | Novel series Books 1-8 (subagent fan-out)
+
+- Both halves of Matt Dinniman's novel series ingested in parallel by two subagents (sa-0: Books 1-4; sa-1: Books 5-8) and merged into main. 35 merge conflicts resolved: 19 content conflicts (both sides had expanded the same shared page — resolved by unioning frontmatter and keeping **both** body sections, so every shared page now carries lore from all eight books) and 16 add/add conflicts (both sides had independently written the same character page — resolved by merging into one coherent page covering the character's origin in Books 1-4 and their later arcs in Books 5-8).
+- **8 novel source pages**: sources/novel-1-dungeon-crawler-carl, novel-2-carls-doomsday-scenario, novel-3-the-dungeon-anarchists-cookbook, novel-4-the-gate-of-the-feral-gods, novel-5-the-butchers-masquerade, novel-6-the-eye-of-the-bedlam-bride, novel-7-this-inevitable-ruin, novel-8-a-parade-of-horribles — each linking its raw EPUB.
+- **~95 novel-era entity pages** created across the series (Book 1: agatha, brandon-an, chris-andrews, lucia-mar, yolanda, imani, maestro, death-watch cast; Books 2-4: mordecai, mordecai's party, emberus, juice-box, hump-town, larracos, ghazi, psamathe, yarilo, winding-box cast; Books 5-8: quasar, odette, zev, samantha, signet, vrah, queen-imogen, diwata, ferdinand, justice-light, herot, menerva, akuma, scolopendra and more). 160 of 162 entity pages now cite at least one novel EPUB.
+- **18 existing reference pages refreshed** with novel material (the 19th conflict was index.md): entities carl, iron-tangle, notable-crawlers, over-city, princess-donut, the-bubbles, the-system-ai, tutorial-floors; concepts gods-and-worship, mobs-and-bosses, world-dungeon, popularity, achievements-loot-boxes, interview-shows, dungeon-npcs, crawler-advancement, sponsors, plot-artifacts.
+- index.md rebuilt from disk — every one of the 210 pages now listed by category with a one-line summary; overview.md stats recounted (12 raw materials, 12 source summaries, 162 entity pages, 36 concept pages, 0 analyses); backlink symmetry pass run; lint clean.
+
 ## [2026-12-21] ingest | Novels 5-8 (subagent sa-1)
 
 - Ingested 4 novel EPUBs: The Butcher's Masquerade (Book 5), The Eye of the Bedlam Bride (Book 6), This Inevitable Ruin (Book 7), A Parade of Horribles (Book 8 — THE PATREON UNEDITED VERSION)

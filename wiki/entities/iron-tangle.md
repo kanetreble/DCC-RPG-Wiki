@@ -38,11 +38,6 @@ Festering Ghouls (not undead — anti-undead attacks fail), Krakaren Crotch Dump
 - **The Insidious Apothecary** — the Krakaren hive mind itself: birthing disease-laden minions, selling harmful products, and proselytizing.
 - **Chaco** — host of the Prize Carousel and former Song Bard; can be found as a Bard patron (see [[bard-patronage]]).
 
-## In the Novels (Books 5–8)
-
-- **Book 5** reveals the Fourth Floor's darkest secret: **Lucia Mar killed Ifechi** (Florin's physicker) at the end of the Fourth Floor. Florin sobs over Lucia at the Butcher's Masquerade cage fight ("We need to keep her safe at all costs"). → [[lucia-mar]], [[ifechi]], [[florin-dupont]]
-- **Book 8**: the dungeon's **modular structure** — framework/shell, stored mobs, reusable locations — is the exploit Herot and Menerva found; awakened NPCs are "like a disease to the integrity of the crawl." → [[herot]], [[menerva]]
-
 ## In the Novels (Books 1–4)
 
 - The party rides the trains. **Growler Gary** briefs them at his interdiction cart (normally crewed by 2 transit-security gnolls + 5 hobgoblins; carts are battery-powered; "Make sure you take a **lead car**. They got the front portal.").
@@ -55,6 +50,11 @@ Festering Ghouls (not undead — anti-undead attacks fail), Krakaren Crotch Dump
 - The **mantaur** neighbourhood boss ("I feel the power… **He is risen!**" + a ten-second timer); **Li Na**'s chained-ratchet takedown, **Li Jun**'s red-hands buff, **Zhang** waiting in the cart cockpit; the portal "looked like a **pool of mercury**."
 - **Station 433** is reached via an uncharted corkscrewing stairwell; the **Grimaldi rule**: "If a city boss is sitting on a stairwell, it's invisible on the map until he's gone."
 - The **Steam Engineer's Key** "allows access to Iron Tangle employee-only areas and actions on **all 400 steam-type trains** of the Tangle."
+
+## In the Novels (Books 5–8)
+
+- **Book 5** reveals the Fourth Floor's darkest secret: **Lucia Mar killed Ifechi** (Florin's physicker) at the end of the Fourth Floor. Florin sobs over Lucia at the Butcher's Masquerade cage fight ("We need to keep her safe at all costs"). → [[lucia-mar]], [[ifechi]], [[florin-dupont]]
+- **Book 8**: the dungeon's **modular structure** — framework/shell, stored mobs, reusable locations — is the exploit Herot and Menerva found; awakened NPCs are "like a disease to the integrity of the crawl." → [[herot]], [[menerva]]
 
 ## Related
 

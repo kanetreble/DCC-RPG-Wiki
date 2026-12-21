@@ -207,6 +207,11 @@ Digital rewards (like DLC) delivered straight to the Inventory — never found l
 - **Gold** — the dungeon currency, tracked in the Inventory; all merchants take it.
 - Boxes also contain mundane items (crawler biscuits, torches), gear, consumables (potions, scrolls, explosives), rare crafting materials, and coupons/furniture for personal space (accessed from saferooms).
 
+## In the Novels (Books 1–4)
+
+- **Novel achievements**: **The Quarry Sees Another Spring** ("You managed to enter a stairwell while listed in the current top 10.") → Gold Venison Box + all future bounties get a **(×2) modifier**. **Three Cheers for Slaughter!** → Platinum Big Daddy Box. **You Crossed a Line You Didn't Even Know Was There** → Gold Junkie Box (Night Wyrm's Nasty Little Web of Suffering tattoo). **Cut!** + 1 trillion views → the Former Child Actor class (Donut). **The Dumber of the Flunkies!** (Book 4 quest) → Platinum Quest Box.
+- **Novel loot boxes**: **Platinum Adventurer Box** (PVP coupon, max 3 redeems), **Gold Weapons Box**, **Gold Apparel Box**, **Savage box** (PVP coupons, one per party member), **Legendary Pet Box (10/10)** (Enhanced Pet Biscuit + `Pet Biscuit X 500`), **Platinum Pacifist's Box** (Meadow Lark residents, for taking no violent action on the Tutorial Floors), **Summary Judgement boxes** (1 gold + a Stock Certificate + a photograph), **Gold Venison Box**, **Platinum Big Daddy Box**, three **neighborhood boss boxes** (Carl's engine car), and Bronze **"I'm Wet"** boxes (junk, healing potions, mana restorations, one invisibility potion, Hobgoblin dynamite, Good Healing Potions).
+
 ## In the Novels (Books 5–8)
 
 - **Celestial boxes** (Books 6-8) — the top tier, earned for floor-spanning feats: Donut's celestial prize box (opening the Gate of the Feral Gods + flooding Larracos), celestial slap-chop box, celestial godslayer box, Lorena Bobbitt box (legendary) from Donut's War Crime spell. → [[princess-donut]], [[plot-artifacts]]
@@ -215,11 +220,6 @@ Digital rewards (like DLC) delivered straight to the Inventory — never found l
 - **The deals** (Book 8) — reaching the eleventh floor: one season indenture as game guide, full medical, life stipend, gag order; 172 of 203 take them.
 - **Boss-loot disputes** (Book 5) — Osvaldo loots Imogen's memorial crystal; Prepotente claims first looting rights; a fight ensues. Prepotente's memorial crystal is later stolen by a deity (Book 8: "formal complaint with the Epicure").
 - **The Ring of Divine Suffering** (Book 5) levels up during Vengeance of the Daughter: two stat points per kill.
-
-## In the Novels (Books 1–4)
-
-- **Novel achievements**: **The Quarry Sees Another Spring** ("You managed to enter a stairwell while listed in the current top 10.") → Gold Venison Box + all future bounties get a **(×2) modifier**. **Three Cheers for Slaughter!** → Platinum Big Daddy Box. **You Crossed a Line You Didn't Even Know Was There** → Gold Junkie Box (Night Wyrm's Nasty Little Web of Suffering tattoo). **Cut!** + 1 trillion views → the Former Child Actor class (Donut). **The Dumber of the Flunkies!** (Book 4 quest) → Platinum Quest Box.
-- **Novel loot boxes**: **Platinum Adventurer Box** (PVP coupon, max 3 redeems), **Gold Weapons Box**, **Gold Apparel Box**, **Savage box** (PVP coupons, one per party member), **Legendary Pet Box (10/10)** (Enhanced Pet Biscuit + `Pet Biscuit X 500`), **Platinum Pacifist's Box** (Meadow Lark residents, for taking no violent action on the Tutorial Floors), **Summary Judgement boxes** (1 gold + a Stock Certificate + a photograph), **Gold Venison Box**, **Platinum Big Daddy Box**, three **neighborhood boss boxes** (Carl's engine car), and Bronze **"I'm Wet"** boxes (junk, healing potions, mana restorations, one invisibility potion, Hobgoblin dynamite, Good Healing Potions).
 
 ## Related
 

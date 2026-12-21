@@ -63,7 +63,7 @@ Most Skills improve through use. Each Skill on your character sheet has a box in
 
 Grinding hours convert directly into Skill Ranks (hours equal to current Rank → immediate Skill Advancement Check; see [[grinding]]). Rank upgrades land at **5/10/15** (see [[skills]]). On the Tutorial Floors only the Rank 5 upgrade is accessible; Rank 10+ benefits wait for the Third Floor.
 
-## In the Novels (Books 5-8)
+## In the Novels (Books 5–8)
 
 - **Carl's level progression**: level 55-56 (Book 5, Vengeance of the Daughter) → 63 (end of Book 5) → 68 (Book 6, Eighth Floor) → **84** (Book 8, after doing 95% of the damage to Prison Pocket — three level-ups, Platinum Boss Boxes, a half dozen achievements). → [[carl]]
 - **Level timer suspended** on the tenth floor (Book 8): "Please wait for the announcement from that inebriated fish." Level timers cease entirely once the Ascendency battles kick off.

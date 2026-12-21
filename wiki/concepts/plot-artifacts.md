@@ -66,7 +66,7 @@ Powerful permanent bonuses for **killing other crawlers**. First successful use 
 
 **Marked for Death** — many of these artifacts grant this Skill (no Ranks): activating it lists crawlers within HUD map range; only 100%-health targets are eligible; normally one mark at a time, forming over 3 rounds (30 seconds) with a 5-hour cooldown (Ninth Floor: unlimited marks, faster formation).
 
-## Novel Artifacts (Books 5-8)
+## Novel Artifacts (Books 5–8)
 
 The novels add artifact-adjacent plot items the rulebook doesn't cover:
 
@@ -79,7 +79,7 @@ The novels add artifact-adjacent plot items the rulebook doesn't cover:
 - **The Li Na chain** (Book 8) — Li Na's chain smooshes villains into Rosetta's teeth. → [[li-na]]
 - **The War Crime spell** (Book 7) — Donut's spell; yields celestial slap-chop and godslayer boxes. → [[princess-donut]]
 
-## In the novels
+## In the Novels (Books 1–4)
 
 - **The Dungeon Anarchist's Cookbook** is a literal plot artifact: Carl obtains it in Book 3, and each chapter of Book 4 opens with a note in a different crawler's hand — **Crawler Coolie (19th Edition)**, **Crawler Justice Light (8th Edition)**, **Crawler Priestly (14th Edition)**, **Crawler Porthus (2nd Edition)**, **Crawler Batbilge (12th Edition)**, **Crawler Allister (13th Edition)** — the book accumulates annotations across generations of crawlers.
 - **Carl's Doomsday Scenario** (Book 3): the soul crystal Miss Quill used became overwhelmed and turned itself into a massive bomb; it stays in Carl's inventory, never taken to his sapper's table.

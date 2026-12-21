@@ -65,7 +65,7 @@ Some accessories require [[crafting]] (Armor → Smithing; Mounted Weapons → E
 - **Racing** — series of **legs** (usually 3). Each racer adds **Move ÷ 10 (rounded down)** as a modifier to racing Skill Checks. NPCs/Mobs get a fixed result: 10 + Stat Mod + Floor + Move Mod. Compare per leg for placements; lowest total placement wins (ties: higher base Move, then final-leg placement, then shared).
 - **Chasing** — the finish line moves. Each leg: Opposed Skill Check + Move Mod. Amazing Success+: gain 2 Ground; Standard: +1; Near Miss: 0; Standard Fail: −1; Major Fail: −2; Critical Fail: out. Running total ≥ +4 catches the quarry early; ≤ −4 gives up. Highest positive total at the end catches first (Move breaks ties).
 
-## In the novels
+## In the Novels (Books 1–4)
 
 - **The *Vahana* — Gnomish Legate Balloon** (Book 4): "of all the vehicles left aboard the dreadnaught *Wasteland*, the *Vahana* is perhaps the oldest." Gnome crew labels: **Level 25 Aerostat Pilot**, **Level 44 Negotiator**, **Level 52 Sniper Captain**; a Divine Intervention buff appears in the same block.
 - **Nightmare II** and the trains (Book 3): the **Steam Engineer's Key** grants "access to Iron Tangle employee-only areas and actions on **all 400 steam-type trains** of the Tangle."

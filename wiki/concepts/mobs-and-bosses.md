@@ -128,7 +128,7 @@ Full stat blocks for monsters *outside* Neighborhoods (like Janitor Mobs) and fo
 - **Rakish Werehound Shocker** (Borough Boss, Level 19) — all-black-suited Soho alpha; Bite inflicts Lycanthropy (crawler becomes a Werehound next night); Headbutt can Charmed (spend an Action healing the Boss); *Savagely Sexy*: double Str mod damage to cats, royalty, and women 40+; **silver weapons do ×2 damage, bypass DR, and apply The Taint**.
 - **Ralph the Frenzied Gerbil** (Neighborhood Boss, Level 11, Tiny!) — champion pit fighter claiming his kin "claimed over 200 million human lives" with the Black Death; *Cuteness Appeal*: INT/CHA check vs 14+F or Disadvantage on all attacks in round one; *Hatred of Humans*: +5 damage vs humans; Frenzied (20ft Step); eaten by a Dingo, he kills his way out in two Actions with Advantage against him.
 
-## In the Novels (Books 5-8)
+## In the Novels (Books 5–8)
 
 Bosses and mobs the novels add to the bestiary:
 

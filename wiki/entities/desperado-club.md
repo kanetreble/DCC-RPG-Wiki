@@ -37,7 +37,7 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Carl's Doomsday
 
 The Club's manager (moonlighting): a tall, slim, elegant humanoid whose hood obscures his face; on close examination his head is a transparent bowl of water containing a single Valtay worm — he is a **Gondii**. As Syndicate Liaison he acts as fact-finder and independent investigator for the Syndicate, and negotiates with the System AI when it gets temperamental. See [[dungeon-npcs]].
 
-## In the novels
+## In the Novels (Books 1–4)
 
 - Carl earns **Desperado Club access** through his **Compensated Anarchist** class (Book 2). Mordecai: the neck tattoo is "off limits. You'll learn about the third floors soon enough."
 - **[[frank-q]]** is killed at the Desperado Club counter: "According to the Sledge, Chris had sat next to Frank at the counter of the Desperado Club. They'd talked, and then **Chris had reached over and crushed his head**. He'd simply gotten up and walked out" (Book 4, telling the Frank Q / Maggie My saga).

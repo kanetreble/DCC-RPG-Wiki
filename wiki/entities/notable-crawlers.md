@@ -71,7 +71,7 @@ The recurring crawlers of [[dungeon-crawler-carl]] beyond [[carl]] and [[princes
 
 Katia falls off the list entirely early in Book 4. Quan Ch's drop is explained in-text: "probably because he'd cleared his bubble early and he wasn't making any moves to leave the area."
 
-## Crawlers of Books 5-8
+## Crawlers of Books 5–8
 
 New or greatly expanded in the novels:
 

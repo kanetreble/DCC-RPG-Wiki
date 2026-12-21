@@ -80,7 +80,7 @@ Requires an appropriate **crafting table**, a personal space to hold it, raw mat
 - **Arcane** — imbue items with inherent Spells (Arcanist Table); one inherent Spell per item; default cooldown 2 hours per Spell Rank (±1 bonus level adjusts it ±).
 - **Tattoos** — permanent enchantments drawn on a person; same 2-Stat/2-Skill potion limits; one enchantment per tattoo, one magical tattoo per body part; ink can be transferred to another crawler by mixing it with blood.
 
-## In the novels
+## In the Novels (Books 1–4)
 
 - **Infusion** — Carl's Infusion skill rises to **Level 3** making the **Hobgoblin Disco Ball**: `Type: Magically-infused Deflagrating Tossable.` / `Effect: It's a real trip.` / `Status: 25. Unstable.` / `Molly not included.` Unlike a regular smoke curtain, **the caster is NOT immune**. Mordecai: "Just wait until you learn how to do this with vodka."
 - **Potion tables** — the **Fragmenting Potion Ball** requires table **Level 3**; table **5** adds a second heating element; table **6** is a full autoclave (100 potions at a time).

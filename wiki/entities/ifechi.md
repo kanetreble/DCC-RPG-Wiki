@@ -23,6 +23,7 @@ sources: ["Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Dungeon A
 
 ## Related
 
+- [[florin]]
 - [[florin-dupont]] — his partner
 - [[lucia-mar]] — who kills him
 - [[royal-court]] — his Over City stat block

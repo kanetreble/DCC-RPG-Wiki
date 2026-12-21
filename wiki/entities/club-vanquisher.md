@@ -28,7 +28,7 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Dungeon Ana
 - **The Arena of Redemption** — combat arena where oath-breaking crawlers "earn redemption" by surviving trials; marketed as merciful, absolutely a fancy pit-fighting ring.
 - **The Hospitallers of Apito** — technically free clinic, triage center, and charity hospital with service tiers: free healing (humiliatingly long waits), paid basic service, premium (scar removal and heroic lighting), and sponsored healing for life-threatening injuries (you might wake up with a Syndicate brand logo somewhere spiritually uncomfortable).
 
-## In the novels
+## In the Novels (Books 1–4)
 
 - **Gore-Gore** (Book 3) — the four-armed Grull warrior who slices off Katia's arm — walks into Club Vanquisher for mead after the engine-car carnage.
 - **Emberus's Acolytes** (Book 4): Carl's acolyte perks include free Club Vanquisher access.

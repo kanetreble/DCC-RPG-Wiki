@@ -68,13 +68,6 @@ Sample Game Guides: **Mordecai** (former crawler, exit deal on the Eleventh Floo
 - **Rules vs flavour**: Stat points from leveling are **locked until the Third Floor** — on the Tutorial Floors, loot-box gear is the only way to improve Stats. Tutorial Achievements are deliberately generous, flooding crawlers with starter gear.
 - Every major NPC relationship (Game Guides, PR agents, rival crawlers), every tutorial mechanic (popularity, interview shows, saferoom strikes, janitor mobs), and the Third Floor's Race-and-Class selection hang off these two floors.
 
-## In the Novels (Books 5–8)
-
-- **Mordecai** appears as Donut's companion/mentor (Book 5) — the Game Guide concept made real; his form changes every floor (Pocket Kuma → Hills Cyclops, Level 50, in Book 6). → [[mordecai]]
-- **Odette** — the after-hours show host enters the dungeon herself (Book 6, attempting Celestial Ascendency) to compete with rich CEO Huanxin on equal footing. → [[odette]]
-- **The deals** (Book 8): reaching the eleventh floor offers 203 crawlers a deal — one season indenture as a **Game Guide**, full medical, life stipend, gag order. 172 of 203 take it. The Game Guide role the Tutorial Floors introduce becomes an endgame career.
-- **The 18th-floor door** opens at the end of Book 8: "You are now free to exit the dungeon."
-
 ## In the Novels (Books 1–4)
 
 - The Collapse hits at **2:23 a.m. Pacific Standard Time** on a Tuesday that just became **January 3rd**; everything with a roof dies instantly. Just under 13 million humans enter.
@@ -82,6 +75,13 @@ Sample Game Guides: **Mordecai** (former crawler, exit deal on the Eleventh Floo
 - **[[brandon-an]]** (Crawler #12,330,671, Level 6) and his brother **[[chris-andrews]]** evacuate the **eldercare facility in Wenatchee**: a fire alarm forces all **250 residents** outside; only **38 people** make it down the stairs. The **Waffle House** saferoom (capacity 30, with a gnome cooking and singing) fills up and the residents vote to stay, "treating it like a giant party."
 - The **first crawlers seen on screen**: **[[lucia-mar]]** (~13, with rottweilers Cici and Gustavo in a chainmail sweater), **Yolanda Martinez** (4'11", Level 5, "Meadow Lark. Yolanda. CNA."), and **[[imani]] C** (Level 10, "Crawler Killer X 12").
 - **Yolanda** dies protecting the team from the **rage elemental**; **Brandon** dies protecting the team from **shade gremlins** (revealed in Book 4).
+
+## In the Novels (Books 5–8)
+
+- **Mordecai** appears as Donut's companion/mentor (Book 5) — the Game Guide concept made real; his form changes every floor (Pocket Kuma → Hills Cyclops, Level 50, in Book 6). → [[mordecai]]
+- **Odette** — the after-hours show host enters the dungeon herself (Book 6, attempting Celestial Ascendency) to compete with rich CEO Huanxin on equal footing. → [[odette]]
+- **The deals** (Book 8): reaching the eleventh floor offers 203 crawlers a deal — one season indenture as a **Game Guide**, full medical, life stipend, gag order. 172 of 203 take it. The Game Guide role the Tutorial Floors introduce becomes an endgame career.
+- **The 18th-floor door** opens at the end of Book 8: "You are now free to exit the dungeon."
 
 ## Related
 

@@ -25,14 +25,6 @@ The Syndicate neutral observer AI that supervises the World Dungeon, runs the Cr
 - Has "a sense of its personal worth" — a character who publicly calls it "an overbearing calculator with daddy issues" may face humiliating circumstances, targeted inconveniences, or suspiciously personal Boss fights.
 - The crawlers' "still, small voice" of conscience pointedly is *not* the System AI.
 
-## In the Novels (Books 5–8)
-
-- **Book 5**: the AI hosts the sixth-floor talent show and the Butcher's Masquerade; it announces Queen Imogen's entrance and the castle's teleport.
-- **Book 6**: the AI runs the Eighth Floor "Ghosts of Earth" season early, with [[prime-minister-glory]] appearing on the recap show.
-- **Book 7**: the AI is visibly in pain — "The AI wants you to trip it. It is in pain." (the **Fuse**). It also announces the floor-collapse of the ninth floor after Emberus destroys it.
-- **Book 8**: the AI narrates in a stern father voice; it announces the tenth-floor races ("Don't come in last") and the eleventh-floor parade.
-- The books establish the AI as a *character* with moods, pain, and a relationship with the crawlers — the rulebook's "GM voice" made explicit.
-
 ## In the Novels (Books 1–4)
 
 - Speaks through every crawler's HUD: announcements, achievements, notifications, floor countdowns, and **chat messages** ("Zev: Crawler, you know such language is not acceptable. Best of luck to you.").
@@ -40,6 +32,14 @@ The Syndicate neutral observer AI that supervises the World Dungeon, runs the Cr
 - Its warnings are obeyed… mostly: [[maggie-my]] yells at it mid-sentence, "**Fuck your warnings. If it's legal to happen, then it's legal to say out loud. Fuck all of you. What're you going to do, accelerate me? Now?**"
 - The production side is staffed by **kua-tin admins**: [[zev]] (PR agent) and [[odette]] (show host), with producers Dr. P. Hu, Porthus, Sadir, and Gennrik in the Book 4 epilogue.
 - The **Walk-On List** (epilogue) tracks which crawlers earn spots on the season's shows.
+
+## In the Novels (Books 5–8)
+
+- **Book 5**: the AI hosts the sixth-floor talent show and the Butcher's Masquerade; it announces Queen Imogen's entrance and the castle's teleport.
+- **Book 6**: the AI runs the Eighth Floor "Ghosts of Earth" season early, with [[prime-minister-glory]] appearing on the recap show.
+- **Book 7**: the AI is visibly in pain — "The AI wants you to trip it. It is in pain." (the **Fuse**). It also announces the floor-collapse of the ninth floor after Emberus destroys it.
+- **Book 8**: the AI narrates in a stern father voice; it announces the tenth-floor races ("Don't come in last") and the eleventh-floor parade.
+- The books establish the AI as a *character* with moods, pain, and a relationship with the crawlers — the rulebook's "GM voice" made explicit.
 
 ## Related
 

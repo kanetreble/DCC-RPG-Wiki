@@ -75,7 +75,7 @@ Game Master Crawlers are rivals/allies more than adversaries — "centered on ro
 
 **Table 67: Signature Smites** — **Apito**: banished to the Nothing (NPCs) or nearly so (PCs); PCs gain the Nearly Obliterated Debuff for the rest of the floor (one HB slot, no regeneration until next Floor). **Eileithyia**: NPC offenders are embraced and drift off to an endless sleep; PC offenders wake up but lose at least one day of time on the floor (two if more than 4 days remain). **Emberus**: all fire resistance/immunity removed; NPC offenders incinerated with Sheol fire; PC offenders survive d12+F damage for ten rounds instead. **Eris**: the offender is given a five-sided coin to flip, all outcomes deadly or nearly so. **Grull**: a mighty axe blow decapitating the offending NPC or removing a limb or two from a PC. **Hellik**: NPC offenders crumble to dirt that spouts a seedling; PC offenders sprout 1d2 seedlings per day for the remainder of the Floor, each filling one unhealable HB slot. **Nekhebit**: eyes pecked out then swarmed by vultures — fatal to NPCs; PCs left incurably Blinded until the Floor ends. **Ogun**: white-hot hand upon the NPC's head searing skin to bone; PCs pass a CON-check each round for 5 rounds (near miss 1 HB, miss 2, major fail 3, critical fail 4; unhealable while the hand touches). **Taranis**: struck by a lightning bolt from the heavens — kills an NPC; a PC must attempt a DEx-check vs Difficulty 31 to avoid taking d12s of damage equal to the current floor.
 
-## In the Novels (Books 5-8)
+## In the Novels (Books 5–8)
 
 New NPC types and named NPCs the novels add:
 

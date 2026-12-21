@@ -55,7 +55,7 @@ For point-A-to-point-B transport and jousting. Mounts are expensive, **don't lev
 
 Necromantic Spells, magic items, and Quests may grant minions: subservient creatures, animated corpses, objects, or weirder things. Commands usually cost Actions (sometimes one command spurrs them all). Minions follow commands until new orders, scene end, or effect end; released minions fade away rather than attack. If their controller dies, duration-less minions become **Bereft Minions** — they keep completing their last command, wandering the dungeon. Spells/effects that work on pets typically work on minions too.
 
-## In the novels
+## In the Novels (Books 1–4)
 
 - **[[mongo]]** — Mongoliensis, Donut's pet (Book 1 onward): grows into an apex predator and Royal Steed. Bubbles-Mongo is Level 26 with the **Earthquake** benefit; gear includes Enchanted Fang Caps of the Expectorating and the **Tizheruk Enchanted Mongoliensis Saddle** (the magical saddle that lets Donut ride him). At the end of Book 4 he "gleefully crunch[es] down on the form of the Scree worm… ripping the tiny crawler into mulch and thus ending the saga of Frank Q and Maggie My."
 - **Pet Biscuits** — regular biscuits "feed pet-based classes for a full day." The **Enhanced Pet Biscuit** (from the **Legendary Pet Box (10/10)**, alongside `Pet Biscuit X 500`): "So, it looks like a regular pet biscuit. It's not. **Feed to your pet at your own risk. What's the worst that can happen?**" Miriam Dom fed three goats: **Prepotente** → Caprid, **Bianca** → Hellspawn Familiar, **Angelo** → the transformation didn't go well (several goats died). Donut eats one and transforms into a monster; the frozen crawlers get **Naughty** blazing overhead.

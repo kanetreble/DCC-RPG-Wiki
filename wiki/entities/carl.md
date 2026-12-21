@@ -23,7 +23,7 @@ Carl entered the World Dungeon by pure chance: his ex-girlfriend cheated on him,
 - His party (the Princess Posse) includes Donut, [[katia-grim]], [[elle]], Daniel Bautista, [[imani]], and others — see [[notable-crawlers]].
 - Received the [[the-dungeon-anarchists-cookbook]] from an especially invested fan box on the Fourth Floor — a game-changing item "better not let the Admins see."
 
-## Novel coverage (Books 1–4)
+## In the Novels (Books 1–4)
 
 ### Race & class (Third Floor, Book 1)
 
@@ -50,7 +50,7 @@ Carl entered the World Dungeon by pure chance: his ex-girlfriend cheated on him,
 - **Book 4:** the Fifth Floor / the Bubbles; Hump Town; the Algos/Maggie reveal; **Emberus acolyte**; the winding box; the worm parasite in his arm; #1 on the leaderboard.
 - Sponsors: the **Open Intellect Pacifist Action Network**.
 
-## In the Novels (Books 5-8)
+## In the Novels (Books 5–8)
 
 - **Level progression**: level 63 by the end of Book 5 → level 68 on the Eighth Floor → **level 84** after doing 95% of the damage to Prison Pocket in Book 8 (three level-ups, Platinum Boss Boxes, a half dozen achievements).
 - **Book 5**: negotiates with Orren instead of accepting his options — asks for a **lawyer** ([[quasar]]) and wins four free mercenaries ([[bomo]], the Sledge, Clay-ton, Very Sullen). The elf castle teleport makes him a ninth-floor warlord.

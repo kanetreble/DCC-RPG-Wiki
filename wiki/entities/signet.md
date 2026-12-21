@@ -26,6 +26,7 @@ sources: [The Butcher's Masquerade_ Dunge - Matt Dinniman.epub]
 
 ## Related
 
+- [[odette]]
 - [[over-city]] — her quest
 - [[carl]], [[princess-donut]]
 - [[queen-imogen]]

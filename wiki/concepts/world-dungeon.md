@@ -55,7 +55,7 @@ An 18-floor labyrinth punched into Earth's crust by the **Borant Corporation** (
 - **Faction Wars** (Ninth Floor) and the **Celestial Ascendancy** (Twelfth Floor) — the long-term story destinations for gods, outworlder patrons, and ambitious crawlers.
 - **Mudskippers** — the alien audience/ruling class who reclaimed Earth; the grand prize for completing the Crawl.
 
-## In the Novels (Books 5-8)
+## In the Novels (Books 5–8)
 
 What the novels reveal about the dungeon's structure and the floors beyond the rulebook's three:
 

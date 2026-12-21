@@ -25,7 +25,7 @@ She lived most of her life as a show-quality Persian cat, winning multiple best-
 - Signature line: "Viva la revolución, Carl."
 - Book 4 verdict on Carl: "I think they're right about you. I think you're crazy. Like, not a little weird crazy. Not guy who eats cereal without milk crazy. But crazy, crazy. **Straitjacket crazy.**"
 
-## Novel coverage (Books 1–4)
+## In the Novels (Books 1–4)
 
 ### Race & class
 

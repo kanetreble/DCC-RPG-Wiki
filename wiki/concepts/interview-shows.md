@@ -220,14 +220,6 @@ The official crawl program: curated recaps hosted by **Kevin**, with pundits and
 
 Recaps broadcast to all saferooms every 30 hours, teaching crawlers about incoming Mobs, Neighborhood challenges, and rival personalities.
 
-## In the Novels (Books 5–8)
-
-- **Odette's after-hours show** (Book 5) reveals **Miss Beatrice alive**; Odette and Zev communicate secretly via the social media board. In Book 6 Odette enters the dungeon herself (sponsored a deity, attempting Celestial Ascendency) to compete with rich CEO Huanxin on equal footing; her indenture: five seasons left, nine come off if a crawler reaches the eleventh floor. → [[odette]], [[miss-beatrice]]
-- **Recap episodes** (Book 6) become full narrative episodes: the undead Easter Bunny, the sentient umbrella, Elle beating a sasquatch, Prepotente flagging a giant bat — and **Prime Minister Glory** (boss of the entire Syndicate) appearing on the recap show. → [[prime-minister-glory]]
-- **CrawlCon** (Book 5) — Carl is dragged to the production facility, meets the Popov brothers, autographs photos, and is moderated by Circe Took for his panel.
-- **Ripper Wonton interviews Sydnee Iglacia** (Book 8 epilogue) — the crawl-historian interview, filmed from the Makoka Cloud. → [[ripper-wonton]], [[sydnee-iglacía]]
-- **The Skull Empire** (Book 8) — after D'Nadia's death it gobbled up the Prism's real estate holdings; Sydnee's rent tripled; Harry Tisch (tax-fraud fugitive, safe harbor, 33% to the orcs, buying orc stock).
-
 ## In the Novels (Books 1–4)
 
 - **Odette** ([[odette]]) hosts the in-world show; Donut's tiara and chat dynamics play out on camera.
@@ -235,6 +227,14 @@ Recaps broadcast to all saferooms every 30 hours, teaching crawlers about incomi
 - **Loita** (show producer): "Audiences like drama, but not melodrama. **Stop concerning yourself so much with NPCs.**" The Veriluxx crew pays for a rental trailer.
 - **Zev** ([[zev]], Borant Corp PR) — cameras turn off whenever the kua-tin is around; she and Donut bond over *Gossip Girl* and *Riverdale* ("Tell me you've watched *Riverdale*.").
 - **The Walk-On List** books background crawlers into shows.
+
+## In the Novels (Books 5–8)
+
+- **Odette's after-hours show** (Book 5) reveals **Miss Beatrice alive**; Odette and Zev communicate secretly via the social media board. In Book 6 Odette enters the dungeon herself (sponsored a deity, attempting Celestial Ascendency) to compete with rich CEO Huanxin on equal footing; her indenture: five seasons left, nine come off if a crawler reaches the eleventh floor. → [[odette]], [[miss-beatrice]]
+- **Recap episodes** (Book 6) become full narrative episodes: the undead Easter Bunny, the sentient umbrella, Elle beating a sasquatch, Prepotente flagging a giant bat — and **Prime Minister Glory** (boss of the entire Syndicate) appearing on the recap show. → [[prime-minister-glory]]
+- **CrawlCon** (Book 5) — Carl is dragged to the production facility, meets the Popov brothers, autographs photos, and is moderated by Circe Took for his panel.
+- **Ripper Wonton interviews Sydnee Iglacia** (Book 8 epilogue) — the crawl-historian interview, filmed from the Makoka Cloud. → [[ripper-wonton]], [[sydnee-iglacía]]
+- **The Skull Empire** (Book 8) — after D'Nadia's death it gobbled up the Prism's real estate holdings; Sydnee's rent tripled; Harry Tisch (tax-fraud fugitive, safe harbor, 33% to the orcs, buying orc stock).
 
 ## Related
 

@@ -21,6 +21,7 @@ sources: ["The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of t
 
 ## Related
 
+- [[odette]]
 - [[zev]] — the rep she replaces
 - [[carl]] · [[katia-grim]] · [[hekla]] — the crawlers she represents
 - [[interview-shows]] · [[sponsors]] — the media economy she books into
