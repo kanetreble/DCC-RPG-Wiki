@@ -16,6 +16,8 @@ sources:
   - "The Gate of the Feral Gods - Matt Dinniman.epub"
 ---
 
+# Novel 4: The Gate of the Feral Gods
+
 ## Source Info
 
 - **Raw file:** [The Gate of the Feral Gods - Matt Dinniman.epub](../../raw/The%20Gate%20of%20the%20Feral%20Gods%20-%20Matt%20Dinniman.epub)
