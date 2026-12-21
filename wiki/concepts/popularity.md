@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-20
 updated: 2026-12-21
 tags: [dcc-rpg, story-elements, mechanics]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Popularity
@@ -153,6 +153,15 @@ Popularity brings loot from adoring fans, Sponsors, and the AI. The dungeon syst
 
 Sponsors (colloquially also "patrons") — corporations and mega-rich individuals — bid for the most popular crawlers at the start of the Fourth, Fifth, and Sixth Floors; from the Seventh Floor a Sponsor may sell or transfer sponsorship. Crawlers are limited to **three Sponsors**, gaining only one per Floor unless dropped. The main function: purchasing **Benefactor Boxes** (Bronze → Celestial tiers) whose chosen items are typically stronger than dungeon-generated loot. See [[sponsors]] for the full rules, Table 54 sample sponsors, complications, and Benefactor Box tiers.
 
+## In the Novels (Books 5-8)
+
+- **Top Ten snapshots** (Book 6, Havana): Prepotente #1, Donut #2, Carl #3, Lucia Mar #4, then Elle, Katia, Florin, Osvaldo #8 (Curupira ranger), Li-Na #9, Burcu #10 (badger-headed Porsuk Swashbuckler).
+- **Leaderboard suspended** on the eleventh floor (<30 crawlers); Final Ranking: 2; the bounty system deactivates.
+- **"It's everybody. Literally everybody."** (Book 8) — the AI's own answer when asked about viewership on the eleventh floor: the show has outgrown its own metrics.
+- **Sydnee Iglacia's *A Petite Chronicle of the Crawl*** (Book 8) — a trillion copies sold; the crawl-historian role outside the dungeon. → [[sydnee-iglacía]]
+- **Odette's show becomes a press conference** (Book 6) when she enters the dungeon; **Prime Minister Glory** (boss of the entire Syndicate) appears on the recap show. → [[odette]], [[prime-minister-glory]]
+- **The recap episode** (Book 6) shows the undead Easter Bunny stuffing crawler limbs into plastic eggs, a sentient umbrella wiping out a Tokyo group, Elle beating a sasquatch, Prepotente flagging a giant bat.
+
 ## Related
 
 - [[achievements-loot-boxes]] — the reward economy feeding popularity
@@ -175,3 +184,5 @@ Sponsors (colloquially also "patrons") — corporations and mega-rich individual
 - [[social-interaction]]
 - [[sponsors]]
 - [[tutorial-floors]]
+
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages

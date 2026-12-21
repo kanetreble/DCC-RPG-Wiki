@@ -276,6 +276,8 @@ Key Items: Enchanted Coat
 
 ## Related
 
+- [[mongo]]
+- [[ferdinand]]
 - [[carl]] — the Royal Court's deuteragonist and Donut's bodyguard
 - [[princess-donut]] — the Court's namesake
 - [[notable-crawlers]] — GMC rivals and allies beyond the Court

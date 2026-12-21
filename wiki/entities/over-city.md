@@ -5,7 +5,7 @@ type: entity
 created: 2026-12-20
 updated: 2026-12-21
 tags: [dcc-rpg, location, floor, third-floor]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # The Over City
@@ -36,8 +36,15 @@ Crawlers who survive the Tutorial Floors emerge here into the **Entry Space**, w
 - **Signet the Half-Naiad** — questgiver for *Vengeance of the Daughter*.
 - **The 201st Security Group** — City Elf militia-cult worshipping their own demented version of Apito the Oak Mother, believing the Skyfowl are angels to be protected from the "earthbound."
 
+## In the Novels (Books 5-8)
+
+- **Book 5**: On Odette's show, **Miss Beatrice** (Bea — Carl's ex-girlfriend and Donut's former owner) is revealed **alive**: Odette removed her from the planet's surface so bounty hunters couldn't sell her to Borant as a country boss. Donut's emotional collapse. → [[odette]]
+- **Book 5**: **Signet**, the half-naiad elite and questgiver for *Vengeance of the Daughter*, gathers tattoo warriors; **Edgar the tortoise** pokes fallen companions' tattoos onto her skin. The **All Tree** lore (a massive tree growing through all worlds at once) is revealed here, connecting Grimaldi to it. → [[signet]]
+- **Book 8**: the eleventh floor's parade passes a **yellow-brick road** lined with thousands of faceless people in fog — an Over City echo.
+
 ## Related
 
+- [[scolopendra]]
 - [[world-dungeon]] — the floor structure above and below
 - [[iron-tangle]] — the next floor down
 - [[race-and-class]] — chosen in the Entry Space
@@ -46,6 +53,8 @@ Crawlers who survive the Tutorial Floors emerge here into the **Entry Space**, w
 - [[carl]] — entered here with Donut
 - [[gods-and-worship]] — deities and devotion
 - [[carl-rpg-core-rulebook]] — source material
+- [[odette]], [[signet]], [[miss-beatrice]] — novel-era characters
+- [[novel-5-the-butchers-masquerade]], [[novel-8-a-parade-of-horribles]] — novel source pages
 
 - [[floor-neighborhoods-and-quests]]
 - [[pets-mounts-minions]]

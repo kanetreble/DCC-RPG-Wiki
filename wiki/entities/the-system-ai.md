@@ -3,9 +3,9 @@ title: The System AI
 aliases: [System AI, the AI]
 type: entity
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 tags: [dcc-rpg, character, narrator]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # The System AI
@@ -25,8 +25,19 @@ The Syndicate neutral observer AI that supervises the World Dungeon, runs the Cr
 - Has "a sense of its personal worth" — a character who publicly calls it "an overbearing calculator with daddy issues" may face humiliating circumstances, targeted inconveniences, or suspiciously personal Boss fights.
 - The crawlers' "still, small voice" of conscience pointedly is *not* the System AI.
 
+## In the Novels (Books 5-8)
+
+- **Book 5**: the AI hosts the sixth-floor talent show and the Butcher's Masquerade; it announces Queen Imogen's entrance and the castle's teleport.
+- **Book 6**: the AI runs the Eighth Floor "Ghosts of Earth" season early, with [[prime-minister-glory]] appearing on the recap show.
+- **Book 7**: the AI is visibly in pain — "The AI wants you to trip it. It is in pain." (the **Fuse**). It also announces the floor-collapse of the ninth floor after Emberus destroys it.
+- **Book 8**: the AI narrates in a stern father voice; it announces the tenth-floor races ("Don't come in last") and the eleventh-floor parade.
+- The books establish the AI as a *character* with moods, pain, and a relationship with the crawlers — the rulebook's "GM voice" made explicit.
+
 ## Related
 
+- [[prime-minister-glory]]
+- [[agatha]]
+- [[plot-artifacts]]
 - [[dungeon-crawler-carl]] — the franchise it narrates
 - [[crawler-interface]] — the HUD it speaks through
 - [[world-dungeon]] — the show it runs
@@ -35,6 +46,8 @@ The Syndicate neutral observer AI that supervises the World Dungeon, runs the Cr
 - [[interview-shows]] — outside-dungeon media
 - [[atlas-tutorial-floors]] — source material
 - [[carl-rpg-core-rulebook]] — source material
+- [[paulie]] — the Fuse and the Controller
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages
 
 - [[dungeon-npcs]]
 - [[tutorial-floors]]

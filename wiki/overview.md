@@ -13,19 +13,19 @@ tags: [overview]
 
 | Metric | Count |
 |--------|-------|
-| Raw materials | 4 |
-| Source summaries | 4 |
-| Entity pages | 13 |
+| Raw materials | 8 |
+| Source summaries | 8 |
+| Entity pages | 98 |
 | Concept pages | 36 |
 | Analysis pages | 0 |
 
 ## Knowledge Graph Summary
 
-This wiki covers the **Dungeon Crawler Carl** franchise (Matt Dinniman's novels; Renegade Game Studios' RPG line, 2026). All four Starter Set / Core Rulebook books are ingested, and every reference page has been expanded to quick-reference completeness — full tables, exact formulas, step-by-step procedures.
+This wiki covers the **Dungeon Crawler Carl** franchise (Matt Dinniman's novels; Renegade Game Studios' RPG line, 2026). All four Starter Set / Core Rulebook books AND novels Books 5-8 (*The Butcher's Masquerade*, *The Eye of the Bedlam Bride*, *This Inevitable Ruin*, *A Parade of Horribles*) are ingested, and every reference page has been expanded to quick-reference completeness — full tables, exact formulas, step-by-step procedures.
 
 - **Mechanics core**: [[core-mechanic]] sits at the centre, fed by [[five-core-stats]], [[skills]] (catalogued in [[attack-skills]] and [[utility-skills]]) and [[spells]] (catalogued in [[spell-list-attack]], [[spell-list-heal]], [[spell-list-passive]]), exercised in [[combat]], with character formation via [[character-creation]], [[races]] and [[classes]], and progression via [[crawler-advancement]] and [[grinding]].
-- **Setting core**: [[world-dungeon]] anchors [[tutorial-floors]] and the three floor entities ([[over-city]], [[iron-tangle]], [[the-bubbles]]), plus the interface layer ([[crawler-interface]], [[achievements-loot-boxes]], [[popularity]], [[interview-shows]]) and the club scene ([[desperado-club]], [[club-vanquisher]], [[royal-court]]).
-- **Characters**: [[dungeon-crawler-carl]], [[carl]], [[princess-donut]], [[the-system-ai]], [[notable-crawlers]], [[sample-adversaries]].
+- **Setting core**: [[world-dungeon]] anchors [[tutorial-floors]] and the floor entities ([[over-city]], [[iron-tangle]], [[the-bubbles]], [[the-hunting-grounds]], [[larracos]]), plus the interface layer ([[crawler-interface]], [[achievements-loot-boxes]], [[popularity]], [[interview-shows]]) and the club scene ([[desperado-club]], [[club-vanquisher]], [[royal-court]]).
+- **Characters**: [[dungeon-crawler-carl]], [[carl]], [[princess-donut]], [[the-system-ai]], [[notable-crawlers]], [[sample-adversaries]], and ~90 novel-era character pages (from [[quasar]] and [[odette]] to [[akuma]] and [[sydnee-iglacía]]).
 - **Story engine**: [[sponsors]], [[bard-patronage]], [[plot-artifacts]], [[dungeon-npcs]], [[floor-neighborhoods-and-quests]], [[gods-and-worship]].
 - **GM layer**: [[gamemastering]], [[mobs-and-bosses]], [[traps]], plus supporting rules ([[vehicles]], [[crafting]], [[pets-mounts-minions]], [[equipment]], [[loot]], [[social-interaction]]).
 

@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-20
 updated: 2026-12-21
 tags: [dcc-rpg, mechanics, loot, achievements]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Achievements & Loot Boxes
@@ -207,6 +207,15 @@ Digital rewards (like DLC) delivered straight to the Inventory — never found l
 - **Gold** — the dungeon currency, tracked in the Inventory; all merchants take it.
 - Boxes also contain mundane items (crawler biscuits, torches), gear, consumables (potions, scrolls, explosives), rare crafting materials, and coupons/furniture for personal space (accessed from saferooms).
 
+## In the Novels (Books 5-8)
+
+- **Celestial boxes** (Books 6-8) — the top tier, earned for floor-spanning feats: Donut's celestial prize box (opening the Gate of the Feral Gods + flooding Larracos), celestial slap-chop box, celestial godslayer box, Lorena Bobbitt box (legendary) from Donut's War Crime spell. → [[princess-donut]], [[plot-artifacts]]
+- **Gold Gobble box** (Book 6) — Carl's: a turkey deep fryer plus all the Facebook-group recipes.
+- **Platinum Venison Box** (Book 8, tenth floor) and **Platinum Boss Boxes** (Book 8, from Prison Pocket).
+- **The deals** (Book 8) — reaching the eleventh floor: one season indenture as game guide, full medical, life stipend, gag order; 172 of 203 take them.
+- **Boss-loot disputes** (Book 5) — Osvaldo loots Imogen's memorial crystal; Prepotente claims first looting rights; a fight ensues. Prepotente's memorial crystal is later stolen by a deity (Book 8: "formal complaint with the Epicure").
+- **The Ring of Divine Suffering** (Book 5) levels up during Vengeance of the Daughter: two stat points per kill.
+
 ## Related
 
 - [[crawler-interface]] — Inventory delivery
@@ -218,3 +227,5 @@ Digital rewards (like DLC) delivered straight to the Inventory — never found l
 - [[loot]]
 - [[plot-artifacts]]
 - [[tutorial-floors]]
+
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages

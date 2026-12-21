@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-20
 updated: 2026-12-21
 tags: [dcc-rpg, gamemastering, bestiary]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, gamemasters_toolkit_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, gamemasters_toolkit_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Mobs & Bosses
@@ -128,8 +128,27 @@ Full stat blocks for monsters *outside* Neighborhoods (like Janitor Mobs) and fo
 - **Rakish Werehound Shocker** (Borough Boss, Level 19) — all-black-suited Soho alpha; Bite inflicts Lycanthropy (crawler becomes a Werehound next night); Headbutt can Charmed (spend an Action healing the Boss); *Savagely Sexy*: double Str mod damage to cats, royalty, and women 40+; **silver weapons do ×2 damage, bypass DR, and apply The Taint**.
 - **Ralph the Frenzied Gerbil** (Neighborhood Boss, Level 11, Tiny!) — champion pit fighter claiming his kin "claimed over 200 million human lives" with the Black Death; *Cuteness Appeal*: INT/CHA check vs 14+F or Disadvantage on all attacks in round one; *Hatred of Humans*: +5 damage vs humans; Frenzied (20ft Step); eaten by a Dingo, he kills his way out in two Actions with Advantage against him.
 
+## In the Novels (Books 5-8)
+
+Bosses and mobs the novels add to the bestiary:
+
+- **Queen Imogen** (Book 5) — High Elf Cleric Sorceress, **Level 145 Country Boss**; a terrified little girl afraid of weakness, ruled by her soul-crystal pendant; plans to zero out the top crawlers at the Masquerade. Dies when Prepotente smashes a potion in her face. Boss music: AC/DC's "Thunderstruck." → [[queen-imogen]]
+- **The Bedlam Bride / Reaper Spider** (Books 6-7) — **Level 140 City Boss demi-god**; The Screamer / Shi Maria / The Widow Endless; eats Samantha. → [[bedlam-bride]]
+- **Prison Pocket** (Book 8) — Macropus Dominus, **Level 170 Province Boss** gatekeeper of the tenth floor; male marsupials whose pouches starved their joeys; caustic pouch oil. "Your vehicle or mount may not pass past this area until the boss is dead or defeated." → [[prison-pocket]], [[party-foul]]
+- **Krakaren Prime** (Book 8) — the mob atop the arena tree on the eleventh floor; banished to the Nothing. → [[krakaren-prime]]
+- **Scolopendra** (Book 7-8) — the Dungeon Boss; wakes when the Nothing breaks; the eleventh-floor boss battle. Her nine-tier attack created the Over City's poison land and turned Kiwi into a dinosaur.
+- **Vrah** (Books 5-6) — mantis hive warrior/hunter; beheads crawlers and mounts heads on her carapace; death count in the thousands. → [[vrah]]
+- **Diwata** (Book 5) — Level 250 Immortal cage-fight team; see [[diwata]].
+- **The crawlers' own Levels** (Book 5) — Carl level 63, Katia 60, Donut 55 after the Butchering; Carl levels 55-56 during Vengeance of the Daughter.
+
 ## Related
 
+- [[scolopendra]]
+- [[queen-imogen]]
+- [[prison-pocket]]
+- [[party-foul]]
+- [[krakaren-prime]]
+- [[bedlam-bride]]
 - [[combat]] — how Mobs act in rounds
 - [[grinding]] — farming low-Level Mobs
 - [[tutorial-floors]] — the floors these stat blocks populate
@@ -144,3 +163,5 @@ Full stat blocks for monsters *outside* Neighborhoods (like Janitor Mobs) and fo
 - [[iron-tangle]]
 - [[the-bubbles]]
 - [[sample-adversaries]]
+
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages

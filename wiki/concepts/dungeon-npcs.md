@@ -5,7 +5,7 @@ type: concept
 created: 2026-12-21
 updated: 2026-12-21
 tags: [dcc-rpg, story-elements, npcs]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Dungeon NPCs
@@ -75,8 +75,35 @@ Game Master Crawlers are rivals/allies more than adversaries — "centered on ro
 
 **Table 67: Signature Smites** — **Apito**: banished to the Nothing (NPCs) or nearly so (PCs); PCs gain the Nearly Obliterated Debuff for the rest of the floor (one HB slot, no regeneration until next Floor). **Eileithyia**: NPC offenders are embraced and drift off to an endless sleep; PC offenders wake up but lose at least one day of time on the floor (two if more than 4 days remain). **Emberus**: all fire resistance/immunity removed; NPC offenders incinerated with Sheol fire; PC offenders survive d12+F damage for ten rounds instead. **Eris**: the offender is given a five-sided coin to flip, all outcomes deadly or nearly so. **Grull**: a mighty axe blow decapitating the offending NPC or removing a limb or two from a PC. **Hellik**: NPC offenders crumble to dirt that spouts a seedling; PC offenders sprout 1d2 seedlings per day for the remainder of the Floor, each filling one unhealable HB slot. **Nekhebit**: eyes pecked out then swarmed by vultures — fatal to NPCs; PCs left incurably Blinded until the Floor ends. **Ogun**: white-hot hand upon the NPC's head searing skin to bone; PCs pass a CON-check each round for 5 rounds (near miss 1 HB, miss 2, major fail 3, critical fail 4; unhealable while the hand touches). **Taranis**: struck by a lightning bolt from the heavens — kills an NPC; a PC must attempt a DEx-check vs Difficulty 31 to avoid taking d12s of damage equal to the current floor.
 
+## In the Novels (Books 5-8)
+
+New NPC types and named NPCs the novels add:
+
+- **Orren the Liaison** (Book 5) — summons Carl and Katia over the Gate problem; offers three options; later leaves for the ninth floor. → [[desperado-club]]
+- **Quasar** (Book 5) — Nullian Advocate ("the Null") with a New York accent; Carl's lawyer; "be careful who you're nice to." → [[quasar]]
+- **Zev** (Books 5-6, 8) — kua-tin; Donut's merch/licensing agent ("Donut Holes" licensing fees); communicates secretly with Odette via the social media board. → [[zev]]
+- **Chandra** (Book 8) — Princess Chandra, Esquire; Naga lawyer aboard the Ventilator; Donut's contract agent; Naga are distrusted, lumped in with the Nullians. → [[chandra]]
+- **Kiki** (Book 8) — dromedarian attorney, "raised on distilled trivium," twelve drinks deep. → [[kiki]]
+- **Captain Fresh** (Book 8) — Syndicate security forces; hands Minus the datapad. → [[kapitan-fresh]]
+- **Prime Minister Glory** (Book 6) — boss of the entire Syndicate; appears on the recap show. → [[prime-minister-glory]]
+- **Hedy the mechanic** (Book 8) — gremlin; drives the ice-cream truck on the eleventh floor. → [[hedy]]
+- **Jamal** (Books 7-8) — shark; Personal Guard; rides in the ripped-off Toyota Tundra cab. → [[jamal]]
+- **The Personal Guard / NPC teams** (Books 7-8) — NPC warlords and their guards (Dong Quixote, Ferdinand, Juice Box, Stalwart, Baroness Victory); the War Mage Rebellion (Akuma) kills Stalwart and steals the Gate.
+- **The deals** (Book 8) — 203 reach the eleventh floor; 172 take one season indenture as game guide (full medical, life stipend, gag order). → [[tutorial-floors]]
+
 ## Related
 
+- [[zev]]
+- [[quasar]]
+- [[prime-minister-glory]]
+- [[kiki]]
+- [[kapitan-fresh]]
+- [[juice-box]]
+- [[jamal]]
+- [[hedy]]
+- [[chandra]]
+- [[bomo]]
+- [[baroness-victory]]
 - [[the-system-ai]] — the admin impersonating the GM
 - [[interview-shows]] — PR agents book the shows
 - [[desperado-club]] — Orren's office and manager post
@@ -86,3 +113,5 @@ Game Master Crawlers are rivals/allies more than adversaries — "centered on ro
 - [[carl-rpg-core-rulebook]] — source material
 - [[gamemastering]]
 - [[tutorial-floors]]
+
+- [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages
