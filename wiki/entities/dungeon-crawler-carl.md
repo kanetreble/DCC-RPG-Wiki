@@ -46,4 +46,9 @@ Unashamedly hilarious, irreverent, and at times extreme: gross monsters, extreme
 - [[carl-rpg-core-rulebook]] — source material
 - [[crawlers-customization]] — source material
 - [[gamemasters-toolkit]] — source material
-
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[royal-court]]

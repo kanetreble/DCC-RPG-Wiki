@@ -63,3 +63,6 @@ Before the Third Floor's Entry Space, crawlers create their first characters on 
 - [[tutorial-floors]]
 - [[plot-artifacts]]
 - [[attack-skills]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[grinding]]

@@ -4,8 +4,8 @@ aliases: [Popularity rating, the leaderboard, Top Ten]
 type: concept
 created: 2026-12-20
 updated: 2026-12-21
-tags: [dcc-rpg, story-elements, mechanics]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, atlas-tutorial_floors_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
+tags: [dcc-rpg, dcc-novel, story-elements, mechanics]
+sources: [atlas-tutorial_floors_digital_hi-res_watermarked.md, carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub", "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # Popularity
@@ -153,7 +153,7 @@ Popularity brings loot from adoring fans, Sponsors, and the AI. The dungeon syst
 
 Sponsors (colloquially also "patrons") — corporations and mega-rich individuals — bid for the most popular crawlers at the start of the Fourth, Fifth, and Sixth Floors; from the Seventh Floor a Sponsor may sell or transfer sponsorship. Crawlers are limited to **three Sponsors**, gaining only one per Floor unless dropped. The main function: purchasing **Benefactor Boxes** (Bronze → Celestial tiers) whose chosen items are typically stronger than dungeon-generated loot. See [[sponsors]] for the full rules, Table 54 sample sponsors, complications, and Benefactor Box tiers.
 
-## In the Novels (Books 5-8)
+## In the Novels (Books 5–8)
 
 - **Top Ten snapshots** (Book 6, Havana): Prepotente #1, Donut #2, Carl #3, Lucia Mar #4, then Elle, Katia, Florin, Osvaldo #8 (Curupira ranger), Li-Na #9, Burcu #10 (badger-headed Porsuk Swashbuckler).
 - **Leaderboard suspended** on the eleventh floor (<30 crawlers); Final Ranking: 2; the bounty system deactivates.
@@ -161,6 +161,13 @@ Sponsors (colloquially also "patrons") — corporations and mega-rich individual
 - **Sydnee Iglacia's *A Petite Chronicle of the Crawl*** (Book 8) — a trillion copies sold; the crawl-historian role outside the dungeon. → [[sydnee-iglacía]]
 - **Odette's show becomes a press conference** (Book 6) when she enters the dungeon; **Prime Minister Glory** (boss of the entire Syndicate) appears on the recap show. → [[odette]], [[prime-minister-glory]]
 - **The recap episode** (Book 6) shows the undead Easter Bunny stuffing crawler limbs into plastic eggs, a sentient umbrella wiping out a Tokyo group, Elle beating a sasquatch, Prepotente flagging a giant bat.
+
+## In the Novels (Books 1–4)
+
+- **Top-Ten boards** are revealed on recap episodes — Book 4 shows four distinct boards. The final one: **Carl #1** (Primal, Compensated Anarchist, Level 47), Lucia Mar #2 (Level 48), Prepotente #3 (Level 55), Donut #4 (Level 39), the Popovs #5, Miriam Dom #6 (**Vampire** Shepherd, Level 52), Elle #7, Bogdon Ro #8, Eva Sigrid #9, Quan Ch #10. New entrants like **Chirag Ali** (Sacred Paladin) appear and drop off between boards.
+- **The viewership HUD** (Book 4 opening): `Views: 1.43 Quintillion` / `Followers: 7 Quadrillion` / `Favorites: 2.4 Quadrillion` / `Leaderboard rank: 3` / `Bounty: 800,000 gold`.
+- **Bounties scale with rank**: the "The Quarry Sees Another Spring" achievement (entering a stairwell while top-10) grants a Gold Venison Box and makes **all future bounties have a (×2) modifier**.
+- **Donut's reaction to boards** is a running gag: "Carl! You're number two! Katia! You fell off the list! This is outrageous! You were a superstar."
 
 ## Related
 
@@ -184,5 +191,17 @@ Sponsors (colloquially also "patrons") — corporations and mega-rich individual
 - [[social-interaction]]
 - [[sponsors]]
 - [[tutorial-floors]]
-
 - [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages
+- [[lucia-mar]] · [[quan-ch]] · [[bogdon-ro]] · [[popov-brothers]] · [[gideon]] — novel crawlers tracked on these boards
+- [[character-creation]]
+- [[crawlers-customization]]
+- [[florin]]
+- [[ifechi]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[odette]]
+- [[overview]]
+- [[rockard]]
+- [[royal-court]]

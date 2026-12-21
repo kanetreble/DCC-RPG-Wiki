@@ -322,3 +322,7 @@ All 30 sample Races from Chapter 3 of the Core Rulebook, with exact Size values 
 - [[skills]] — the Skills these Races modify
 - [[gods-and-worship]] — worship restrictions (Changbi Demon)
 - [[carl-rpg-core-rulebook]] — source material
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[popov-brothers]]

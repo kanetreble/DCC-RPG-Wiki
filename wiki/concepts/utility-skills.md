@@ -361,3 +361,5 @@ Entries below give: backing Stat, Check type, effect, and Rank 5/10/15 upgrades.
 - [[vehicles]] — Driving, Chopper Pilot, Riding
 - [[social-interaction]] — Charisma-backed Skills (Deception, Diplomacy, Intimidate, Leadership, Negotiation, Performance, Persuasion, Streetwise, Taunt, Good First Impression)
 - [[crawler-interface]] — HUD Skills (Acute Ears, Find Crawler, Pathfinder, Escape Plan, Determine Value)
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[overview]]

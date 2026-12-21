@@ -419,3 +419,5 @@ Rival crawlers (GM-controlled crawlers) run as **Unopposed Difficulty 12** (Floo
 - [[carl]] · [[princess-donut]] — the crawlers whose dramatic scenes these blocks recreate
 - [[combat]] · [[crawler-advancement]] — boss-tier levels and loot boxes
 - [[notable-crawlers]] — the crawler roster
+- [[novel-1-dungeon-crawler-carl]]
+- [[overview]]

@@ -501,3 +501,4 @@ After resolving, **erase all marks and start fresh**. Passive Skills earn no mar
 - [[race-and-class]] — Third Floor transformation
 - [[tutorial-floors]] — where these characters start
 - [[gamemasters-toolkit]]
+- [[popularity]]

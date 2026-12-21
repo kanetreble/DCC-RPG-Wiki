@@ -163,5 +163,15 @@ Bosses and mobs the novels add to the bestiary:
 - [[iron-tangle]]
 - [[the-bubbles]]
 - [[sample-adversaries]]
-
 - [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages
+- [[grull]]
+- [[langley]]
+- [[lucia-mar]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[orthrus]]
+- [[overview]]
+- [[royal-court]]
+- [[five-core-stats]]

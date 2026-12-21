@@ -82,3 +82,6 @@ Every crawler gets a **Crawler Number** (first-come, first-served — Carl: 4,12
 - [[tutorial-floors]]
 - [[character-creation]]
 - [[utility-skills]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

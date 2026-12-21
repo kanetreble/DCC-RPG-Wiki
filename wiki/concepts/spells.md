@@ -126,3 +126,8 @@ Spells are a special type of Skill — create them the same way you create a Ski
 - [[carl-rpg-core-rulebook]] — source material
 - [[attack-skills]]
 - [[utility-skills]]
+- [[character-creation]]
+- [[elle]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[world-dungeon]]

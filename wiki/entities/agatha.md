@@ -1,16 +1,24 @@
 ---
 title: Agatha
-aliases: [Agent Number 22, the shopping cart lady]
+aliases: [Agent Number 22, the shopping cart lady, "Crawler #7,450"]
 type: entity
 created: 2026-12-21
 updated: 2026-12-21
-tags: [dcc-rpg, character, crawler]
-sources: [The Eye of the Bedlam Bride - Matt Dinniman.epub, A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
+tags: [dcc-rpg, dcc-novel, character, crawler]
+sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub", The Eye of the Bedlam Bride - Matt Dinniman.epub, A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 ---
 
 # Agatha
 
-**The homeless old lady of Book 1** — revealed in the Book 6 epilogue to be **Agent Number 22**.
+**Crawler #7,450. Level 2. Human.** The homeless old woman of Book 1 whose presence makes strange things happen — revealed in the Book 6 epilogue to be **Agent Number 22**.
+
+## Key events
+
+- **Book 1:** the dungeon entrance appears in the street "literally in the middle of the group. A bunch of folks fell in." **Agatha is the first to descend voluntarily** — she pushes her shopping cart right onto the stairs and "the stairs become a long easy ramp."
+- Carries an **IKEA bag** ("It's mine! You stole it from me." / "And you stole it from Stan's."). Gnaws a blackened fingernail, looks off into space, hobbles to walls and sprays giant circles then happy faces with spray paint, sniffing the wall and muttering.
+- Recurring gag: "**We just ignore Agatha.**"
+- **Book 4:** she "just pulled up out of nowhere and entered the stairwell" at level 12.
+- Per [[notable-crawlers]], she is **deliberately edited out of *Dungeon Crawler World: Earth***.
 
 ## True Nature
 
@@ -18,14 +26,15 @@ sources: [The Eye of the Bedlam Bride - Matt Dinniman.epub, A Parade of Horrible
 - She gained Apothecary feed access by **hunting and killing an Apothecary residual and taking over its body**.
 - Her kind has **no self-deactivation order** after collapse ("what would be the point?"); Apothecary agents must self-activate if they miss the dungeon entrance.
 
-## Key Events
+## Later events
 
 - **Book 6 epilogue**: the **Borant System Government initiates the Earth season early**. Agatha is in **Wenatchee** (near Mumbai, which gets separate orders), in torpor mode to blunt the cold, with an IKEA bag and shopping cart — having lingered there ten Earth years instead of moving to Seattle. "If no entrance generates she's trapped on the surface." "People can change."
 - **Book 8**: the War Mage Rebellion worked with her "but they didn't like each other. She left when they did and nobody knows where she is, but Carl says the war mages want him to kill Agatha for some reason." (Samantha's recap.)
 
 ## Related
 
-- [[akuma]]
+- [[carl]] · [[tutorial-floors]] · [[the-system-ai]] — agents and the Crawl
 - [[notable-crawlers]] — her Book 1 listing
-- [[the-system-ai]] — agents and the Crawl
-- [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-8-a-parade-of-horribles]] — source pages
+- [[akuma]] · [[brandon-an]] · [[yolanda]]
+- [[novel-1-dungeon-crawler-carl]] · [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
+- [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-8-a-parade-of-horribles]] — source pages

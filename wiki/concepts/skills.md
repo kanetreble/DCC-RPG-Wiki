@@ -107,3 +107,6 @@ New crawlers start with ten Skills from their past life: two childhood, two adol
 - [[spell-list-attack]]
 - [[traps]]
 - [[vehicles]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[combat]]

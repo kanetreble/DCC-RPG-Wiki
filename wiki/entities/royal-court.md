@@ -4,8 +4,8 @@ aliases: [Royal Court, Appendix 2 pregens]
 type: entity
 created: 2026-12-21
 updated: 2026-12-21
-tags: [dcc-rpg, character, pregenerated]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, character, pregenerated]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # The Royal Court of Princess Donut and Others
@@ -274,6 +274,12 @@ Caprid. Forsaken Aerialist. "One minute you're a Boer goat being led into a dung
 Key Skills: Dirt Clod Spell 10, Drain Life Spell 5, Soul Collector Spell 3, Shield Spell 6
 Key Items: Enchanted Coat
 
+## In the novels
+
+These stat blocks are the novel crawlers themselves: **[[brandon-an]]** (Boring OI' Fighter, the Meadow Lark eldercare team), **[[chris-andrews]]** (Igneous Zulu Warrior — "Chris's head is solid rock" by Book 4), **[[imani]]** (Obsidian Butterfly), **Elle** (Frost Maiden), **[[hekla]]** (Amazonian Shield Maiden, Brynhild's Daughters), **[[miriam-dom]]** (Human Shepherd — a **Vampire** by the final top-10 board), **[[prepotente]]** (Caprid Forsaken Aerialist), **[[mongo]]** (Mongoliensis, Donut's pet), **[[katia-grim]]** (Doppelgänger Monster Truck Driver), plus Florin, Ifechi, and Bautista as Over City GMCs.
+
+The rulebook levels are snapshots, not novel endpoints. The novels' own boards: Book 4's first top-10 has **Carl at Level 41**; the final board has **Carl #1 at Level 47**, Lucia Mar #2 (Level 48), Prepotente #3 (Level 55), Donut #4 (Level 39) — see [[notable-crawlers]].
+
 ## Related
 
 - [[mongo]]
@@ -281,8 +287,26 @@ Key Items: Enchanted Coat
 - [[carl]] — the Royal Court's deuteragonist and Donut's bodyguard
 - [[princess-donut]] — the Court's namesake
 - [[notable-crawlers]] — GMC rivals and allies beyond the Court
+- [[brandon-an]] · [[chris-andrews]] · [[imani]] · [[hekla]] · [[miriam-dom]] · [[prepotente]] — novel entity pages for these GMCs
+- [[mongo]] · [[katia-grim]] — the Royal Court proper
 - [[over-city]] — Third Floor stat blocks
 - [[iron-tangle]] — Fourth Floor stat blocks
 - [[the-bubbles]] — Fifth Floor stat blocks
 - [[equipment]]
 - [[pets-mounts-minions]]
+- [[algos]]
+- [[daniel-bautista]]
+- [[eva-sigrid]]
+- [[florin]]
+- [[grull]]
+- [[ifechi]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[plot-artifacts]]
+- [[princess-dnadia]]
+- [[quan-ch]]
+- [[the-skull-empire]]
+- [[dungeon-crawler-carl]]
+- [[mobs-and-bosses]]
+- [[popularity]]
+- [[sponsors]]

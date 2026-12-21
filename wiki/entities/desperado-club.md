@@ -4,8 +4,8 @@ aliases: [Desperado Club]
 type: entity
 created: 2026-12-21
 updated: 2026-12-21
-tags: [dcc-rpg, location, club, social]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
+tags: [dcc-rpg, dcc-novel, location, club, social]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub"]
 ---
 
 # The Desperado Club
@@ -37,6 +37,12 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 
 The Club's manager (moonlighting): a tall, slim, elegant humanoid whose hood obscures his face; on close examination his head is a transparent bowl of water containing a single Valtay worm — he is a **Gondii**. As Syndicate Liaison he acts as fact-finder and independent investigator for the Syndicate, and negotiates with the System AI when it gets temperamental. See [[dungeon-npcs]].
 
+## In the novels
+
+- Carl earns **Desperado Club access** through his **Compensated Anarchist** class (Book 2). Mordecai: the neck tattoo is "off limits. You'll learn about the third floors soon enough."
+- **[[frank-q]]** is killed at the Desperado Club counter: "According to the Sledge, Chris had sat next to Frank at the counter of the Desperado Club. They'd talked, and then **Chris had reached over and crushed his head**. He'd simply gotten up and walked out" (Book 4, telling the Frank Q / Maggie My saga).
+- Book 4 epilogue: Pandinus has no Desperado Club — only a Club Vanquisher.
+
 ## Related
 
 - [[the-hunting-grounds]]
@@ -44,6 +50,14 @@ The Club's manager (moonlighting): a tall, slim, elegant humanoid whose hood obs
 - [[dungeon-npcs]] — Orren's office sits in the back of the Club
 - [[plot-artifacts]] — the Guild of Suffering entrance hides in the Penis Parade
 - [[bard-patronage]] — Astrid, a Desperado Club assistant manager, is a sample Bard patron
+- [[frank-q]] · [[maggie-my]] · [[chris-andrews]] — the counter killing that ends the Frank Q saga
 - [[pets-mounts-minions]]
 - [[social-interaction]]
 - [[sponsors]]
+- [[maestro]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[remex]]
+- [[world-dungeon]]

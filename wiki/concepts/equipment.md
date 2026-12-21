@@ -211,3 +211,6 @@ Excellent ways to add chaos and calamity to any combat fight.
 - [[carl-rpg-core-rulebook]] — source material
 - [[spells]]
 - [[spell-list-passive]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

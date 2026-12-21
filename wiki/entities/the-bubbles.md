@@ -4,8 +4,8 @@ aliases: [Fifth Floor, bubbles]
 type: entity
 created: 2026-12-20
 updated: 2026-12-21
-tags: [dcc-rpg, location, floor, fifth-floor]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
+tags: [dcc-rpg, dcc-novel, location, floor, fifth-floor]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Gate of the Feral Gods - Matt Dinniman.epub", "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # The Bubbles
@@ -30,11 +30,21 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's M
 - **Jaakob** (Priest) and **King LaClaw** — Lutin Plunder's village leaders who believe the crawlers can't be the Chosen One and keep them from the temple; both believe there's no evil in the temple anymore.
 - **Whisper** — rainbow-obsessed Bune in a cloud castle (Toxic Positivity Protocol); the **Ursine of The Bleak** want to be left alone in the dark.
 
-## In the Novels (Books 5-8)
+## In the Novels (Books 5–8)
 
 - **Book 5**: The **Gate of the Feral Gods** (winding box + two watches) crashed the entire system AI when the system generated it — it circumvents its own rules and can kill everyone on the floor. The Syndicate can't confiscate it (rules on crawler inventory). Orren offers three options; Carl negotiates via his lawyer Quasar and temporarily surrenders the Gate (receipt; returned on the ninth floor). → [[quasar]], [[desperado-club]]
 - **Book 7**: **The Nothing is broken** — Justice Light's work drains it into The Halls of the Ascendency, Sheol, and Scolopendra's Lair; "Scolopendra stirs." The feral gods **Meatus** and **Harpocrates** escape the Nothing. → [[justice-light]], [[meatus]], [[harpocrates]]
 - **Book 8**: The Gate is **stolen from Elle McGibbons** by the War Mage Rebellion (Akuma). → [[elie-mcgibbons]], [[akuma]]
+
+## In the Novels (Books 1–4)
+
+- Opens with **"Phase One of Four. The Gnomes."** and the HUD block: `Time to Level Collapse: 15 Days.` / `Views: 1.43 Quintillion` / `Followers: 7 Quadrillion` / `Leaderboard rank: 3` / `Bounty: 800,000 gold` / `Remaining Crawlers: 178,887` / `Entering Bubble #543 out of 1172. Air Quadrant.` Achievement **The Quarry Sees Another Spring** ("You managed to enter a stairwell while listed in the current top 10.") → Gold Venison Box + **all future bounties get a (×2) modifier**.
+- **[[hump-town]]** (air quadrant): dromedarians on stilts, twin suns (Taranis/Hellik), a day cycle of storm/twilight/night. NPCs [[juice-box]], Skarn, Bonnie, Henrik; the dirigible gnome **[[wynne]]** duct-taped into the ATV. The **frog con** (a changeling's alibi) and the ***Vahana*** Gnomish Legate Balloon from the dreadnaught ***Wasteland***.
+- **Bubble rescue phases**: the party pops bubbles to rescue occupants (Gideon's team popped early; the Woody-Harrelson god killed the monkey god and threw the gorilla at a bubble).
+- **[[emberus]]** (God of Sun and Ash) — Carl becomes an **Acolyte** (blood offering, 5% of gold, no Hellik-blessed gear, free Club Vanquisher access, boons every five days).
+- **[[psamathe]]/Samantha** (banished goddess), **[[slit]]** (Feral Minor Demon, Level 200, ripped in two by Psamathe's mother), and **[[maggie-my]]**/"the vile killer" — the Scree worm parasite inside [[chris-andrews]]'s head, ended when Mongo eats it.
+- The **winding box** and the two watches (the Gate of the Feral Gods); **[[larracos]]** flooded from the water quadrant.
+- **Final top-10 board:** Carl #1 (Primal, Compensated Anarchist, Level 47), Lucia Mar #2, Prepotente #3 (Level 55), Donut #4 (Level 39) — see [[notable-crawlers]].
 
 ## Related
 
@@ -44,6 +54,7 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's M
 - [[emberus]]
 - [[iron-tangle]] — the floor above
 - [[world-dungeon]] — the dungeon structure
+- [[emberus]] · [[orthrus]] · [[psamathe]] · [[slit]] · [[maggie-my]] · [[juice-box]] · [[wynne]] · [[hump-town]] · [[larracos]] · [[gideon]] — novel characters and places on this floor
 - [[gods-and-worship]] — Emberus and the gods' politics
 - [[mobs-and-bosses]] — Chaindrive, Lusca, and other bosses
 - [[popularity]] — World Quests broadcast to every crawler
@@ -54,3 +65,15 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's M
 
 - [[floor-neighborhoods-and-quests]]
 - [[royal-court]]
+- [[britney-proskurina]]
+- [[katia-grim]]
+- [[langley]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[taranis]]
+- [[tran]]
+- [[vadim-zbar]]
+- [[bard-patronage]]
+- [[chris-andrews]]
+- [[notable-crawlers]]

@@ -259,3 +259,7 @@ Weaponized cheerfulness versus aggressively curated misery. The saying "Let ther
 - [[mobs-and-bosses]] — what lurks in each Neighborhood
 - [[carl-rpg-core-rulebook]] — source material
 - [[traps]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]

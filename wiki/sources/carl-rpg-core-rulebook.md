@@ -88,3 +88,5 @@ Appendices: iconic gear, the Royal Court of Princess Donut, achievements; index 
 - [[vehicles]]
 - [[classes]]
 - [[races]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]

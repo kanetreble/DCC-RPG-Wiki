@@ -4,8 +4,8 @@ aliases: [Third Floor, Over City]
 type: entity
 created: 2026-12-20
 updated: 2026-12-21
-tags: [dcc-rpg, location, floor, third-floor]
-sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
+tags: [dcc-rpg, dcc-novel, location, floor, third-floor]
+sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # The Over City
@@ -36,17 +36,25 @@ Crawlers who survive the Tutorial Floors emerge here into the **Entry Space**, w
 - **Signet the Half-Naiad** — questgiver for *Vengeance of the Daughter*.
 - **The 201st Security Group** — City Elf militia-cult worshipping their own demented version of Apito the Oak Mother, believing the Skyfowl are angels to be protected from the "earthbound."
 
-## In the Novels (Books 5-8)
+## In the Novels (Books 5–8)
 
 - **Book 5**: On Odette's show, **Miss Beatrice** (Bea — Carl's ex-girlfriend and Donut's former owner) is revealed **alive**: Odette removed her from the planet's surface so bounty hunters couldn't sell her to Borant as a country boss. Donut's emotional collapse. → [[odette]]
 - **Book 5**: **Signet**, the half-naiad elite and questgiver for *Vengeance of the Daughter*, gathers tattoo warriors; **Edgar the tortoise** pokes fallen companions' tattoos onto her skin. The **All Tree** lore (a massive tree growing through all worlds at once) is revealed here, connecting Grimaldi to it. → [[signet]]
 - **Book 8**: the eleventh floor's parade passes a **yellow-brick road** lined with thousands of faceless people in fog — an Over City echo.
+
+## In the Novels (Books 1–4)
+
+- **Race & class selection** happens in the Entry Space: Carl (398 race options) picks **Primal** when the AI recommends Hobgoblin/Human/Sasquatch — the first time it has ever recommended an existing race. Donut picks **Cat** / **Former Child Actor** and later specializes as **Artist Alley Mogul**.
+- **[[mordecai]]** (incubus, Level 50) becomes their **manager** via Donut's Manager Benefit; he only appears on urban levels and is "the Gigachad of the Over City."
+- Carl earns the **Goblin Pass** forearm tattoo and **Desperado Club** neck access.
+- **[[katia-grim]]** joins Brynhild's Daughters here.
 
 ## Related
 
 - [[scolopendra]]
 - [[world-dungeon]] — the floor structure above and below
 - [[iron-tangle]] — the next floor down
+- [[mordecai]] · [[katia-grim]] · [[carl]] · [[princess-donut]] — novel characters active on this floor
 - [[race-and-class]] — chosen in the Entry Space
 - [[mobs-and-bosses]] — Elites, City Bosses, and mob stat blocks
 - [[notable-crawlers]] — crawlers active on this floor
@@ -59,3 +67,13 @@ Crawlers who survive the Tutorial Floors emerge here into the **Entry Space**, w
 - [[floor-neighborhoods-and-quests]]
 - [[pets-mounts-minions]]
 - [[royal-court]]
+- [[daniel-bautista]]
+- [[gumgum]]
+- [[miss-quill]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-2-carls-doomsday-scenario]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[remex]]
+- [[tsarina-signet]]

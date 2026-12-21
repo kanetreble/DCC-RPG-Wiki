@@ -86,5 +86,10 @@ What the novels reveal about the dungeon's structure and the floors beyond the r
 - [[iron-tangle]]
 - [[the-bubbles]]
 - [[tutorial-floors]]
-
 - [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — novel source pages
+- [[desperado-club]]
+- [[novel-1-dungeon-crawler-carl]]
+- [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[novel-4-the-gate-of-the-feral-gods]]
+- [[overview]]
+- [[spells]]
