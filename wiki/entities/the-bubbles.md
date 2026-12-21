@@ -48,6 +48,7 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Gate of the
 
 ## Related
 
+- [[crawl-chronology]]
 - [[yarilo]]
 - [[krakaren-prime]]
 - [[juice-box]]

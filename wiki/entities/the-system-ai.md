@@ -43,6 +43,7 @@ The Syndicate neutral observer AI that supervises the World Dungeon, runs the Cr
 
 ## Related
 
+- [[crawl-chronology]]
 - [[prime-minister-glory]]
 - [[agatha]]
 - [[plot-artifacts]]

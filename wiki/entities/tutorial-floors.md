@@ -85,6 +85,7 @@ Sample Game Guides: **Mordecai** (former crawler, exit deal on the Eleventh Floo
 
 ## Related
 
+- [[crawl-chronology]]
 - [[mordecai]]
 - [[world-dungeon]] — the 18-floor labyrinth these two floors open
 - [[the-system-ai]] — author of the announcement and janitor-mob spawner

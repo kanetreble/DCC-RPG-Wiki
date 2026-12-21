@@ -20,6 +20,7 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 
 ## Related
 
+- [[crawl-chronology]]
 - [[the-pineapple-cabaret]]
 - [[iron-tangle]]
 - [[menerva]], [[porthus]], [[tipid]]

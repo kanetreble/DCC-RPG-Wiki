@@ -33,6 +33,7 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of t
 
 ## Related
 
+- [[crawl-chronology]]
 - [[carl]] · [[tutorial-floors]] · [[the-system-ai]] — agents and the Crawl
 - [[notable-crawlers]] — her Book 1 listing
 - [[akuma]] · [[brandon-an]] · [[yolanda]]

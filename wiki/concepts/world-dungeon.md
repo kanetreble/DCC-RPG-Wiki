@@ -69,6 +69,7 @@ What the novels reveal about the dungeon's structure and the floors beyond the r
 
 ## Related
 
+- [[crawl-chronology]]
 - [[the-hunting-grounds]]
 - [[scolopendra]]
 - [[larracos]]

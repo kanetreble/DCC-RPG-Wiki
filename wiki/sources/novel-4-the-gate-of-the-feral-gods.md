@@ -144,6 +144,7 @@ sources:
 
 ## Related
 
+- [[crawl-chronology]]
 - [[dungeon-crawler-carl]] — the series
 - [[novel-1-dungeon-crawler-carl]] — Book 1
 - [[novel-2-carls-doomsday-scenario]] — Book 2

@@ -178,6 +178,7 @@ sources: ["Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub"]
 
 ## Related
 
+- [[crawl-chronology]]
 - [[dungeon-crawler-carl]] — the franchise
 - [[novel-1-dungeon-crawler-carl]] — predecessor
 - [[carl]], [[princess-donut]], [[mongo]], [[mordecai]], [[odette]]

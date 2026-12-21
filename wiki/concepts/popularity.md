@@ -171,6 +171,7 @@ Sponsors (colloquially also "patrons") — corporations and mega-rich individual
 
 ## Related
 
+- [[crawl-chronology]]
 - [[achievements-loot-boxes]] — the reward economy feeding popularity
 - [[interview-shows]] — the other big Popularity vehicle
 - [[crawler-interface]] — where Popularity displays

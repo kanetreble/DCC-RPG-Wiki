@@ -131,6 +131,7 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub"]
 
 ## Related
 
+- [[crawl-chronology]]
 - [[dungeon-crawler-carl]] — the franchise
 - [[carl]], [[princess-donut]], [[mongo]], [[the-system-ai]]
 - [[mordecai]], [[odette]], [[zev]], [[mukta]], [[maestro]], [[agatha]]
