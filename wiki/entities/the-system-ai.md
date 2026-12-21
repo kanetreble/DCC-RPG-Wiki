@@ -64,3 +64,5 @@ The Syndicate neutral observer AI that supervises the World Dungeon, runs the Cr
 - [[tutorial-floors]]
 - [[overview]]
 - [[maggie-my]]
+- [[the-fuse]] — the System AI's pain, as a named and clickable failsafe
+- [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8

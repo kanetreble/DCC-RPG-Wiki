@@ -214,6 +214,7 @@
 
 - [Achievements & Loot Boxes](concepts/achievements-loot-boxes.md) — Bestowed by the The System Ai for doing things — noteworthy or not, on purpose or by accident ("being stupid, or accidentally accomplishing something"). Each achievement… [10 sources]
 - [Attack Skills](concepts/attack-skills.md) — Attacks are grouped by type, but each weapon entry is a unique Skill — you don't gain experience for using all edged weapons just because you gave someone a paper cut.… [1 source]
+- [Ascendency & the Eighteenth-Floor Door](concepts/ascendency.md) — Recurring-element theory page: the Celestial Ascendency game on the twelfth floor ("The winner will truly be a god"), the original Ascendency that filled the Nothing, the five-sided coin, and the eighteenth-floor door that opens at the end of Book 8 ("Every exit is an entrance"). Five theories, each with its textual evidence. [6 sources]
 - [Bard Patronage](concepts/bard-patronage.md) — Before monthly subscriptions existed, nobles patronized artists to make them more entertaining and less starving. Bard Classes include the option to acquire a patron —… [1 source]
 - [Character Creation](concepts/character-creation.md) — The ten-step procedure for building a crawler, from Crawlers & Customization (pp. 4–19). Every number below is exactly what the book says to write on the character… [1 source]
 - [Classes (Complete Catalogue)](concepts/classes.md) — All Classes from Chapter 3: 10 Class families, each with its generic "Boring Ol' [Family]" variant plus specialized Classes (42 in total). Each entry lists exact… [1 source]
@@ -249,6 +250,9 @@
 - [Traps](concepts/traps.md) — "The System AI is always on the lookout for creative new ways to kill crawlers. Sometimes a sudden impersonal execution scratches that itch, and other times long… [2 sources]
 - [Utility Skills](concepts/utility-skills.md) — The 81 Utility Skills that help crawlers survive, adapt, and solve problems that can't be fixed by hitting them until they stop moving. Checks labeled Unopposed can, at… [1 source]
 - [Vehicles](concepts/vehicles.md) — "Sometimes you feel the need... the need for speed. That's when you want a vehicle." Vehicles are non-autonomous locomotion: no Actions of their own, moving per the… [3 sources]
+- [The Fuse (the System AI's pain)](concepts/the-fuse.md) — Recurring-element theory page: the System AI's pain as a named, clickable failsafe — the Fuse page with its five benchmarks ("Conditions Met: 2 of 5"), the Containment Unit, "going primal"/Primal Degeneration, the stern-dad voice, and the AI that "wants to die. It wants to go back home." Five theories. [8 sources]
+- [The Nothing](concepts/the-nothing.md) — Recurring-element theory page: the void-dimension of Books 3–8 — where feral gods are banished, what the Fifth Floor's bubbles float in, the Wheel of Fortune's double-space, and the thing that gets "broken" in Book 7 and drains into the Halls of the Ascendency. Five theories. [6 sources]
+- [The River](concepts/the-river.md) — Recurring-element theory page: the element that switches on in Book 5 — literal rivers (the Hunting Grounds, Larracos, the race floor, the River of Sloth) AND the river in Carl's mind, the "river of falling souls," the tithe of souls, and "we are vessels in the river… the veins are open." Five theories. [4 sources]
 - [The World Dungeon](concepts/world-dungeon.md) — An 18-floor labyrinth punched into Earth's crust by the Borant Corporation (regent of the solar system) after the Collapse. Every Earth building with a roof was… [7 sources]
 
 ## Analyses

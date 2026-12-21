@@ -31,3 +31,4 @@ sources: [The Butcher's Masquerade_ Dunge - Matt Dinniman.epub, The Eye of the B
 - [[desperado-club]] — Orren's office
 - [[vrah]], [[queen-imogen]], [[diwata]] — sixth-floor denizens
 - [[novel-5-the-butchers-masquerade]] — source page
+- [[the-river]] — the river: soul-river, fate, or Carl's trauma? A theory page

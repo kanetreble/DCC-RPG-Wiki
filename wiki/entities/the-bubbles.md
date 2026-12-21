@@ -78,3 +78,4 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md, "The Gate of the
 - [[bard-patronage]]
 - [[chris-andrews]]
 - [[notable-crawlers]]
+- [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page

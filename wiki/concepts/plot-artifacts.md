@@ -110,3 +110,4 @@ The novels add artifact-adjacent plot items the rulebook doesn't cover:
 - [[overview]]
 - [[the-dungeon-anarchists-cookbook]]
 - [[royal-court]]
+- [[the-fuse]] — the System AI's pain, as a named and clickable failsafe

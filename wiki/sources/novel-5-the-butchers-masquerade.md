@@ -139,3 +139,7 @@ raw_file: "raw/The Butcher's Masquerade_ Dunge - Matt Dinniman.epub"
 - [[dungeon-npcs]] — Orren, Quasar, Zev, Odette, Chaco, Zabit
 - [[the-hunting-grounds]] — sixth floor entity page
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-river]] — the river: soul-river, fate, or Carl's trauma? A theory page
+- [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
+- [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8
+- [[the-fuse]] — the System AI's pain, as a named and clickable failsafe

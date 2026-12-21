@@ -172,3 +172,6 @@ sources:
 - [[tizquick]]
 - [[yolanda]]
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
+- [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8
+- [[the-fuse]] — the System AI's pain, as a named and clickable failsafe

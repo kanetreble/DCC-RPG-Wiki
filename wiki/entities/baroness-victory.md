@@ -24,3 +24,4 @@ sources: [The Eye of the Bedlam Bride - Matt Dinniman.epub, This Inevitable Ruin
 - [[opiee]], [[architect-houston]]
 - [[dungeon-npcs]]
 - [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]] — source pages
+- [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8

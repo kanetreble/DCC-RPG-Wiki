@@ -42,3 +42,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub", The Eye of the Bedl
 - [[ghazi]] · [[psamathe]] · [[katia-grim]] · [[hump-town]] · [[the-bubbles]]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] — source pages
+- [[the-river]] — the river: soul-river, fate, or Carl's trauma? A theory page

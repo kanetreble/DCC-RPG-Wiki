@@ -93,5 +93,5 @@ The books confirm the *structure* of Ascendency (a game, a throne, a winner-take
 - [[gods-taxonomy]] — the pantheon, the feral gods, and the Ascendent throne contenders
 - [[crawl-chronology]] — where the twelfth and eighteenth floors sit in the timeline
 - [[scolopendra]] — the final boss, transformed into a crawler, whose defeat opens the door
-- [[victory]] · [[taranis]] · [[eris]] — the powers playing for the throne
+- [[baroness-victory]] · [[taranis]] — the powers playing for the throne
 - [[novel-4-the-gate-of-the-feral-gods]] · [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — the books Ascendency appears in

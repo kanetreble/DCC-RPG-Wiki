@@ -27,3 +27,4 @@ sources: ["The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "This Inevitab
 - [[mobs-and-bosses]] — boss tiers and stat blocks
 - [[novel-5-the-butchers-masquerade]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — source pages
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8

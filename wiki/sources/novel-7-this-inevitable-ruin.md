@@ -152,3 +152,7 @@ raw_file: "raw/This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub"
 - [[novel-6-the-eye-of-the-bedlam-bride]] — previous book
 - [[novel-8-a-parade-of-horribles]] — next book
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-river]] — the river: soul-river, fate, or Carl's trauma? A theory page
+- [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
+- [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8
+- [[the-fuse]] — the System AI's pain, as a named and clickable failsafe

@@ -22,3 +22,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 - [[emberus]] · [[hellik]] · [[gods-and-worship]] · [[the-bubbles]]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8

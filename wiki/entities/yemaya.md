@@ -21,3 +21,4 @@ sources: [The Eye of the Bedlam Bride - Matt Dinniman.epub]
 - [[bomo]]
 - [[novel-6-the-eye-of-the-bedlam-bride]] — source page
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
+- [[the-river]] — the river: soul-river, fate, or Carl's trauma? A theory page

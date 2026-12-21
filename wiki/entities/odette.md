@@ -34,3 +34,4 @@ Host of the interview show **Dungeon Crawler After Hours with Odette** — "the 
 - [[chris-andrews]] · [[dr-p-hu]] · [[gennrik]] · [[gravy-boat]] · [[lexis]] · [[loita]] · [[maestro]] · [[mordecai]] · [[notable-crawlers]] · [[porthus]] · [[sadir]] · [[the-system-ai]]
 - [[novel-1-dungeon-crawler-carl]] · [[novel-2-carls-doomsday-scenario]] · [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
 - [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] — source pages
+- [[the-fuse]] — the System AI's pain, as a named and clickable failsafe
