@@ -150,3 +150,4 @@ raw_file: "raw/This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub"
 - [[mobs-and-bosses]] — Emberus, the feral gods, Frothing Tunnel Moles
 - [[novel-6-the-eye-of-the-bedlam-bride]] — previous book
 - [[novel-8-a-parade-of-horribles]] — next book
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

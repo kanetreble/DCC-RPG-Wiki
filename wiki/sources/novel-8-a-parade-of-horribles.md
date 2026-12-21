@@ -181,3 +181,4 @@ raw_file: "raw/A Parade of Horribles_ Dungeon - Matt Dinniman.epub"
 - [[mobs-and-bosses]] — Prison Pocket, Party Foul, Krakaren Prime, Scolopendra
 - [[over-city]], [[iron-tangle]], [[the-bubbles]] — updated by Book 8 material
 - [[novel-7-this-inevitable-ruin]] — previous book
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

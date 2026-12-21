@@ -21,3 +21,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 
 - [[emberus]] · [[taranis]] · [[gods-and-worship]] · [[achievements-loot-boxes]]
 - [[novel-4-the-gate-of-the-feral-gods]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

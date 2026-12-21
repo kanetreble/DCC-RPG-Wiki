@@ -170,3 +170,4 @@ sources:
 - [[the-skull-empire]]
 - [[tizquick]]
 - [[yolanda]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

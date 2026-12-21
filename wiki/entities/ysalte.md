@@ -22,3 +22,4 @@ sources: [The Eye of the Bedlam Bride - Matt Dinniman.epub]
 - [[gods-and-worship]]
 - [[sister-ines]]
 - [[novel-6-the-eye-of-the-bedlam-bride]] — source page
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

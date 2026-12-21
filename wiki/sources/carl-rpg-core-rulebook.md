@@ -90,3 +90,4 @@ Appendices: iconic gear, the Royal Court of Princess Donut, achievements; index 
 - [[races]]
 - [[novel-1-dungeon-crawler-carl]]
 - [[novel-3-the-dungeon-anarchists-cookbook]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

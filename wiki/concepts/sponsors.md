@@ -78,3 +78,4 @@ Sponsors are "mostly corporate dickheads that just want to exploit you": they ma
 - [[princess-dnadia]]
 - [[princess-formidable]]
 - [[royal-court]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

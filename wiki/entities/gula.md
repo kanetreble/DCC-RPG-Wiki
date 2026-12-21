@@ -17,3 +17,4 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 - [[grigori-the-placid]]
 - [[gods-and-worship]]
 - [[novel-8-a-parade-of-horribles]] — source page
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

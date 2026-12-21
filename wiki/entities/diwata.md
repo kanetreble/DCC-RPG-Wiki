@@ -24,3 +24,4 @@ sources: [The Butcher's Masquerade_ Dunge - Matt Dinniman.epub, The Eye of the B
 - [[vrah]] — her daughter
 - [[gods-and-worship]]
 - [[novel-5-the-butchers-masquerade]], [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-8-a-parade-of-horribles]] — source pages
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

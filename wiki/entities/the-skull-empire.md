@@ -34,3 +34,4 @@ An intergalactic empire ruled by a royal court (see [[royal-court]]). Its royalt
 - [[princess-dnadia]]
 - [[princess-formidable]]
 - [[sponsors]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

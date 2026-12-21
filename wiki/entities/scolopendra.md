@@ -25,3 +25,4 @@ sources: ["The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "This Inevitab
 - [[kiwi]] — turned into a dinosaur by her nine-tier attack
 - [[mobs-and-bosses]] — boss tiers and stat blocks
 - [[novel-5-the-butchers-masquerade]], [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — source pages
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

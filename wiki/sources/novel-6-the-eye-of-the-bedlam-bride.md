@@ -143,3 +143,4 @@ raw_file: "raw/The Eye of the Bedlam Bride - Matt Dinniman.epub"
 - [[mobs-and-bosses]] — Reaper Spider, deckmasters, the Screamer
 - [[the-hunting-grounds]] — sixth-floor recap (front matter)
 - [[novel-5-the-butchers-masquerade]] — previous book
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

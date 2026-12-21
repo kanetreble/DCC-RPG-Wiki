@@ -26,3 +26,4 @@ sources: ["The Dungeon Anarchist's Cookboo - Matt Dinniman.epub"]
 - [[maestro]]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[carl]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

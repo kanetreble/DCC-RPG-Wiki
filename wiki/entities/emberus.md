@@ -30,3 +30,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub", This Inevitable Rui
 - [[carl]] · [[larracos]]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — source pages
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

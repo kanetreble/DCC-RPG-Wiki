@@ -208,3 +208,4 @@ New deities and worship developments:
 - [[overview]]
 - [[yarilo]]
 - [[the-skull-empire]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

@@ -22,3 +22,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 - [[carl]] · [[princess-donut]] · [[the-bubbles]] · [[notable-crawlers]]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[popularity]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

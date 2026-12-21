@@ -310,3 +310,4 @@ The rulebook levels are snapshots, not novel endpoints. The novels' own boards: 
 - [[mobs-and-bosses]]
 - [[popularity]]
 - [[sponsors]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

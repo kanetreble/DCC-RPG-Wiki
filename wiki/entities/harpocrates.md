@@ -21,3 +21,4 @@ sources: [This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub]
 - [[yarilo]]
 - [[the-bubbles]] — the Nothing
 - [[novel-7-this-inevitable-ruin]] — source page
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

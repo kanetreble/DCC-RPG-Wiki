@@ -22,3 +22,4 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 
 - [[maggie-my]] · [[the-skull-empire]] · [[royal-court]] · [[gods-and-worship]]
 - [[novel-4-the-gate-of-the-feral-gods]]
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

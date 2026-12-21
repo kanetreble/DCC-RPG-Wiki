@@ -137,3 +137,4 @@ raw_file: "raw/The Butcher's Masquerade_ Dunge - Matt Dinniman.epub"
 - [[mobs-and-bosses]] — country boss tier, Imogen, Diwata
 - [[dungeon-npcs]] — Orren, Quasar, Zev, Odette, Chaco, Zabit
 - [[the-hunting-grounds]] — sixth floor entity page
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

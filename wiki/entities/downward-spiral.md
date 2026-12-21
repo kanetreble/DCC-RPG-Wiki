@@ -21,3 +21,4 @@ sources: [The Eye of the Bedlam Bride - Matt Dinniman.epub, This Inevitable Ruin
 - [[semuru-dwarves]]
 - [[gods-and-worship]]
 - [[novel-6-the-eye-of-the-bedlam-bride]], [[novel-7-this-inevitable-ruin]] — source pages
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods

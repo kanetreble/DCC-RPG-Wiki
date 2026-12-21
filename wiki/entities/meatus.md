@@ -24,3 +24,4 @@ sources: [This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub, A Parade of Horr
 - [[the-bubbles]] — the Nothing
 - [[gods-and-worship]]
 - [[novel-7-this-inevitable-ruin]], [[novel-8-a-parade-of-horribles]] — source pages
+- [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
