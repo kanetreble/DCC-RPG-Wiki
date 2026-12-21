@@ -181,3 +181,4 @@ Negotiate with your GM what makes sense given your other choices. Write held ite
 - [[grinding]] · [[crawler-advancement]] · [[race-and-class]]
 - [[carl]] · [[princess-donut]] — pregenerated characters
 - [[tutorial-floors]] — where these characters start
+- [[gamemasters-toolkit]] — the GM book that runs these crawlers' campaigns
