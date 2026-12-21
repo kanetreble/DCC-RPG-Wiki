@@ -279,3 +279,4 @@ Upgrades at **Rank 5 / 10 / 15**: the first line of each upgrade adds a damage d
 - [[skills]] — Attack Skills (weapon attacks)
 - [[combat]] — Spell Attack Checks, Evade, Area attacks (Blast/Burst/Cone/Line)
 - [[core-mechanic]] — the d20 check
+- [[spell-list-passive]]

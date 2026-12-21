@@ -162,3 +162,5 @@ Gods appear on the HUD as spinning, pulsing stars.
 - [[club-vanquisher]]
 - [[dungeon-npcs]]
 - [[plot-artifacts]]
+- [[crawler-advancement]]
+- [[races]]

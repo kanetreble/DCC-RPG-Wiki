@@ -75,3 +75,7 @@ If you want to thrive in the dungeon, pay attention to both layers.
 - [[crawlers-customization]] — source material
 - [[social-interaction]]
 - [[spells]]
+- [[character-creation]]
+- [[classes]]
+- [[races]]
+- [[spell-list-heal]]

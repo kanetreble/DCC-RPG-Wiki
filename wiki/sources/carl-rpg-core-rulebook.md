@@ -86,3 +86,5 @@ Appendices: iconic gear, the Royal Court of Princess Donut, achievements; index 
 - [[spells]]
 - [[sponsors]]
 - [[vehicles]]
+- [[classes]]
+- [[races]]

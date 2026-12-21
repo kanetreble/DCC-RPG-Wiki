@@ -55,9 +55,11 @@ Before the Third Floor's Entry Space, crawlers create their first characters on 
 - [[five-core-stats]] — racial Stat bonuses and Stat layers
 - [[skills]] — racial Skill bonuses
 - [[gods-and-worship]] — worship requirements and restrictions
+- [[character-creation]] — the step-by-step creation flow this procedure feeds
 - [[crawler-advancement]] — Stat Points from leveling
 - [[crawlers-customization]] — Tutorial Floor creation rules
 - [[carl-rpg-core-rulebook]] — source material
 - [[world-dungeon]] — the setting
 - [[tutorial-floors]]
 - [[plot-artifacts]]
+- [[attack-skills]]

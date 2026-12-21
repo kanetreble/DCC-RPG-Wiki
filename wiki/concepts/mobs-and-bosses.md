@@ -143,3 +143,4 @@ Full stat blocks for monsters *outside* Neighborhoods (like Janitor Mobs) and fo
 - [[floor-neighborhoods-and-quests]]
 - [[iron-tangle]]
 - [[the-bubbles]]
+- [[sample-adversaries]]

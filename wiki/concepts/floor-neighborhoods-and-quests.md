@@ -258,3 +258,4 @@ Weaponized cheerfulness versus aggressively curated misery. The saying "Let ther
 - [[loot]] — Neighborhood Boss maps
 - [[mobs-and-bosses]] — what lurks in each Neighborhood
 - [[carl-rpg-core-rulebook]] — source material
+- [[traps]]

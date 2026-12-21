@@ -72,3 +72,6 @@ Critical Hits/Fails don't also trigger the by-10 results — only the highest de
 - [[atlas-tutorial-floors]] — source material
 - [[crawlers-customization]] — source material
 
+- [[attack-skills]]
+- [[character-creation]]
+- [[spell-list-attack]]

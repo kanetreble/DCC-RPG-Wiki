@@ -45,6 +45,7 @@ The Starter Set's world-and-rules booklet covering the First and Second Floors (
 - [[world-dungeon]] — 18-floor setup and factions
 - [[tutorial-floors]] — the entity page for these two floors
 - [[achievements-loot-boxes]] — achievements and loot chapter
+- [[sample-adversaries]] — First Floor adversary stat blocks
 - [[notable-crawlers]] — crawler roster
 - [[carl]] — notable crawler
 - [[princess-donut]] — notable crawler

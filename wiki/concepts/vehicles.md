@@ -73,3 +73,4 @@ Some accessories require [[crafting]] (Armor → Smithing; Mounted Weapons → E
 - [[combat]] — vehicles in structured scenes
 - [[iron-tangle]] — the Fourth Floor is a train network
 - [[carl-rpg-core-rulebook]] — source material
+- [[utility-skills]]

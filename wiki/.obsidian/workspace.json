@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "log"
             }
+          },
+          {
+            "id": "fb241776b1ecc55a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Applications/GitHub/cohere-transcribe-2/261221-CH.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "261221-CH"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,7 +203,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "139dc1935d54445f",
+  "active": "fb241776b1ecc55a",
   "lastOpenFiles": [
     "overview.md",
     "index.md"

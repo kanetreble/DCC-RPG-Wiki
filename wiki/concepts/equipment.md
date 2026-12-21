@@ -210,3 +210,4 @@ Excellent ways to add chaos and calamity to any combat fight.
 - [[pets-mounts-minions]] — pet gear and carriers
 - [[carl-rpg-core-rulebook]] — source material
 - [[spells]]
+- [[spell-list-passive]]

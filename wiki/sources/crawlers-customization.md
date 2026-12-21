@@ -71,6 +71,7 @@ Skill Checks are Opposed or Unopposed: roll 1d20 + Skill Rank + Stat Mod vs GM-s
 - [[skills]] — skills chapter
 - [[crawler-interface]] — HUD review at book start
 - [[combat]] — evade and health bar steps
+- [[traps]] — trap rules and escapes
 - [[grinding]] — advancement chapter
 - [[crawler-advancement]] — levels, Skill Advancement Checks
 - [[carl]] — pregenerated character
@@ -78,3 +79,4 @@ Skill Checks are Opposed or Unopposed: roll 1d20 + Skill Rank + Stat Mod vs GM-s
 - [[race-and-class]] — Third Floor transformation
 - [[tutorial-floors]] — where these characters start
 - [[gamemasters-toolkit]]
+- [[character-creation]]

@@ -67,3 +67,4 @@ Necromantic Spells, magic items, and Quests may grant minions: subservient creat
 - [[carl-rpg-core-rulebook]] — source material
 - [[crafting]]
 - [[loot]]
+- [[spell-list-passive]]

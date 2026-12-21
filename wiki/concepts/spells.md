@@ -124,3 +124,5 @@ Spells are a special type of Skill — create them the same way you create a Ski
 - [[pets-mounts-minions]] — Clockwork Triplicate, Heal Critter, Twinkle Toes target pets/minions
 - [[equipment]] — Protective Shell and Tripper must be imbued onto worn gear
 - [[carl-rpg-core-rulebook]] — source material
+- [[attack-skills]]
+- [[utility-skills]]

@@ -46,3 +46,4 @@ Keep a running total of grinding hours (erase only on level-up); a Level is gain
 - [[achievements-loot-boxes]] — rewards and loot
 - [[crawler-advancement]] — levels and Stat Points
 
+- [[character-creation]]

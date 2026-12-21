@@ -86,3 +86,5 @@ Sample Game Guides: **Mordecai** (former crawler, exit deal on the Eleventh Floo
 - [[princess-donut]]
 - [[crawlers-customization]]
 - [[gamemasters-toolkit]]
+- [[character-creation]]
+- [[sample-adversaries]]

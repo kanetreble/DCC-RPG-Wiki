@@ -78,3 +78,4 @@ GM-controlled crawlers (GMCs) can glean information through their HUD — e.g. *
 - [[sponsors]] — what a big following attracts
 - [[desperado-club]] — where socializing gets dangerous
 - [[carl-rpg-core-rulebook]] — source material
+- [[utility-skills]]

@@ -2,6 +2,13 @@
 
 > Operation log, newest first.
 
+## [2026-12-21] ingest | Granularity pass — quick-reference completeness (subagent fan-out)
+
+- New catalogue pages: concepts/races (all 30 Races with Size/Stat/Skill bonuses), concepts/classes (10 families + Boring Ol' variants + 42 specializations), concepts/spell-list-attack, concepts/spell-list-heal, concepts/spell-list-passive (full 54-spell split with Rank upgrades), concepts/attack-skills, concepts/utility-skills
+- New pages: concepts/character-creation (step-by-step), concepts/traps, entities/sample-adversaries (Threat Appendix stat blocks)
+- Deepened: combat (round sequence, complete Actions table, all 27 Debuffs), core-mechanic (all Difficulty formulas), equipment (complete Gear Slots + iconic gear entries), loot, crafting, pets-mounts-minions, vehicles (momentum/ramming), crawler-interface (HUD tables), gods-and-worship (9 deities in full + tiers/tithes/boons), five-core-stats (Stat Mod table, creation, Stat Points), crawler-advancement (5 Level sources), race-and-class (rebuilt as hub + Build System), grinding (complication tables), social-interaction
+- Backlink symmetry audit (28 files fixed); index.md and overview.md refreshed
+
 ## [2026-12-21] ingest | Deep ingest of all four books (subagent fan-out)
 
 - Core Rulebook: created 15 pages — entities/desperado-club, entities/club-vanquisher, entities/royal-court; concepts/spells, equipment, loot, crafting, pets-mounts-minions, social-interaction, vehicles, sponsors, bard-patronage, plot-artifacts, dungeon-npcs, floor-neighborhoods-and-quests

@@ -22,7 +22,8 @@ tags: [meta]
 
 ## Ingest
 
-(none yet)
+- Pages are **quick-reference**: complete tables (every row, not samples), exact formulas and numbers, and step-by-step "how to enact it" procedures. Individual items, spells, stat blocks and achievements get full entries.
+- Split a page past ~15KB into category pages, keeping the old page as a hub with links.
 
 ## Lint
 

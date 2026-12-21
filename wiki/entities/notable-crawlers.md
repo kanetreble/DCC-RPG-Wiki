@@ -58,3 +58,4 @@ The recurring crawlers of [[dungeon-crawler-carl]] beyond [[carl]] and [[princes
 
 - [[royal-court]]
 - [[tutorial-floors]]
+- [[sample-adversaries]]

@@ -80,3 +80,5 @@ Every crawler gets a **Crawler Number** (first-come, first-served — Carl: 4,12
 - [[equipment]]
 - [[spells]]
 - [[tutorial-floors]]
+- [[character-creation]]
+- [[utility-skills]]

@@ -61,7 +61,9 @@ Full stat blocks: rival crawlers (Bruiser, Wise-Guy), First Floor Mobs (Bad Llam
 - [[tutorial-floors]] — the floors this book's neighborhoods populate
 - [[interview-shows]] — Second Floor show examples
 - [[world-dungeon]] — setting the campaign in
+- [[sample-adversaries]] — the Threat Appendix stat blocks
 - [[crawler-interface]] — Game Guides and the HUD
 - [[popularity]] — PR agents and viewer management
 - [[atlas-tutorial-floors]] — companion Starter Set booklet
 - [[crawlers-customization]] — companion player book
+- [[traps]]

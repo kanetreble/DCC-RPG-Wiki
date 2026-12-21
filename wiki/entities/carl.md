@@ -43,3 +43,5 @@ Carl entered the World Dungeon by pure chance: his ex-girlfriend cheated on him,
 
 - [[royal-court]]
 - [[tutorial-floors]]
+- [[character-creation]]
+- [[sample-adversaries]]

@@ -99,3 +99,11 @@ New crawlers start with ten Skills from their past life: two childhood, two adol
 - [[crawlers-customization]] — source material for character creation
 - [[carl-rpg-core-rulebook]] — source material
 - [[bard-patronage]] · [[crafting]] · [[social-interaction]] · [[vehicles]]
+- [[character-creation]]
+- [[classes]]
+- [[crafting]]
+- [[races]]
+- [[social-interaction]]
+- [[spell-list-attack]]
+- [[traps]]
+- [[vehicles]]

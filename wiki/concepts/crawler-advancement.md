@@ -71,5 +71,8 @@ Grinding hours convert directly into Skill Ranks (hours equal to current Rank �
 - [[race-and-class]] — Rank 20 allowances, Stat requirements
 - [[gods-and-worship]] — Zealot Rank 16 signature Skills
 - [[combat]] — where the rewards come from
+- [[character-creation]] — Stat Points and class choice at creation
+- [[sample-adversaries]] — boss Levels and loot rewards
 - [[carl-rpg-core-rulebook]] — source material
 - [[crawlers-customization]] — source material
+- [[traps]]

@@ -165,3 +165,4 @@ Cooperative social experience with no single win condition. Groups find their rh
 - [[interview-shows]] — running show segments
 - [[carl-rpg-core-rulebook]] — source material
 - [[gamemasters-toolkit]] — source material
+- [[traps]]

@@ -37,6 +37,8 @@ She lived most of her life as a show-quality Persian cat, winning multiple best-
 - [[crawler-interface]] — HUD and creature data (she appears as a Cat-race crawler)
 - [[atlas-tutorial-floors]] — source material
 - [[carl-rpg-core-rulebook]] — source material
+- [[character-creation]] — her Cat-race pregen
+- [[sample-adversaries]] — adversaries from her scenes
 - [[crawlers-customization]] — source material
 
 - [[pets-mounts-minions]]

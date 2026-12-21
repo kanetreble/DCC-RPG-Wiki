@@ -88,3 +88,4 @@ Requires an appropriate **crafting table**, a personal space to hold it, raw mat
 - [[vehicles]] — vehicle customization uses Crafting skills
 - [[pets-mounts-minions]] — pet gear and magical saddles
 - [[carl-rpg-core-rulebook]] — source material
+- [[utility-skills]]
