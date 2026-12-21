@@ -16,7 +16,8 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 
 - Skill names are specific: motorcycle-riding is **Chopper Pilot**; three-or-more-wheeled or tracked vehicles use **Driving** (the book uses "Driving" for both).
 - **Entering**: a stationary vehicle costs 10 ft of Move (a Step); a moving vehicle costs a Move Action and a DEX Stat Check (Difficulty 10 + Move ÷ 2).
-- Point A to B needs **no Skill Check**. Checks are needed for cool maneuvers, driving in combat, or when consequences exist. Deceleration Checks use Difficulty 10 + [Move ÷ 5].
+- Point A to B needs **no Skill Check**. Checks are needed for cool maneuvers, driving in combat, or when consequences exist (outrunning an explosion, hitting exactly 88 mph, or something weirder) — then make an Unopposed Driving Check (Table 6). Deceleration Checks use Difficulty 10 + [Move ÷ 5]: Success stops wherever you want; Fail means the GM decides what bad things happen.
+- **No forced momentum** — the driver can stop at any point and can Move, Attack, Move, etc.; during a subsequent Action they may continue at the same Move rate, slow down, or stop.
 - **Using Skills while moving**: the driver rolls with **Disadvantage** on anything except driving, mounted-only weapons (lances), or the vehicle's built-in weapons. Passengers act freely.
 - The vehicle must end its movement within Attack range to attack (no drive-bys). Vehicles don't Evade; occupants can (Evade Buff = vehicle Move ÷ 10, except head-on/tail-on). Attacking a vehicle: Difficulty 10 + current Move ÷ 5 (no Move penalty head-on or tail-on). A Near Miss against an occupant hits the vehicle.
 
