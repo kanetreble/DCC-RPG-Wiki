@@ -14,7 +14,43 @@ Items carefully planted by successive seasons of showrunners and System AIs to d
 
 ## Silver Earth Boxes
 
-All **Earth-based Classes** receive a Silver Earth Box: one or more **trinkets** (based on party size: parties of 2 get d2+1 each; 3–4 get d2 each; 4+ get 1 each) plus an **Earth Hobby Potion**. Trinkets range from tchotchkes that needle a crawler's Regrets, Loose Ends, or Past Traumas to items they'd genuinely have wanted on Earth — GMs should track them and find ways to make each useful once per Floor. The Earth Hobby Potion (required by Syndicate subsection 1256-C of the Indigenous Species Protection Act for domestic Classes; optional but non-transferable) grants a **Rank 3 Skill in an uncommon Earth hobby** — e.g. Carl's Cesta Punta, Donut's Scrippohily, Katia's Gear Head. The hobby table includes Camel Beauty Pageants®, Chronophilology®, Conchology®, Deltiology®, Lepidopterology®, Numismatics®, Oenology®, Pato®, Philately®, Philumeny®, Plangonology®, Pogonotrophy®, Pomology®, Scripophily®, Sepak Takraw®, Vexillology®, Voice Acting®, Wife Carrying®, Yelp Reviewing®, Zythology®.
+All **Earth-based Classes** receive a Silver Earth Box: one or more **trinkets** (based on party size: parties of 2 get d2+1 each; 3–4 get d2 each; 4+ get 1 each) plus an **Earth Hobby Potion**. Trinkets range from tchotchkes that needle a crawler's Regrets, Loose Ends, or Past Traumas to items they'd genuinely have wanted on Earth — GMs should track them and find ways to make each useful once per Floor. The Earth Hobby Potion (required by Syndicate subsection 1256-C of the Indigenous Species Protection Act for domestic Classes; optional but non-transferable) grants a **Rank 3 Skill in an uncommon Earth hobby** — e.g. Carl's Cesta Punta, Donut's Scrippohily, Katia's Gear Head.
+
+**Table 73: Silver Earth Box Contents (trinket types)**
+
+| Roll | Trinket type | Samples |
+|---|---|---|
+| 1 | A bedroom item | Pillow, comfy pajamas, alarm clock, new-in-box toothbrush or toiletries |
+| 2 | Entertainment item | Set of DVDs and portable DVD player, set of books in a series, sports memorabilia, trading cards or a deck of cards |
+| 3 | Food-related item | Chopsticks or a favored utensil, a can of something, a bag of candy, a gallon of Neapolitan ice cream |
+| 4 | Transportation item | A rear-view window or dashboard bauble, a bumper sticker, a subway or train card |
+| 5 | Wallet/purse junk | A single condom or tampon, a ball of lint, a wad of useless cash, a coupon for a free food item (that a Bopca will attempt to honor) |
+| 6 | Arts and crafts junk | A set of paints or markers, a plastic figurine to assemble, a full-sized potter's wheel, a hot glue gun with glue sticks, 100 googly eyes |
+
+**Table 74: Earth Hobbies** (the hobby behind the Earth Hobby Potion Skill)
+
+| Roll | Skill name | Field |
+|---|---|---|
+| 1 | Camel Beauty Pageants® | Like Human beauty pageants, but for camels |
+| 2 | Chronophilology® | Watches, clocks, and other timepieces |
+| 3 | Conchology® | Shells |
+| 4 | Deltiology® | Postcards |
+| 5 | Lepidopterology® | Butterflies and Moths |
+| 6 | Numismatics® | Coins |
+| 7 | Oenology® | Wine |
+| 8 | Pato® | An Argentinian game resembling polo and basketball |
+| 9 | Philately® | Flags |
+| 10 | Philumeny® | Matchboxes and Matchbooks |
+| 11 | Plangonology® | Doll collecting |
+| 12 | Pogonotrophy® | Beards |
+| 13 | Pomology® | Fruit |
+| 14 | Scripophily® | Stocks and Bonds |
+| 15 | Sepak Takraw® | A game resembling volleyball and soccer, often played in Southeast Asia |
+| 16 | Vexillology® | Flags |
+| 17 | Voice Acting® | Acting, but with your voice |
+| 18 | Wife Carrying® | Obstacle racing while carrying a partner |
+| 19 | Yelp Reviewing® | A very specific type of online reviews |
+| 20 | Zythology® | Beer |
 
 ## The Dungeon Anarchist's Cookbook (and Similar Works)
 

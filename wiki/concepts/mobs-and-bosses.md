@@ -16,6 +16,19 @@ The dungeon's rank-and-file monsters. **Low-quality Mobs** get 1 Move + 1 Action
 
 **Stat block format**: Level, Surprise, Evade, Move, DR, the five [[five-core-stats]] with mods, and attacks written as `to-hit = N+F` (N + Floor Number) with damage dice + Stat Mod, range, and Evade-fail effects (e.g. Sepsis or Poisoned Debuffs).
 
+### Stat-Block Anatomy (p. 267, every field)
+
+| Line | Field | Meaning |
+|------|-------|---------|
+| 1 | **Name; type; size** | The creature's announced name, type line (e.g. *Mob; Large (5), Mutated*), size category with its level equivalent |
+| 2 | **Health Bars** | The creature's HB as a percentage row (e.g. `2 / 2 / 2` = Full / Bloodied / Bloodied-1). Track on scratch paper; tell players the percentage remaining |
+| 3 | **Level · Surprise · Evade · Move · DR** | Level = difficulty tier; Surprise = difficulty of crawler Stealth/Ambush checks against it (a pre-written INT-Opposed Check); Evade = target number for crawler Evade checks against this creature's attacks; Move = its movement value; DR = Damage Resistance subtracted from every incoming damage value |
+| 4 | **Stats** | The five core [[five-core-stats]] with character-level mods in parentheses: STr, INT, CON, DEx, CHA |
+| 5 | **Attacks** | `to-hit = N+F` (N + Floor Number), damage dice + Stat Mod, damage type, range. Fail effects in italics below, *in addition to* the universal Major Fail (extra damage equal to the Floor Number) and Critical Fail (double damage) |
+| 6 | **Notes** | Special rules, vulnerabilities, flavour — often echoing the AI's announcement text |
+
+The "+F" suffix means **add the current Floor Number** when running the stat block on that floor.
+
 **Mob Advantage/Disadvantage** — the GM doesn't roll: Advantage adds +5 to the Mob's Difficulty, Disadvantage −5; a Disadvantaged Attack grants the target a free Evade Check.
 
 ### Sample Mobs (Bogbricks Neighborhood)
@@ -25,6 +38,19 @@ The dungeon's rank-and-file monsters. **Low-quality Mobs** get 1 Move + 1 Action
 - **Rayzers** (Level 3) — floating stingrays with eyestalks; magic missiles, poison sting (The Taint), wall-cling and flight; ambush patience up to 60 hours.
 - **Riff Roughers** (Level 4) — coatimundi-headed pirate swordsmen; acid breath cone; Cutlass.
 - **Scat Thugs / Trash Princesses** (Level 3) — raccoon-headed thieves; spear and Scat Pellet (Stank Rot); Thief (pickpocket on adjacent Major Fail) and Trapper abilities.
+
+### Sample Stat Blocks from Chapters 7–9 (verbatim format, p. 267)
+
+- **Brain Boiler** (Mob; Medium (4), Beastly — Over City, Level 10) — Surprise 20+F, Evade 21+F, Move 30+S, DR 2; STr 3+2, INT 2+1, CON 3+2, DEx 8+3, CHA 1+1. *Tail Slap:* 21+F, 1d8+3 Bludgeoning, 10ft; Major Fail knocks target Prone. *Notes:* thick skull grants +2 DR vs ranged attacks; brain exposed during Tail Slap — a called shot to the head that round deals double damage.
+- **Bugaboo** (Mob; Medium (4), Insectile — Over City, Level 12) — Surprise 22+F, Evade 23+F, Move 40+S, DR 3; STr 4+2, INT 1+1, CON 4+2, DEx 9+3, CHA 2+1. *Pincer Snap:* 23+F, 1d10+4 Slashing, 5ft; Major Fail catches a weapon/shield — Standard Success STR check to wrench free. *Notes:* territorial nest-guarder; won't leave its nest radius even to chase — crawl into it and fight on your terms.
+- **Village Guard** (Mob; Large (5), Humanoid — Iron Tangle, Level 15) — Surprise 25+F, Evade 24+F, Move 25, DR 4; STr 5+2, INT 3+1, CON 5+2, DEx 4+2, CHA 3+1. *Spear Thrust:* 24+F, 1d8+5 Piercing, 10ft; Major Fail adds 1d4 sweep damage. *Notes:* fights in formation — two or more Guards adjacent to the same target each gain +1 to hit; isolated Guards lose it.
+- **Grulke** (Mob; Large (5), Humanoid — Iron Tangle, Level 18) — Surprise 27+F, Evade 26+F, Move 30, DR 5; STr 7+3, INT 2+1, CON 6+2, DEx 5+2, CHA 1+1. *Club Slam:* 26+F, 2d6+7 Bludgeoning, 5ft; Major Fail knocks target back 10ft + Dazed 1 round. *Notes:* enforcers of the Tangled Branches — slow, dumb, devastating in corridors where crawlers can't manoeuvre around them.
+- **City Elf** (Mob; Small (2), Humanoid — Over City, Level 25) — Surprise 30+F, Evade 28+F, Move 35+S, DR 3; STr 2+1, INT 6+3, CON 3+2, DEx 7+3, CHA 5+2. *Shortbow:* 28+F, 1d6+3 Piercing, 60ft; Major Fail inflicts Bleeding (1d2/round until healed). *Notes:* fights from elevated positions, retreats in melee; killing one alerts the nearest 201st Security Group patrol within 1 round.
+- **Skyfowl** (Mob; Medium (4), Beastly — Over City, Level 28) — Surprise 32+F, Evade 30+F, Move 50+S, DR 4; STr 4+2, INT 2+1, CON 5+2, DEx 8+3, CHA 3+1. *Dive Bomb:* 30+F, 2d6+4 Bludgeoning, 100ft dive; Major Fail knocks target Prone beneath it. *Notes:* only attacks from altitude — ground the birds or take the nests and the attack is neutralised; eggs are a popular saferoom ingredient.
+- **Death-Roller** (Mob; Medium (4), Beastly — Bubbles, Level 30) — Surprise 33+F, Evade 31+F, Move 45+S, DR 5; STr 5+2, INT 1+1, CON 5+2, DEx 7+3, CHA 2+1. *Rolling Charge:* 31+F, 2d8+5 Bludgeoning, 30ft straight-line charge; Major Fail adds 1d6 trample damage. *Notes:* can't turn while rolling — step aside and it charges past, exposing its soft underbelly to attacks of opportunity.
+- **Crocodilian Clawpad** (Mob; Large (5), Beastly — Bubbles, Level 20) — Surprise 29+F, Evade 27+F, Move 20, DR 6; STr 6+3, INT 1+1, CON 6+2, DEx 3+2, CHA 1+1. *Claw Rake:* 27+F, 1d10+6 Slashing, 5ft; Major Fail inflicts Maimed (−2 DEx checks) until healed. *Notes:* buries itself under sand and marsh water — the ground before an attack often looks undisturbed. It isn't.
+- **Lutin Priest** (Mob; Medium (4), Humanoid — Bubbles, Level 16) — Surprise 26+F, Evade 22+F, Move 25, DR 2; STr 2+1, INT 7+3, CON 3+2, DEx 4+2, CHA 6+3. *Curved Blade:* 22+F, 1d6+2 Slashing, 5ft; Major Fail inflicts Enfeebled (−2 STR checks) 1 minute. *Notes:* casts *Bless* on allied Lutins within 30ft and *Bane* on the highest-CHA crawler before combat; flees at Bloodied, heals at Full.
+- **Bounty Hunter** (Mob; Medium (4), Humanoid — Iron Tangle, Level 22) — Surprise 31+F, Evade 29+F, Move 30, DR 4; STr 4+2, INT 4+2, CON 4+2, DEx 6+3, CHA 3+1. *Twin Pistols:* 29+F, 1d8+3 Piercing, 40ft (two shots); Major Fail lands both for combined damage. *Notes:* tracks one marked target across a whole floor; never forgets a crawler who escaped it once.
 
 ## Bosses
 
@@ -39,7 +65,24 @@ Tiered by scope, each granting Levels on kill and a tier-matched Boss Box + map:
 | Country Boss | 5 | Legendary |
 | Floor Boss | 6 | Celestial |
 
+Boss Severity (Table 50) maps size to level: Tiny 1, Small 2, Medium 3–4, Large 5, Huge 6, Gargantuan 7–8, Colossal 8+.
+
 Notable bosses: Grimaldi (Level 85 City Boss, Over City), Heather the Bear, the Station Mimics (Iron Tangle), Shamus Chaindrive (Borough Boss), Lusca (Level 82 City Boss, Bubbles), the Ball of Swine (First Floor Borough Boss), the Hide-Hitter Crib Daddy.
+
+## Create Your Own Mob / Boss (p. 270)
+
+Step-by-step procedure:
+
+1. **Name it** — give the mob a name the System AI would announce; flavour is half the stat block.
+2. **Pick Size and Type** — Size sets the level band (Table 50); Type is a flavour tag (Beastly, Humanoid, Monstrous, Aberration, Plant, Mimic, Sasquatch, Killer Whale…).
+3. **Set the Level** from the Size column, or from Table 51 for Mobs: Tiny 1, Small 2, Medium 3, Large 4, Huge 5, Gargantuan 6, Colossal 7, Gargantuan/Colossal (Boss) 8+.
+4. **Assign Health Bars** — Mobs 1–3 HB; Bosses 2–4 HB. Write them as the percentage row (Full / Bloodied / Bloodied-1).
+5. **Set Surprise and Evade** — Surprise ≈ 10–13 + Floor Number; Evade ≈ 12–15 + Floor Number. Bigger/scarier = higher Evade.
+6. **Set Move** (typically 15–30 ft; fast mobs higher) **and DR** (typically 1–3; bosses more).
+7. **Distribute the five stats** — Mobs are low across the board (1–3); Bosses have at least one stat above 4. Match stats to attack style (STR melee bruisers, DEX skirmishers, INT casters/trap-makers).
+8. **Write 1–3 attacks** with to-hit difficulty, damage dice (1d6–2d8 + stat mod), type, range, and a fail effect in italics.
+9. **Add Notes** — one vulnerability, one gimmick, one flavour hook; the best notes reward clever crawler play (see Bad Llama below).
+10. **Playtest against Table 49** (Adversary Power, [[gamemastering]]) and adjust numbers, not flavour.
 
 ## Elites
 

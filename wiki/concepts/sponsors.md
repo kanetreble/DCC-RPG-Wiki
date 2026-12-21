@@ -20,7 +20,9 @@ sources: [carl_rpg_core_rulebook_digital_hi-res_watermarked.md]
 - Uniqueness registers value: even a Bronze Benefactor Box beats a Gold Adventurer Box on a Determine Value Skill. Boxes are typically restricted to their intended crawler.
 - **Emergency Benefactor Boxes** can deus-ex-machina a sticky situation, but they're exorbitantly expensive — don't rely on them.
 - **Speculation**: broke Sponsors back cheap crawlers hoping they rise; the less they paid for the contract, the more the dungeon charges for Benefactor Boxes. Non-top-ten crawlers may get only Bronze Boxes or product samples.
-- **Dropped Sponsors** trigger an immediate bidding process; a replacement usually arrives in about two days (assuming anyone still wants you).
+- **Dropped Sponsors** trigger an immediate bidding process; a replacement usually arrives in about two days (assuming anyone still wants you — "And given you were just dumped...").
+
+**GM advice**: who sponsors your crawlers is up to the GM, but somebody should — even if they aren't in the top ten. "Give 'em a participation trophy. They nearly died for this!" Feel free to make up the most ridiculous company names ("There are trillions of options"). Some sponsors jump at the chance to sponsor any crawler; others sponsor underdogs, assholes, or other odd choices. Some Sponsors enter the dungeon's story via interview shows — e.g. Odette sponsors through her husband's crab ranch, and Ripper Wonton/Monty Winter Jr. appear as likely sponsors for specific crawlers in the series stat write-ups.
 
 ## Sample Sponsors (Table 54)
 
