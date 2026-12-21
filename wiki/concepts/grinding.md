@@ -44,6 +44,7 @@ Keep a running total of grinding hours (erase only on level-up); a Level is gain
 - [[carl-rpg-core-rulebook]] — source material
 - [[crawlers-customization]] — source material
 - [[achievements-loot-boxes]] — rewards and loot
+- [[gamemasters-toolkit]] — grinding rules distilled from the GM book
 - [[crawler-advancement]] — levels and Stat Points
 
 - [[character-creation]]
