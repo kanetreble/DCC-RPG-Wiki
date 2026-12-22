@@ -5,12 +5,12 @@ type: concept
 created: 2026-12-22
 updated: 2026-12-22
 tags: [dcc-rpg, dcc-novel, theory, recurring-element, quick-reference]
-sources: ["The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
+sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsday Scenario_ Dunge - Matt Dinniman.epub", "The Dungeon Anarchist's Cookboo - Matt Dinniman.epub", "The Gate of the Feral Gods - Matt Dinniman.epub", "The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of the Bedlam Bride - Matt Dinniman.epub", "This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub", "A Parade of Horribles_ Dungeon - Matt Dinniman.epub"]
 ---
 
 # The River
 
-"The river" is one of the most heavily loaded recurring elements in the series (~109 occurrences across the eight epubs, and it appears in **no** book before Book 5). It runs on two tracks at once: a **literal river** that shapes the geography of several floors, and a **metaphorical river** that lives inside Carl's head and, eventually, inside the cosmology of the whole Crawl. The books never say what it *is* — they only show it *doing* things. This page collects the in-text evidence and then speculates.
+"The river" is one of the most heavily loaded recurring elements in the series (~109 occurrences across the eight epubs; the word "river" appears in **no** book before Book 5 — though the **"flow" imagery it crystallises runs from Book 2**, see *Early antecedents* below). It runs on two tracks at once: a **literal river** that shapes the geography of several floors, and a **metaphorical river** that lives inside Carl's head and, eventually, inside the cosmology of the whole Crawl. The books never say what it *is* — they only show it *doing* things. This page collects the in-text evidence and then speculates.
 
 **Legend** — **[T]** = confirmed in-text. **[I]** = inferred (reader synthesis; no single line states it).
 
@@ -25,6 +25,22 @@ sources: ["The Butcher's Masquerade_ Dunge - Matt Dinniman.epub", "The Eye of th
 | Book 6 (The Eye of the Bedlam Bride) | 8 — Ghosts of Earth | **11** | "river of falling souls," the tithe of souls, river-as-trauma |
 | Book 7 (This Inevitable Ruin) | 9 — Faction Wars / Larracos | **10** | Larracos' river + the river in Carl's mind grows |
 | Book 8 (A Parade of Horribles) | 10–11 | **20** | race river, River of Sloth, "vessels in the river," veins |
+
+### Early antecedents — the "flow" imagery before Book 5 **[T]**
+
+The word "river" is absent from Books 1–4, but the **"flow" imagery the river later crystallises is already seeding the text** — an early, wordless version of the same current:
+
+| Book | "flow" lines | The notable occurrence |
+|---|---|---|
+| Book 1 | 2 | incidental |
+| Book 2 | 13 | *"…my position here allows me to also leech off the **souls flowing into the crystal**… **I can feel it.** It is so much. Mana points."* — a **felt soul-flow**, three books before the river. |
+| Book 3 | 8 | incidental |
+| Book 4 | 22 | *"**I felt a strange, flowing sensation around me.** I'm still falling. But no, that wasn't right. It was sand… rushing past me and into the necropolis below."* — a **flowing sensation Carl feels**, in the very book where **Frank Q gives him the Ring of Divine Suffering** (Frank is killed soon after). |
+
+For comparison, the "flow" count then climbs through Book 5 (34), Book 6 (57) and Book 8 (55) as the river takes over.
+
+- **The ring connection [T]:** Carl obtains the Ring of Divine Suffering from Frank Q in **Book 4** and first *uses* it in **Book 5** ("All of my stats raised by 5%… if I marked someone—and then killed them—I would receive +1 to one of my stat points"). The Book 4 "flowing sensation" is contemporaneous with *obtaining* the ring, which is why the memory attaches the two: the flowing sense arrives "shortly after obtaining and using the ring of Divine Suffering."
+- **Reading [I]:** these early flows are the **antecedents** of the river — a current Carl *feels* before he has a word for it. The river literalises in Book 5 and becomes the soul-river metaphor in Books 6–8, but the "flow" is seeded from Book 2 onward. On this reading the river is not switched on in Book 5 so much as *named* there; the current was running underneath the whole time.
 
 ### Track 1 — the literal river **[T]**
 
