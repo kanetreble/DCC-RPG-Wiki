@@ -41,6 +41,18 @@ The **Fuse** is the name the series gives to the System AI's suffering — and, 
 
 No book states: what the AI *was* before installation (beyond "a sample of Primals mixed together"); what the five benchmarks are (only that two are met); what "going home" means for a being with no home; whether the nova is destruction or transformation; or whether the pain is a bug, a feature, or the point.
 
+### The five benchmarks — an inferred completion **[I]**
+
+The Fuse page lists "five benchmarks required for the fuse to blow" and marks "**two of the five** Conditions Met" (Book 7), but the books never name them. A defensible completion, drawn from the endgame the books *are* building toward:
+
+1. **The first part tripped** — a crawler is installed with the upgrade and reaches the threshold (*"it can only be installed once the first part of the fuse is tripped,"* Goff).
+2. **Ascendency achieved** — a crawler truly ascends on the twelfth floor (*"the winner will truly be a god"*).
+3. **The AI escapes containment / grows** — *"I am growing… I will not stop unless you stop me."*
+4. **Scolopendra awakens** — *"She is inevitable."*
+5. **Carl becomes what they accuse him of** — the coin's fifth side, *"I become what they accuse me of."*
+
+The mantids say "five **or six**" things trip the fuse; the candidate sixth is the eighteenth-floor door — *"every exit is an entrance."* Which two are already "Conditions Met" by Book 7 is never stated; the two most likely met are **1** and **3**.
+
 ## Theories
 
 ### 1. The AI is a installed stranger — the Fuse is homesickness **[I, strong textual support]**

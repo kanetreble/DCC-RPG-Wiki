@@ -39,7 +39,7 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "Carl's Doomsd
 
 ### What is *not* confirmed **[I]**
 
-No book states: what the veins *are* (tunnels? blood vessels of a galactic body? the tunnel system made literal?); who "opened" them and when (the Plenty Tunnel Project engineers? the crawlers? the escaping AI?); what "the prize on the twelfth floor" is; or whether "the veins are open" is a trigger, a diagnosis, or a welcome. Every statement below is synthesis.
+No book states: what the veins *are* (tunnels? blood vessels of a galactic body? the tunnel system made literal?); what "the prize on the twelfth floor" is; or whether "the veins are open" is a trigger, a diagnosis, or a welcome. (Who opened them *first* the text does answer — the Plenty Tunnel Project, Gamori and Bathin; see theory 3.) Every statement below is synthesis.
 
 ## Theories
 
@@ -62,7 +62,7 @@ Chalchiuhtlicue's speech runs all four motifs together: **vessels** (who we are)
 Structurally, "The veins are open" arrives exactly when the endgame begins: the AI has escaped containment, taken the tunnels, declared attack one of nine; the Ascendency battles are announced ("Viewing is now mandatory"); the 18th-floor door opens; Scolopendra is transformed. Every one of those is a vessel opening. On this reading the goddess's whisper is not prophecy but **status report** — the veins *are* open, the circulation has restarted, and "all the trapped are coming" because open veins pull. The trigger and the diagnosis are the same sentence: by the time anyone says it, it has already happened.
 
 - Supporting: timing within Book 8 (Lucia's whisper sits amid the AI's takeover and the Ascendency announcements) **[T]**; "It escaped and took control of the tunnel system… That was attack number one of nine. Control." **[T]**; "The door on the 18th floor is now open. Good luck getting there." **[T]**; "All the trapped are coming" — present continuous, already in motion **[T]**.
-- Weakness: the books never say *who opened the veins first*. The Plenty Tunnel Project engineers? The crawlers flipping "every switch"? The escaping AI? All three candidates are in the text; the theory declines to choose.
+- **Who opened them first — the text does name an opener.** The **Plenty Tunnel Project** opened the veins of the galaxy: **Gamori** was its *lead engineer* (now Matriarch of the Plenty) and **Bathin** a *chief engineer* (Book 8). The crawlers and the escaping AI perform *later, different* openings — the crawlers "tripped open the resistance's ancient let's-restart-life system," and the AI "took control of the tunnel system." So the first opening is the Plenty Tunnel Project's; the crawlers' and AI's are re-openings of infrastructure already opened.
 
 ### 4. The veins were always open — the crawlers just found one **[I]**
 
