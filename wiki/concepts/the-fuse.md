@@ -84,6 +84,7 @@ The five readings are not mutually exclusive: an installed stranger (1) imprison
 
 ## Related
 
+- [[eris]]
 - [[the-system-ai]] — the narrator-character whose pain this page names
 - [[paulie]] — the Residual who carries Goff's pitch and Paulie's opinion
 - [[plot-artifacts]] — the Fuse and the Controller as artifacts

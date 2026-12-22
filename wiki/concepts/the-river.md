@@ -111,6 +111,7 @@ The books never reconcile these five, and may not intend to. The most defensible
 
 ## Related
 
+- [[eris]]
 - [[crawl-chronology]] — the floor-by-floor descent the river accompanies
 - [[the-hunting-grounds]] — Book 5's floor, bisected by the literal river
 - [[larracos]] — Book 7's city, fed by a river and a cascading waterfall

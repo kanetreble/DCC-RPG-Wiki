@@ -57,6 +57,7 @@
 - [The Downward Spiral](entities/downward-spiral.md) — The single goddess of the Semeru Dwarves — an Earth-and-Water goddess, trickster, "killing and resurrecting, all in her unknown cause." [2 sources]
 - [Eileithyia](entities/eileithyia.md) — Sponsored goddess whose real name is Huanxin Jinx — a rich CEO who sponsors the storm goddess Dodola (the grixist sponsor drives her) and appears as Eileithyia. [1 source]
 - [Emberus](entities/emberus.md) — God of Sun and Ash — "the personification of a star's destructive power." Twin brother of Hellik (god of Sun and Life); older brother of Taranis (god of Thunder, regent… [3 sources]
+- [Eris](entities/eris.md) — Goddess of Chaos. Half-sister of Taranis, "mother to nobody, lover of parties, drinking, chaos… the Ascendency's worst, most unapologetic gossip." Sponsored by Nami (Book 7); "Eris knows everything. She doesn't count." (Akuma); delivers "Every exit is an entrance" before the 18th-floor door opens. [6 sources]
 - [Grull](entities/grull.md) — The war god. Summoned by Carl's magic gauntlet: each successful punch has a 1.5% chance to summon him, cumulative (1.5, 3.0, 4.5, 6.0, 7.5, 9.0, 10.5). [1 source]
 - [Gula](entities/gula.md) — A new god — "Gula was a new one, and I filed that away." Worshipped by Grigori the Placid (Level 93 Fleshmancer, Team Meadow Lark). [1 source]
 - [Harpocrates](entities/harpocrates.md) — A feral god that escaped the Nothing — "The escaped feral god has summoned a deity! Harpocrates has made an appearance in the realm! This deity is too distant to… [1 source]

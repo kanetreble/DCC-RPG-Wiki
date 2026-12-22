@@ -114,6 +114,7 @@ raw_file: "raw/This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub"
 
 ## Related
 
+- [[eris]]
 - [[crawl-chronology]]
 - [[the-popov-brothers]]
 - [[the-bubbles]]

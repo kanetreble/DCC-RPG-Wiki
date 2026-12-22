@@ -106,6 +106,7 @@ See [[gods-and-worship]] for the full mechanics: **Acolyte → Devotee → Zealo
 
 ## Related
 
+- [[eris]]
 - [[gods-and-worship]] — the RPG side: deity table, tiers, tithes, boons, smites
 - [[sponsors]] — the sponsorship economy behind sponsored gods
 - [[taranis]] · [[emberus]] · [[hellik]] · [[grull]] · [[algos]] · [[eileithyia]] · [[diwata]] · [[yemaya]] · [[ysalte]] · [[downward-spiral]] · [[gula]] · [[yarilo]] · [[psamathe]] · [[meatus]] · [[harpocrates]] · [[orthrus]] · [[pawna]] · [[scolopendra]] — god entity pages

@@ -20,6 +20,7 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 
 ## Related
 
+- [[scolopendra]]
 - [[crawl-chronology]]
 - [[ripper-wonton]]
 - [[diwata]] — D'Nadia

@@ -119,6 +119,7 @@ raw_file: "raw/A Parade of Horribles_ Dungeon - Matt Dinniman.epub"
 
 ## Related
 
+- [[eris]]
 - [[crawl-chronology]]
 - [[zev]]
 - [[yarilo]]

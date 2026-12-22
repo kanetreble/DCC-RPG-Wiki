@@ -86,6 +86,7 @@ The books confirm the *structure* of Ascendency (a game, a throne, a winner-take
 
 ## Related
 
+- [[eris]]
 - [[the-fuse]] — the System AI's pain; the AI that declares the Ascendency's stakes
 - [[the-system-ai]] — the narrator that runs (and threatens to lose) the game
 - [[the-nothing]] — the prison the original Ascendency filled; drains into the Halls of Ascendency

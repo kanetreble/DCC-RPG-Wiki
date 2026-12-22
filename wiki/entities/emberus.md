@@ -24,6 +24,7 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub", This Inevitable Rui
 
 ## Related
 
+- [[eris]]
 - [[taranis]] · [[hellik]] · [[orthrus]] · [[club-vanquisher]] · [[gods-and-worship]]
 - [[the-bubbles]] — Orthrus and the Feral Gods
 - [[scavengers-daughter]]

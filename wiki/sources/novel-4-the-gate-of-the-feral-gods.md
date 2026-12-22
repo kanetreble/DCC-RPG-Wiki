@@ -144,6 +144,7 @@ sources:
 
 ## Related
 
+- [[eris]]
 - [[crawl-chronology]]
 - [[dungeon-crawler-carl]] — the series
 - [[novel-1-dungeon-crawler-carl]] — Book 1

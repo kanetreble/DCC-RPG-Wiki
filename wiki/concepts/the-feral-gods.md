@@ -86,6 +86,7 @@ Gideon sees gods killing each other *on screen*; Meatus vs Harpocrates is "an ol
 
 ## Related
 
+- [[scolopendra]]
 - [[gods-taxonomy]] — the full catalogue: sponsored vs feral vs AI-controlled gods, family tree, major-gods table
 - [[gods-and-worship]] — worship mechanics (tiers, tithes, boons, smites)
 - [[the-winding-box]] — the artifact that opens the Gate of the Feral Gods

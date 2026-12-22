@@ -18,6 +18,8 @@ sources: [This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub, A Parade of Horr
 
 ## Related
 
+- [[scolopendra]]
+- [[eris]]
 - [[kiwi]]
 - [[emberus]]
 - [[plot-artifacts]]

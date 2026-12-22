@@ -239,6 +239,7 @@ Publication order and story order are the same for Books 1–8 (see §5). The ta
 
 ## Related
 
+- [[eris]]
 - [[world-dungeon]] — the 18-floor labyrinth this timeline runs through
 - [[tutorial-floors]] — Floors 1–2 (Book 1)
 - [[over-city]] — Floor 3 (Books 1–2)

@@ -19,6 +19,7 @@ sources: ["The Gate of the Feral Gods - Matt Dinniman.epub"]
 
 ## Related
 
+- [[eris]]
 - [[emberus]] · [[hellik]] · [[gods-and-worship]] · [[the-bubbles]]
 - [[novel-4-the-gate-of-the-feral-gods]]
 - [[gods-taxonomy]] — taxonomy synthesis: sponsored vs feral vs AI-controlled gods
