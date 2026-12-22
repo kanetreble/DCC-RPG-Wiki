@@ -18,6 +18,7 @@ sources: ["The Dungeon Anarchist's Cookboo - Matt Dinniman.epub"]
 
 ## Related
 
+- [[eris]]
 - [[eva-sigrid]] · [[notable-crawlers]] · [[royal-court]] · [[achievements-loot-boxes]]
 - [[novel-3-the-dungeon-anarchists-cookbook]]
 - [[iron-tangle]]

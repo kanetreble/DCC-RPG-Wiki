@@ -21,6 +21,7 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 
 ## Related
 
+- [[eris]]
 - [[the-bubbles]]
 - [[notable-crawlers]]
 - [[stalwart]], [[agatha]], [[elie-mcgibbons]]

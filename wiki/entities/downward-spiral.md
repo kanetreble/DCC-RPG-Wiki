@@ -17,6 +17,7 @@ sources: [The Eye of the Bedlam Bride - Matt Dinniman.epub, This Inevitable Ruin
 
 ## Related
 
+- [[scolopendra]]
 - [[larracos]]
 - [[semuru-dwarves]]
 - [[gods-and-worship]]

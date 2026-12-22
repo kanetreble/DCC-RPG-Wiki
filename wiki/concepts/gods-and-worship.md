@@ -177,6 +177,8 @@ New deities and worship developments:
 
 ## Related
 
+- [[scolopendra]]
+- [[eris]]
 - [[ysalte]]
 - [[yemaya]]
 - [[vinata]]

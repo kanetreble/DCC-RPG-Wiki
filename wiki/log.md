@@ -2,6 +2,12 @@
 
 > Operation log, newest first.
 
+## [2026-12-22] gods-pages | Eris (new) + Scolopendra theories (subagent sa-1)
+
+- **Created entities/eris.md** — "Eris, goddess of chaos." Occurrence map verified from the EPUBs (97 hits: 1 each in Books 1/3/4/5, **44 in Book 7, 49 in Book 8**). In-text anchors: the Book 7 stat block (Level 250, "lost her sponsor," summoned by battle-field conditions; Book 8's "summoned by \<Error\>"), the Nami/priestess piloting economy, the Chaos Ritual / Bear Witness / Ceremony of Chaos arc, the Book 8 courtship + five-sided coin + swirl tattoo, Akuma's "Eris knows everything. She doesn't count," the Taranis family quarrel ("Our mom is going to be so pissed…"), and "Every exit is an entrance" ahead of the 18th-floor door. Five tagged theories ([T]/[I]): river's laughter, behind the door, chaos as hidden protagonist, feral-vs-sponsor taxonomy-break, gossip-god as family truth-teller.
+- **Enhanced entities/scolopendra.md** — added occurrence map (129 hits: B2:5, B4:2, **B5:23, B7:26, B8:67**), a Book 2–8 in-text evidence section (Grimaldi's cataclysm, Tish's note, Holger's damage-reflect version, the elf-castle mosaic "She's dreaming," Mordecai's soul-filter, "Scolopendra Stirs/has awakened," the AI's nine-part quest, "She doesn't know where she is," Sydnee's Eulogist theory, Rosetta's divine trinity), and five tagged theories: dungeon immune system / damage-reflect; divine trinity (Apito + Scolopendra + Scavenger split); conversion-not-kill ("Sexy Scolopendra. Level 1. Crawler #12,953,456"); Eulogist source of the original attack; feral-god taxonomy problem. Sources field extended to all seven epubs she appears in.
+- Backlink symmetry pass (fix-backlinks.py: 23 reverse links across 21 pages); index.md updated with the Eris entry; lint clean (0 P0 / 0 P1 / 0 P2).
+
 ## [2026-12-21] ingest | Novel series Books 1-8 (subagent fan-out)
 
 - Both halves of Matt Dinniman's novel series ingested in parallel by two subagents (sa-0: Books 1-4; sa-1: Books 5-8) and merged into main. 35 merge conflicts resolved: 19 content conflicts (both sides had expanded the same shared page — resolved by unioning frontmatter and keeping **both** body sections, so every shared page now carries lore from all eight books) and 16 add/add conflicts (both sides had independently written the same character page — resolved by merging into one coherent page covering the character's origin in Books 1-4 and their later arcs in Books 5-8).

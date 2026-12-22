@@ -133,6 +133,7 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub"]
 
 - [[the-cocoon]] — the Slate Butterfly's sad tale, the grub/pupa economy, and the Syndicate's legal "First Contact"; a theory page
 - [[the-veins]] — all six "vein" uses here are literal anatomy, before the word turns cosmological in Book 8; a theory page
+- [[eris]]
 - [[crawl-chronology]]
 - [[dungeon-crawler-carl]] — the franchise
 - [[carl]], [[princess-donut]], [[mongo]], [[the-system-ai]]

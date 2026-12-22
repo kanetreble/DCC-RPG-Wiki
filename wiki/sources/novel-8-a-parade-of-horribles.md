@@ -123,6 +123,7 @@ raw_file: "raw/A Parade of Horribles_ Dungeon - Matt Dinniman.epub"
 - [[primal-engines]] — the Primal Engines as life rafts; the macro AI installed into the planet's engine; a theory page
 - [[the-cocoon]] — the Apothecary "cocooned for a millennium"; Imani's butterfly wings; a theory page
 - [[the-veins]] — the Plenty Tunnel Project "opened up the veins of the galaxy"; "The veins are open"; a theory page
+- [[eris]]
 - [[crawl-chronology]]
 - [[zev]]
 - [[yarilo]]

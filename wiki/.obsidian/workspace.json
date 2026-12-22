@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "index"
             }
+          },
+          {
+            "id": "9657f1debd59705d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "concepts/the-river.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "the-river"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,8 +203,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "139dc1935d54445f",
+  "active": "9657f1debd59705d",
   "lastOpenFiles": [
+    "entities/eris.md",
+    "concepts/the-veins.md",
+    "concepts/the-eulogist.md",
+    "concepts/the-cocoon.md",
+    "concepts/primal-engines.md",
+    "index.md",
+    "file:C:/Applications/GitHub/cohere-transcribe-2/261222-Vicky.md",
     "concepts/the-winding-box.md",
     "concepts/the-mudskippers.md",
     "concepts/the-feral-gods.md",
@@ -199,7 +221,6 @@
     "concepts/the-fuse.md",
     "concepts/ascendency.md",
     "concepts/crawl-chronology.md",
-    "index.md",
     "entities/porthus.md",
     "sources/novel-7-this-inevitable-ruin.md",
     "entities/opiee.md",

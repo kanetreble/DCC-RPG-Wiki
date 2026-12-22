@@ -111,6 +111,7 @@ raw_file: "raw/The Butcher's Masquerade_ Dunge - Matt Dinniman.epub"
 
 - [[the-cocoon]] — Imogen "encased… like a cocoon"; Katia and Daniel's too-tight love-cocoon; the stuffed Slate Butterfly; a theory page
 - [[primal-engines]] — Circe's lecture: the council nations "accidentally tripped the primal engines"; a theory page
+- [[eris]]
 - [[crawl-chronology]]
 - [[novel-6-the-eye-of-the-bedlam-bride]]
 - [[tina]]
