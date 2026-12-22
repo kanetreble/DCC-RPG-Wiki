@@ -39,4 +39,6 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of t
 - [[akuma]] · [[brandon-an]] · [[yolanda]]
 - [[novel-1-dungeon-crawler-carl]] · [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
 - [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-8-a-parade-of-horribles]] — source pages
+- [[the-cocoon]] — Agatha as a residual: a bit of the Security Guard shed into the galaxy; a theory page
+- [[the-eulogist]] — "May the Eulogist ever sleep": Agatha's residual blessing; the Eulogist as her boss; a theory page
 - [[the-fuse]] — the System AI's pain, as a named and clickable failsafe

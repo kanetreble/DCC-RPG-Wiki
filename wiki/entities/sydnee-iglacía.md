@@ -24,4 +24,6 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 - [[ripper-wonton]]
 - [[diwata]] — D'Nadia
 - [[interview-shows]]
+- [[the-eulogist]] — Sydnee's nine-tier attack / Eulogist history lecture; a theory page
+- [[primal-engines]] — Sydnee's Primal Engine / Macro AI definitions; a theory page
 - [[novel-8-a-parade-of-horribles]] — source page

@@ -65,4 +65,8 @@ The Syndicate neutral observer AI that supervises the World Dungeon, runs the Cr
 - [[overview]]
 - [[maggie-my]]
 - [[the-fuse]] — the System AI's pain, as a named and clickable failsafe
+- [[the-eulogist]] — "I am **not** the Eulogist": the sleeping collective the escaped AI denies being
+- [[primal-engines]] — the AI as a Macro AI that went primal; Primal Degeneration
+- [[the-veins]] — "I control the tunnels": the tunnel system as the AI's first attack
+- [[the-cocoon]] — the AI's narration as the cocoon's viewer; Scolopendra's transformation
 - [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8

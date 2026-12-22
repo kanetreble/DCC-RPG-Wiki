@@ -86,6 +86,7 @@ The readings converge on one shape: **the cocoon is the series' name for the int
 - [[primal-engines]] — the Apothecary as "the only single physical Primal"; life-rafts as cocoons at galaxy scale
 - [[the-system-ai]] — the narrator-viewer structure; "transformed to a crawler"
 - [[ascendency]] — the endgame enclosure; cotton-field Halls; "Every exit is an entrance"
+- [[crawl-chronology]] — where the cocoon/First Contact reveals sit in the timeline; a theory page
 - [[the-veins]] — "the veins are open… All the trapped are coming" — emergence language
 - [[the-river]] — "we are vessels in the river… drowning together"
 - [[the-nothing]] — the void the cocoon encloses against

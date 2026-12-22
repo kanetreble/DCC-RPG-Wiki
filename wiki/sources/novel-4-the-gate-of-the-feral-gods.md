@@ -144,6 +144,7 @@ sources:
 
 ## Related
 
+- [[primal-engines]] — Mordecai names "Primal Degeneration. Going primal."; the Syndicate's Macro AI rules; a theory page
 - [[crawl-chronology]]
 - [[dungeon-crawler-carl]] — the series
 - [[novel-1-dungeon-crawler-carl]] — Book 1

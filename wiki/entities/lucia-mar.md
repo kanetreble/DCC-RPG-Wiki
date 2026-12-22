@@ -30,4 +30,6 @@ sources: ["Dungeon Crawler Carl_ A LitRPG_ - Matt Dinniman.epub", "The Gate of t
 - [[rend]] · [[mongo]] · [[pets-mounts-minions]]
 - [[tutorial-floors]]
 - [[novel-1-dungeon-crawler-carl]] · [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]]
+- [[the-eulogist]] — Lucia Mar mentions the Eulogist's name among the residuals; a theory page
+- [[the-veins]] — Lucia relays Chalchiuhtlicue: "The veins are open… All seek the prize on the twelfth floor"; a theory page
 - [[novel-8-a-parade-of-horribles]] — source page

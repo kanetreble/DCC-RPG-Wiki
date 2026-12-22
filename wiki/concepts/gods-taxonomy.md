@@ -117,5 +117,9 @@ See [[gods-and-worship]] for the full mechanics: **Acolyte → Devotee → Zealo
 - [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page
 - [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8
 - [[the-fuse]] — the System AI's pain, as a named and clickable failsafe
+- [[primal-engines]] — the Primals, their remnants, and the gods inside the enhancement zones; a theory page
+- [[the-cocoon]] — the Apothecary's emergence "into a version of the very thing she'd been fighting against"; a theory page
+- [[the-veins]] — "All the trapped are coming" — the gathering of gods, residuals and imagined beings; a theory page
+- [[the-eulogist]] — the Nebulars worship the Eulogist; Agatha opposes the Apothecary; a theory page
 - [[the-winding-box]]
 - [[the-feral-gods]]

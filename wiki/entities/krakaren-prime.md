@@ -17,4 +17,5 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 - [[the-bubbles]] — the Nothing, the Krakaren Apothecary
 - [[mobs-and-bosses]]
 - [[novel-8-a-parade-of-horribles]] — source page
+- [[the-cocoon]] — the Apothecary's millennium-long cocoon; a theory page
 - [[the-nothing]] — the Nothing: prison, entropy, or reservoir? A theory page

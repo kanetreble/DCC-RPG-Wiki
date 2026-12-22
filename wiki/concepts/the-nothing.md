@@ -91,4 +91,7 @@ The five readings share one shape: **the Nothing is a container with contents, a
 - [[ascendency]] — the Halls the Nothing drains into after the break
 - [[the-fuse]] — another systemic "pain" the books refuse to explain
 - [[crawl-chronology]] — where each floor's Nothing-event sits in the timeline
+- [[the-eulogist]] — the sleeping collective whose sleep is the cosmos' counterpart to the Nothing; a theory page
+- [[the-veins]] — "the veins are open": the circulation the Nothing's break drains into; a theory page
+- [[the-cocoon]] — the void the cocoon encloses against; a theory page
 - [[novel-3-the-dungeon-anarchists-cookbook]] · [[novel-4-the-gate-of-the-feral-gods]] · [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — the books the Nothing appears in

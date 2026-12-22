@@ -19,4 +19,5 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 ## Related
 
 - [[gula]], [[notable-crawlers]]
+- [[the-eulogist]] — Grigori's speech on the crawlers exploiting "the sleeping Eulogist"; a theory page
 - [[novel-8-a-parade-of-horribles]] — source page

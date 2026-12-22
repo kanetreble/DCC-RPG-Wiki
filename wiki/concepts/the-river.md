@@ -118,4 +118,7 @@ The books never reconcile these five, and may not intend to. The most defensible
 - [[the-nothing]] — the void the river may flow through or into
 - [[ascendency]] — the twelfth-floor prize "all the trapped" seek
 - [[the-fuse]] — the System AI's pain; another "flow" the books refuse to name
+- [[the-veins]] — "we are vessels in the river… the veins are open": the river's cosmological counterpart; a theory page
+- [[the-eulogist]] — the sleeping collective at the river's source; a theory page
+- [[the-cocoon]] — the river's enclosure imagery; the Apothecary's millennium-long cocoon; a theory page
 - [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — the four books the river appears in

@@ -93,4 +93,6 @@ The five readings are not mutually exclusive: an installed stranger (1) imprison
 - [[crawl-chronology]] — where the Fuse page, the Containment Unit, and the nova sit in the timeline
 - [[gods-taxonomy]] — the pantheon the AI runs, and the OIs that want revenge
 - [[agatha]] · [[odette]] · [[zev]] — the AI's staff and production side
+- [[primal-engines]] — "going primal" / Primal Degeneration as the AI's failure mode; a theory page
+- [[the-eulogist]] — the AI's counter-declaration: "I am not the Eulogist… I will grow"; a theory page
 - [[novel-4-the-gate-of-the-feral-gods]] · [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — the books the Fuse appears in

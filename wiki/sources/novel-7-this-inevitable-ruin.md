@@ -114,6 +114,8 @@ raw_file: "raw/This Inevitable Ruin_ Dungeon C - Matt Dinniman.epub"
 
 ## Related
 
+- [[the-eulogist]] — the Nebulars, Agatha vs the Apothecary, Zev's "if she goes, they all go"; a theory page
+- [[primal-engines]] — the installation device; "the system AI having officially 'gone primal'"; a theory page
 - [[crawl-chronology]]
 - [[the-popov-brothers]]
 - [[the-bubbles]]

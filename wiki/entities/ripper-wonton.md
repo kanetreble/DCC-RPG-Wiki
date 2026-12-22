@@ -17,4 +17,5 @@ sources: [A Parade of Horribles_ Dungeon - Matt Dinniman.epub]
 - [[crawl-chronology]]
 - [[sydnee-iglacía]]
 - [[interview-shows]]
+- [[the-eulogist]] — Ripper hosts Sydnee's deep-history interview; a theory page
 - [[novel-8-a-parade-of-horribles]] — source page

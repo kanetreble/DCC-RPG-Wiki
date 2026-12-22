@@ -84,6 +84,7 @@ The four readings form one ladder: the System AI **is** a Macro AI in an engine 
 - [[the-cocoon]] — metamorphosis imagery; the Apothecary as a Primal who cocooned and emerged changed
 - [[the-veins]] — the tunnel system the escaped AI "controls"; the engines' circulatory read
 - [[gods-taxonomy]] — the gods inside the enhancement zones vs. the AIs that run them
+- [[sydnee-iglacía]] — the crawl historian whose Book 8 lectures define the Primal Engines; a theory page
 - [[the-mudskippers]] — "My kind exist within almost every intelligent civilization with a primal engine"
 - [[the-fuse]] — another systemic failsafe the books refuse to fully explain
 - [[novel-4-the-gate-of-the-feral-gods]] · [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — the books these terms appear in

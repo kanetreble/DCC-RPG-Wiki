@@ -94,4 +94,8 @@ The books confirm the *structure* of Ascendency (a game, a throne, a winner-take
 - [[crawl-chronology]] — where the twelfth and eighteenth floors sit in the timeline
 - [[scolopendra]] — the final boss, transformed into a crawler, whose defeat opens the door
 - [[baroness-victory]] · [[taranis]] — the powers playing for the throne
+- [[the-cocoon]] — the cotton-field Halls as cocoon-enclosure; "Every exit is an entrance"; a theory page
+- [[the-veins]] — "All seek the prize on the twelfth floor": the veins opening as the endgame trigger; a theory page
+- [[primal-engines]] — the engines' maturity protocol points toward the twelfth-floor endgame; a theory page
+- [[the-eulogist]] — "ascended to post-physical form"; the Eulogist as the collective's final form; a theory page
 - [[novel-4-the-gate-of-the-feral-gods]] · [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — the books Ascendency appears in

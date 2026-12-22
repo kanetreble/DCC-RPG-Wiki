@@ -90,6 +90,8 @@ The five readings share one axis: **the Eulogist is the series' answer to "what 
 - [[ascendency]] — the gods' succession game; "ascended to post-physical form"
 - [[the-nothing]] — the void-dimension; the Eulogist's sleep is the cosmos' counterpart
 - [[the-river]] — "we are vessels in the river… the veins are open"; the current the Eulogist's center system sits in
+- [[the-fuse]] — the System AI's pain; the AI that declares "I will not stop unless you stop me"; a theory page
+- [[the-veins]] — the tunnel system the Eulogist's center system sits in; a theory page
 - [[the-cocoon]] — metamorphosis imagery; the Apothecary's millennium-long cocoon
 - [[primal-engines]] — the planet-computers the Eulogist's center system may be the largest of
 - [[gods-taxonomy]] — feral vs. ruling gods; the Nebulars worship the Eulogist

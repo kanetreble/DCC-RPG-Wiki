@@ -99,4 +99,5 @@ Paulie: "the mudskippers call us 'Residuals.'" *Theory:* after the mudskippers m
 - [[achievements-loot-boxes]] — the "honorary mudskipper" achievement
 - [[sponsors]] · [[royal-court]] — the Borant Corporation and its owners (no Borant entity page yet)
 - [[novel-1-dungeon-crawler-carl]] · [[novel-5-the-butchers-masquerade]] · [[novel-6-the-eye-of-the-bedlam-bride]] · [[novel-7-this-inevitable-ruin]] · [[novel-8-a-parade-of-horribles]] — source pages
+- [[primal-engines]] — "My kind exist within almost every intelligent civilization with a primal engine"; a theory page
 - [[atlas-tutorial-floors]] — the Grand Prize announcement source

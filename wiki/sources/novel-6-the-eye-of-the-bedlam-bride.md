@@ -107,6 +107,8 @@ raw_file: "raw/The Eye of the Bedlam Bride - Matt Dinniman.epub"
 
 ## Related
 
+- [[the-eulogist]] — "May the Eulogist ever sleep"; the mantids' lobotomizer; a theory page
+- [[primal-engines]] — the grain-of-rice planet-computers and Macro AIs defined; a theory page
 - [[crawl-chronology]]
 - [[novel-7-this-inevitable-ruin]]
 - [[ysalte]]

@@ -262,4 +262,8 @@ Publication order and story order are the same for Books 1–8 (see §5). The ta
 - [[ascendency]] — the gods' succession game and the door that opens at the end of Book 8
 - [[the-fuse]] — the System AI's pain, as a named and clickable failsafe
 - [[the-winding-box]]
+- [[the-eulogist]] — the sleeping collective at the center of the deep history; a theory page
+- [[primal-engines]] — the planet-computers, Macro AIs, and Primal Degeneration; a theory page
+- [[the-cocoon]] — metamorphosis imagery, the Apothecary's millennium, First Contact; a theory page
+- [[the-veins]] — "the veins are open": circulatory cosmology and the endgame trigger; a theory page
 - [[the-mudskippers]]
